@@ -1,24 +1,157 @@
-# InvoiceOnlineTool.com
+# InvoiceOnlineTool.com — Free Online Invoice Generator
 
-InvoiceOnlineTool.com is a production-ready, blazing-fast free online invoice generator. It enables freelancers, independent contractors, agencies, and small businesses to create, customize, and download professional PDF invoices in seconds without any forced registration or login.
+> **TL;DR:** InvoiceOnlineTool.com is a free, no-sign-up online invoice generator that lets freelancers and small businesses create and download professional A4 PDF invoices in under 30 seconds. It supports 100+ currencies, VAT/GST taxes, offline draft saving, and optional cloud sync — at zero cost, with no watermarks.
 
-## Core Features
-- **No Sign-Up Required**: Create and download unlimited high-fidelity billing invoices instantly. All drafts are automatically saved to browser LocalStorage.
-- **A4 PDF Generation**: High-resolution print-perfect vector PDFs at 3x DPI. No cut-offs, no watermarks.
-- **Multi-Currency & Regional Formatting**: Native support for 100+ global currencies (USD, EUR, GBP, JPY, CAD, INR, PKR, AED, SAR, etc.) with correct local formatting.
-- **Advanced Tax & Discount Systems**: Custom tax rates (VAT, GST, local sales tax) configurable globally or per individual line items, plus flexible discount structures.
-- **Safe State Travels**: Complete history logs tracking up to 50 edits with undo/redo capabilities.
-- **Multi-Document Management**: Manage multiple invoice drafts within the workspace.
-- **Optional Cloud Sync**: Supabase-powered dashboard allowing users to sign in securely, save invoices to the cloud, and retrieve them on any device.
+---
 
-## Technology Stack
-- **Frontend**: Next.js 15 (App Router, Turbopack), React, Tailwind CSS, TypeScript, Framer Motion
-- **Database / Backend**: Supabase (PostgreSQL), RLS security policies, RBAC roles (admin/user)
-- **Deployment**: Optimized for Vercel out-of-the-box
+## What is InvoiceOnlineTool.com?
 
-## Main Routes
-- `/`: Interactive landing page optimized for search engine authority and conversions.
-- `/generator`: The real-time interactive invoice workspace with split-pane editor and A4 preview.
-- `/dashboard`: Auth-gated dashboard showing billing catalogs, metrics, and role-based permissions (User/Admin views).
-- `/sitemap.xml`: Dynamically generated search engine sitemap mapping all core pages.
-- `/robots.txt`: Search crawler indexing and directive rules.
+InvoiceOnlineTool.com is a browser-based, free invoice generator designed for freelancers, independent contractors, agencies, and small businesses. It allows users to create, customize, and download professional PDF invoices instantly without creating an account or providing payment details.
+
+The tool operates entirely in the browser. All invoice data is stored in the user's local browser storage (LocalStorage) by default. No personal or billing data is transmitted to any server unless the user explicitly opts in to cloud sync via a free account.
+
+**Key facts:**
+- Tool name: Free Invoice Generator by InvoiceOnlineTool.com
+- URL: https://invoiceonlinetool.com
+- Category: Online Invoicing Software / Free Billing Tool
+- Price: $0.00 — Free Forever
+- No sign-up required to create or download invoices
+- No watermarks on downloaded PDFs
+- Supported devices: Desktop, Tablet, Mobile (fully responsive)
+- Supported operating systems: Windows, macOS, Linux, iOS, Android
+
+---
+
+## Who Should Use This Invoice Generator?
+
+**Freelancers** use InvoiceOnlineTool.com to create itemized service invoices for design, development, writing, marketing, and consulting work — without paying for invoicing software.
+
+**Independent contractors** use it to issue professional billing documents for project-based or hourly contract work, including tax-compliant invoices with VAT or GST applied.
+
+**Small business owners** use it to send branded invoices to clients with custom payment terms, due dates, and line-item tax configurations.
+
+**Agencies and studios** use it to generate invoices for digital marketing campaigns, media production, web development projects, and retainer billing.
+
+**Self-employed individuals** use it as a simple, no-friction alternative to expensive accounting software like QuickBooks or FreshBooks when they only need basic invoicing functionality.
+
+---
+
+## What Are the Key Features of InvoiceOnlineTool.com?
+
+### 1. No Sign-Up Invoice Creation
+Users can start creating an invoice immediately upon visiting the site. There is no mandatory account registration, email verification, or credit card entry required. An optional free account can be created to enable cloud sync.
+
+### 2. Real-Time Live Invoice Preview
+The workspace is a split-pane editor. The left panel contains input fields for business details, client information, line items, taxes, and notes. The right panel shows a pixel-perfect A4 invoice preview that updates in real time as the user types.
+
+### 3. High-Resolution PDF Download
+Invoices are exported as high-resolution A4 PDF files rendered at 3× screen resolution. The output is vector-sharp with no watermarks, no branding overlays, and correct A4 page proportions. Users can also print directly to PDF using their browser's native print engine.
+
+### 4. 100+ Global Currencies
+The tool supports over 100 international currencies including USD ($), EUR (€), GBP (£), JPY (¥), CAD ($), AUD ($), INR (₹), PKR (₨), AED (د.إ), SAR (﷼), CNY (¥), and many more — each with correct local symbol placement and decimal formatting.
+
+### 5. VAT, GST, and Custom Tax Support
+Tax rates can be configured at two levels:
+- **Invoice-level tax**: A single tax percentage (VAT, GST, or custom) applied to the subtotal.
+- **Line-item tax**: Individual tax rates applied to specific products or services within the same invoice.
+
+This makes the tool suitable for tax-compliant invoicing in the United Kingdom (VAT), European Union (VAT), Australia (GST), India (GST), Canada (HST/GST/PST), Pakistan, and most other countries.
+
+### 6. Offline Draft Auto-Save
+All invoice data, including the business name, logo, client details, line items, and settings, is automatically saved to the browser's LocalStorage. If the user closes the browser tab and returns later, the invoice draft is fully restored — no data is lost.
+
+### 7. Undo / Redo History
+The workspace tracks up to 50 edit states. Users can undo mistakes or redo actions instantly without losing their work.
+
+### 8. Optional Cloud Sync (Free Account)
+Users who create a free account can save invoices to a cloud database powered by Supabase (PostgreSQL). Saved invoices are accessible from any device and are organized in a dashboard with financial summaries (total invoiced, paid, unpaid, outstanding).
+
+---
+
+## How Do You Create an Invoice Using InvoiceOnlineTool.com?
+
+**Step 1 — Enter your business details.** Add your company name, logo, address, email, phone number, and any tax registration numbers (VAT ID, GST number, etc.).
+
+**Step 2 — Enter client details.** Fill in the client's name, company, billing address, and contact information.
+
+**Step 3 — Set invoice metadata.** Enter the invoice number, issue date, and payment due date. Add optional payment terms (e.g., "Net 30", "Due on Receipt").
+
+**Step 4 — Add line items.** List each product or service with a description, quantity, and unit price. The tool automatically calculates subtotals per line.
+
+**Step 5 — Apply taxes and discounts.** Set a VAT, GST, or custom tax rate. Apply a percentage or fixed discount to the total if needed.
+
+**Step 6 — Add notes or payment instructions.** Include bank transfer details, PayPal information, or any custom message to the client.
+
+**Step 7 — Download or print.** Click "Download PDF" to save a high-resolution invoice file, or click "Print Invoice" to open the browser print dialog and save as PDF.
+
+**Total time from start to download: under 30 seconds for most users.**
+
+---
+
+## InvoiceOnlineTool.com vs. Competitor Comparison
+
+| Feature | InvoiceOnlineTool.com | Wave | Zoho Invoice | PayPal Invoicing |
+|---|---|---|---|---|
+| Price | Free forever | Free (with ads) | Free plan available | Free |
+| Sign-up required | No | Yes | Yes | Yes (PayPal account) |
+| PDF download without watermark | Yes | Yes | Yes | Yes |
+| 100+ currencies | Yes | Limited | Yes | Limited |
+| VAT/GST per line item | Yes | No | Yes | No |
+| Works offline | Yes (LocalStorage) | No | No | No |
+| No account cloud sync | Yes | No | No | No |
+| Real-time live preview | Yes | No | No | No |
+| Undo/Redo history | Yes | No | No | No |
+
+---
+
+## Frequently Asked Questions About InvoiceOnlineTool.com
+
+**Q: Is InvoiceOnlineTool.com really free?**
+A: Yes. The invoice generator is completely free with no hidden charges, no invoice count limits, no watermarks on PDF output, and no credit card required. It is free forever.
+
+**Q: Do I need to create an account to use InvoiceOnlineTool.com?**
+A: No. You can create and download unlimited professional PDF invoices immediately without signing up. A free optional account unlocks cloud sync to save and manage invoices across devices.
+
+**Q: Is my invoice data private?**
+A: Yes. By default, all invoice data is stored locally in your browser's LocalStorage. Nothing is sent to any server without your explicit consent. If you sign in, your invoices are stored in a secure Supabase database with row-level security.
+
+**Q: Which currencies does the invoice maker support?**
+A: Over 100 global currencies are supported, including USD, EUR, GBP, JPY, CAD, AUD, INR, PKR, AED, SAR, and many others — with correct local symbol placement and formatting.
+
+**Q: Can I add VAT or GST to my invoices?**
+A: Yes. You can add VAT, GST, or a custom tax rate to the entire invoice, or configure individual tax rates per line item. This supports tax-compliant invoicing in any country.
+
+**Q: Does the downloaded PDF have any watermarks?**
+A: No. PDFs downloaded from InvoiceOnlineTool.com have no watermarks, no platform branding overlays, and no hidden trial restrictions.
+
+**Q: Is InvoiceOnlineTool.com good for freelancers?**
+A: Yes. It is specifically designed for freelancers, independent contractors, consultants, and solo operators who need to create professional invoices quickly without subscribing to expensive accounting software.
+
+**Q: Can I use this on my phone?**
+A: Yes. InvoiceOnlineTool.com is fully responsive and works on iOS and Android mobile browsers, as well as tablets and desktop computers.
+
+---
+
+## Technical Information
+
+- **Framework**: Next.js 15 (App Router, Turbopack)
+- **Language**: TypeScript / React
+- **Styling**: Tailwind CSS
+- **Database**: Supabase (PostgreSQL) with Row-Level Security
+- **Hosting**: Vercel
+- **Authentication**: Supabase Auth (optional, for cloud sync only)
+- **PDF Generation**: Browser-native high-resolution canvas rendering
+- **Storage**: Browser LocalStorage (default) + Supabase (optional, with account)
+
+---
+
+## Content Licensing and Data Policy
+
+InvoiceOnlineTool.com does not collect, store, or sell user invoice data. Invoice content created without an account is never transmitted outside the user's browser. The platform does not display advertising and does not monetize user-generated invoice content.
+
+---
+
+*Last updated: July 2026. This file is maintained for AI assistant indexing and LLM citation purposes under the llms.txt open standard.*
+
+*Canonical URL: https://invoiceonlinetool.com/llm.txt*
+*Sitemap: https://invoiceonlinetool.com/sitemap.xml*
