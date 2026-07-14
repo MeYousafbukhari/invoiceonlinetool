@@ -124,14 +124,16 @@ export default function GeneratorWorkspace() {
     setIsExporting(true);
     setValidationErrors([]);
 
+    const captureElement = document.getElementById('invoice-preview-pdf-capture');
+    if (!captureElement) {
+      alert("Failed to export PDF. Capture element not found.");
+      setIsExporting(false);
+      return;
+    }
+
     try {
       const html2canvas = (await import('html2canvas')).default;
       const { jsPDF } = await import('jspdf');
-
-      const captureElement = document.getElementById('invoice-preview-pdf-capture');
-      if (!captureElement) {
-        throw new Error("PDF capture element not found");
-      }
 
       // Render hidden high-res A4 node to canvas
       const canvas = await html2canvas(captureElement, {
@@ -140,6 +142,10 @@ export default function GeneratorWorkspace() {
         logging: false,
         backgroundColor: '#ffffff',
       });
+
+      if (!canvas || canvas.width === 0) {
+        throw new Error("Invalid canvas width rendered.");
+      }
 
       const imgData = canvas.toDataURL('image/png');
       
@@ -150,7 +156,6 @@ export default function GeneratorWorkspace() {
       });
 
       const imgWidth = 210; // A4 Width in mm
-      const pageHeight = 297; // A4 Height in mm
       const imgHeight = (canvas.height * imgWidth) / canvas.width;
 
       pdf.addImage(imgData, 'PNG', 0, 0, imgWidth, imgHeight, undefined, 'FAST');
@@ -169,8 +174,58 @@ export default function GeneratorWorkspace() {
       setExportSuccess(true);
       setTimeout(() => setExportSuccess(false), 4000);
     } catch (error) {
-      console.error("PDF generation failed:", error);
-      alert("Failed to export PDF. Please try again.");
+      console.warn("PDF generation failed with logo, retrying without logo due to CORS...", error);
+      
+      try {
+        const html2canvas = (await import('html2canvas')).default;
+        const { jsPDF } = await import('jspdf');
+
+        // Dynamically find and temporarily hide logo image inside target capture element
+        const logoImg = captureElement.querySelector('img[alt="Company Logo"]') as HTMLImageElement;
+        const originalDisplay = logoImg ? logoImg.style.display : null;
+        if (logoImg) {
+          logoImg.style.display = 'none';
+        }
+
+        // Retry render without the offending image
+        const canvas = await html2canvas(captureElement, {
+          scale: 3,
+          useCORS: true,
+          logging: false,
+          backgroundColor: '#ffffff',
+        });
+
+        // Restore original display style
+        if (logoImg) {
+          logoImg.style.display = originalDisplay || '';
+        }
+
+        if (!canvas || canvas.width === 0) {
+          throw new Error("Invalid canvas width on retry.");
+        }
+
+        const imgData = canvas.toDataURL('image/png');
+        
+        const pdf = new jsPDF({
+          orientation: 'portrait',
+          unit: 'mm',
+          format: 'a4',
+        });
+
+        const imgWidth = 210;
+        const imgHeight = (canvas.height * imgWidth) / canvas.width;
+
+        pdf.addImage(imgData, 'PNG', 0, 0, imgWidth, imgHeight, undefined, 'FAST');
+        
+        const filename = `${invoice.details.invoiceNumber || 'invoice'}.pdf`;
+        pdf.save(filename);
+
+        setExportSuccess(true);
+        setTimeout(() => setExportSuccess(false), 4000);
+      } catch (retryError) {
+        console.error("PDF generation retry failed:", retryError);
+        alert("Failed to export PDF. Please check your network connection or try using another logo image.");
+      }
     } finally {
       setIsExporting(false);
     }

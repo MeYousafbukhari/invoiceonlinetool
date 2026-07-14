@@ -39,6 +39,7 @@ export default function InvoicePreview({ data, totals, isDraft = true }: Invoice
                 src={data.company.logo}
                 alt="Company Logo"
                 className="max-h-16 max-w-[200px] object-contain mb-4"
+                crossOrigin="anonymous"
               />
             ) : (
               <div className="text-zinc-300 font-bold text-2xl tracking-tight mb-4 select-none">
