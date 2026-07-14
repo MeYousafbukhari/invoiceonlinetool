@@ -180,14 +180,17 @@ export default function GeneratorWorkspace() {
         const html2canvas = (await import('html2canvas')).default;
         const { jsPDF } = await import('jspdf');
 
-        // Dynamically find and temporarily hide logo image inside target capture element
+        // Dynamically find and temporarily strip logo image resource inside target capture element
         const logoImg = captureElement.querySelector('img[alt="Company Logo"]') as HTMLImageElement;
+        const originalSrc = logoImg ? logoImg.getAttribute('src') : null;
         const originalDisplay = logoImg ? logoImg.style.display : null;
+        
         if (logoImg) {
+          logoImg.removeAttribute('src');
           logoImg.style.display = 'none';
         }
 
-        // Retry render without the offending image
+        // Retry render without the offending image resource loading
         const canvas = await html2canvas(captureElement, {
           scale: 3,
           useCORS: true,
@@ -195,8 +198,9 @@ export default function GeneratorWorkspace() {
           backgroundColor: '#ffffff',
         });
 
-        // Restore original display style
+        // Restore original src and display style
         if (logoImg) {
+          if (originalSrc) logoImg.setAttribute('src', originalSrc);
           logoImg.style.display = originalDisplay || '';
         }
 
