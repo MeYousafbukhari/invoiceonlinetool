@@ -138,7 +138,8 @@ export default function LandingPage() {
       {/* ── Navigation ── */}
       <nav aria-label="Main navigation" className="sticky top-0 z-35 w-full border-b border-zinc-200/60 dark:border-zinc-900 bg-white/75 dark:bg-zinc-950/75 backdrop-blur-md px-6 lg:px-12 py-3.5 flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <FileText className="w-5 h-5 text-zinc-900 dark:text-zinc-100" aria-hidden="true" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo.png" className="w-5 h-5 rounded-md object-cover" alt="InvoiceOnlineTool Logo" />
           <span className="font-bold text-base text-zinc-900 dark:text-zinc-50 tracking-tight">
             InvoiceOnlineTool<span className="text-zinc-500 font-medium">.com</span>
           </span>
@@ -572,7 +573,8 @@ export default function LandingPage() {
       <footer className="border-t border-zinc-200/60 dark:border-zinc-900 bg-white dark:bg-zinc-950 py-10 px-6 lg:px-12" role="contentinfo">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-2">
-            <FileText className="w-4.5 h-4.5 text-zinc-900 dark:text-zinc-100" aria-hidden="true" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/logo.png" className="w-4.5 h-4.5 rounded-md object-cover" alt="InvoiceOnlineTool Logo" />
             <span className="font-bold text-sm text-zinc-900 dark:text-zinc-50 tracking-tight">
               InvoiceOnlineTool<span className="text-zinc-500 font-medium">.com</span>
             </span>

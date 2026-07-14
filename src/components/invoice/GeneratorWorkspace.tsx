@@ -284,9 +284,9 @@ export default function GeneratorWorkspace() {
             <ArrowLeft className="w-3.5 h-3.5" />
             Home
           </Link>
-          <span className="text-zinc-200 dark:text-zinc-800">|</span>
           <div className="flex items-center gap-2">
-            <FileText className="w-4 h-4 text-zinc-900 dark:text-zinc-100" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/logo.png" className="w-4 h-4 rounded-sm object-cover" alt="InvoiceOnlineTool Logo" />
             <span className="font-bold text-sm text-zinc-900 dark:text-zinc-50 tracking-tight">
               InvoiceOnlineTool<span className="text-zinc-500 font-medium">.com</span>
             </span>
