@@ -83,6 +83,9 @@ export const metadata: Metadata = {
   },
   category: "business",
   classification: "Business Software",
+  verification: {
+    google: "PkurbkHOMX5QVN1hXwM7CQkw5x6BxvOeiiE1Hu-4W5o",
+  },
 };
 
 export default function RootLayout({

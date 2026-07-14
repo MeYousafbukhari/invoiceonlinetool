@@ -1,0 +1,24 @@
+# InvoiceOnlineTool.com
+
+InvoiceOnlineTool.com is a production-ready, blazing-fast free online invoice generator. It enables freelancers, independent contractors, agencies, and small businesses to create, customize, and download professional PDF invoices in seconds without any forced registration or login.
+
+## Core Features
+- **No Sign-Up Required**: Create and download unlimited high-fidelity billing invoices instantly. All drafts are automatically saved to browser LocalStorage.
+- **A4 PDF Generation**: High-resolution print-perfect vector PDFs at 3x DPI. No cut-offs, no watermarks.
+- **Multi-Currency & Regional Formatting**: Native support for 100+ global currencies (USD, EUR, GBP, JPY, CAD, INR, PKR, AED, SAR, etc.) with correct local formatting.
+- **Advanced Tax & Discount Systems**: Custom tax rates (VAT, GST, local sales tax) configurable globally or per individual line items, plus flexible discount structures.
+- **Safe State Travels**: Complete history logs tracking up to 50 edits with undo/redo capabilities.
+- **Multi-Document Management**: Manage multiple invoice drafts within the workspace.
+- **Optional Cloud Sync**: Supabase-powered dashboard allowing users to sign in securely, save invoices to the cloud, and retrieve them on any device.
+
+## Technology Stack
+- **Frontend**: Next.js 15 (App Router, Turbopack), React, Tailwind CSS, TypeScript, Framer Motion
+- **Database / Backend**: Supabase (PostgreSQL), RLS security policies, RBAC roles (admin/user)
+- **Deployment**: Optimized for Vercel out-of-the-box
+
+## Main Routes
+- `/`: Interactive landing page optimized for search engine authority and conversions.
+- `/generator`: The real-time interactive invoice workspace with split-pane editor and A4 preview.
+- `/dashboard`: Auth-gated dashboard showing billing catalogs, metrics, and role-based permissions (User/Admin views).
+- `/sitemap.xml`: Dynamically generated search engine sitemap mapping all core pages.
+- `/robots.txt`: Search crawler indexing and directive rules.
