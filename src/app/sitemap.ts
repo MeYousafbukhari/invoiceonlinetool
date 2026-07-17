@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const englishArticleSlugs = articleSlugsMap.en;
   for (const articleSlug of Object.values(englishArticleSlugs)) {
     entries.push({
-      url: `${baseUrl}/guides/${articleSlug}`,
+      url: `${baseUrl}/invoicing-guides/${articleSlug}`,
       lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.6,

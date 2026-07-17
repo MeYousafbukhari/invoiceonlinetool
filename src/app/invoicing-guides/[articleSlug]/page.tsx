@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: RouteParams): Promise<Metadat
     title: `${article.metaTitle} – InvoiceOnlineTool.com`,
     description: article.metaDescription,
     alternates: {
-      canonical: `https://invoiceonlinetool.com/guides/${articleSlug}`,
+      canonical: `https://invoiceonlinetool.com/invoicing-guides/${articleSlug}`,
     },
   };
 }
@@ -62,7 +62,7 @@ export default async function EnglishFallbackArticlePage({ params }: RouteParams
     'dateModified': '2026-07-17T08:00:00Z',
     'mainEntityOfPage': {
       '@type': 'WebPage',
-      '@id': `https://invoiceonlinetool.com/guides/${articleSlug}`,
+      '@id': `https://invoiceonlinetool.com/invoicing-guides/${articleSlug}`,
     },
   };
 
