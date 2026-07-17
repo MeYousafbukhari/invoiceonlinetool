@@ -25,7 +25,8 @@ import {
 import { motion, AnimatePresence } from 'framer-motion';
 import ThemeToggle from './ThemeToggle';
 import { PageTranslation } from '../lib/translations';
-import { getLocalizedUrl, languagesList, localizedSlugs } from '../lib/slugs';
+import { getLocalizedUrl, languagesList, localizedSlugs, localizedGuideNav } from '../lib/slugs';
+import { blogArticles, articleSlugsMap } from '../lib/blogArticles';
 
 interface LandingPageClientProps {
   lang: string;
@@ -55,6 +56,21 @@ export default function LandingPageClient({ lang, dict }: LandingPageClientProps
     <CheckCircle key="3" className="w-4 h-4" />,
   ];
 
+  const sectionTitles: Record<string, { heading: string; desc: string }> = {
+    en: {
+      heading: "Latest Invoicing Guides & Resources",
+      desc: "Stay up to date with professional invoicing tips, VAT/GST compliance rules, and payment strategies."
+    },
+    es: {
+      heading: "Últimas Guías de Facturación y Recursos",
+      desc: "Mantente al día con consejos de facturación profesional, guías de impuestos y cobros rápidos."
+    },
+    uk: {
+      heading: "Останні інструкції та корисні матеріали",
+      desc: "Дізнайтеся про правила виставлення рахунків, нарахування ПДВ та швидке отримання виплат."
+    }
+  };
+
   return (
     <div className="min-h-screen bg-zinc-50/50 dark:bg-zinc-950 font-sans text-zinc-900 dark:text-zinc-100 selection:bg-zinc-200 dark:selection:bg-zinc-800 transition-colors duration-250">
       
@@ -79,6 +95,12 @@ export default function LandingPageClient({ lang, dict }: LandingPageClientProps
             className="text-xs font-semibold text-zinc-650 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-100 transition-colors hidden sm:block"
           >
             {dict.navDashboard}
+          </Link>
+          <Link
+            href={getLocalizedUrl(lang, 'guides')}
+            className="text-xs font-semibold text-zinc-650 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-100 transition-colors hidden sm:block"
+          >
+            {localizedGuideNav[lang] || localizedGuideNav.en}
           </Link>
           
           <ThemeToggle />
@@ -376,6 +398,67 @@ export default function LandingPageClient({ lang, dict }: LandingPageClientProps
               <p className="text-[11px] text-zinc-500 dark:text-zinc-400 leading-relaxed max-w-xs mx-auto">{item.desc}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* ── Latest Invoicing Guides (Blog Grid) ── */}
+      <section className="py-20 border-b border-zinc-200/60 dark:border-zinc-900" aria-label="Guides & Resources">
+        <div className="max-w-5xl mx-auto px-6">
+          <div className="text-center max-w-2xl mx-auto space-y-3 mb-16">
+            <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-zinc-900 dark:text-white">
+              {sectionTitles[lang]?.heading || sectionTitles.en.heading}
+            </h2>
+            <p className="text-sm text-zinc-500 dark:text-zinc-400">
+              {sectionTitles[lang]?.desc || sectionTitles.en.desc}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {Object.keys(blogArticles[lang] || blogArticles.en).slice(0, 3).map((key) => {
+              const article = (blogArticles[lang] || blogArticles.en)[key];
+              const parentSlug = localizedSlugs[lang]?.guides || 'guides';
+              const prefix = lang === 'en' ? '' : `/${lang}`;
+              const articleUrl = `${prefix}/${parentSlug}/${article.slug}`;
+
+              return (
+                <div 
+                  key={key} 
+                  className="bg-white dark:bg-zinc-900/40 border border-zinc-200/60 dark:border-zinc-900 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between"
+                >
+                  <div>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img 
+                      src={`/images/blog/${article.slug}.webp`} 
+                      alt={article.title}
+                      className="w-full aspect-[16/10] object-cover bg-zinc-100 dark:bg-zinc-900 border-b border-zinc-100 dark:border-zinc-900"
+                    />
+                    <div className="p-5 space-y-3">
+                      <div className="flex items-center gap-3 text-[10px] uppercase font-bold text-zinc-450 dark:text-zinc-500">
+                        <span>{article.category}</span>
+                        <span>•</span>
+                        <span>{article.date}</span>
+                      </div>
+                      <h3 className="text-sm font-bold text-zinc-900 dark:text-white leading-snug line-clamp-2">
+                        {article.title}
+                      </h3>
+                      <p className="text-[11px] text-zinc-500 dark:text-zinc-400 leading-relaxed line-clamp-3">
+                        {article.sections[0]?.body || ""}
+                      </p>
+                    </div>
+                  </div>
+                  <div className="p-5 pt-0">
+                    <Link
+                      href={articleUrl}
+                      className="inline-flex items-center gap-1 text-[11px] font-bold text-zinc-900 hover:text-zinc-950 dark:text-white dark:hover:text-zinc-200 transition-colors group"
+                    >
+                      <span>Read Guide</span>
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                    </Link>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
         </div>
       </section>
 

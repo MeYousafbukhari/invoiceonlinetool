@@ -254,3 +254,27 @@ export function getLocalizedUrl(locale: string, pageType: PageType): string {
   const slugInfo = localizedSlugs[locale] || localizedSlugs[defaultLocale];
   return `${prefix}/${slugInfo[pageType]}`;
 }
+
+export const localizedGuideNav: Record<string, string> = {
+  en: "Guides",
+  es: "Guías",
+  fr: "Guides",
+  de: "Ratgeber",
+  ur: "رہنما خطوط",
+  ar: "الإرشادات",
+  zh: "指南",
+  hi: "मार्गदर्शिका",
+  pt: "Guias",
+  ru: "Руководства",
+  ja: "ガイド",
+  it: "Guide",
+  nl: "Gidsen",
+  pl: "Poradniki",
+  tr: "Kılavuzlar",
+  id: "Panduan",
+  ko: "가이드",
+  vi: "Hướng dẫn",
+  sv: "Guider",
+  bn: "গাইড",
+  uk: "Інструкції",
+};

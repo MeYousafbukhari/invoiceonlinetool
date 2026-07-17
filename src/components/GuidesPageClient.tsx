@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { getGuidesTranslation } from '../lib/pageContentTranslations';
-import { getLocalizedUrl, languagesList } from '../lib/slugs';
+import { getLocalizedUrl, languagesList, localizedGuideNav } from '../lib/slugs';
 import { pageTranslations } from '../lib/translations';
 import ThemeToggle from './ThemeToggle';
 import { BookOpen, Calendar, ChevronDown, Check, Globe, ArrowRight } from 'lucide-react';
@@ -42,6 +42,12 @@ export default function GuidesPageClient({ lang }: GuidesPageClientProps) {
             className="text-xs font-semibold text-zinc-650 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-100 transition-colors hidden sm:block"
           >
             {dict.navDashboard}
+          </Link>
+          <Link
+            href={getLocalizedUrl(lang, 'guides')}
+            className="text-xs font-semibold text-zinc-650 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-100 transition-colors hidden sm:block font-bold"
+          >
+            {localizedGuideNav[lang] || localizedGuideNav.en}
           </Link>
           
           <ThemeToggle />
@@ -143,10 +149,20 @@ export default function GuidesPageClient({ lang }: GuidesPageClientProps) {
       {/* ── Footer ── */}
       <footer className="border-t border-zinc-200/60 dark:border-zinc-900 bg-white dark:bg-zinc-950 py-8 px-6 lg:px-12 mt-12 text-center text-[10px] text-zinc-450 dark:text-zinc-500">
         <p className="mb-2">&copy; {new Date().getFullYear()} InvoiceOnlineTool.com. {dict.footerDesc}</p>
-        <div className="flex justify-center gap-4">
-          <Link href={getLocalizedUrl(lang, 'terms')} className="hover:text-zinc-900 dark:hover:text-zinc-300 transition-colors">{dict.navGenerator}</Link>
+        <div className="flex flex-wrap justify-center gap-4">
+          <Link href={getLocalizedUrl(lang, 'generator')} className="hover:text-zinc-900 dark:hover:text-zinc-300 transition-colors">Generator</Link>
           <span>•</span>
-          <Link href={getLocalizedUrl(lang, 'privacy')} className="hover:text-zinc-900 dark:hover:text-zinc-300 transition-colors">{dict.navDashboard}</Link>
+          <Link href={getLocalizedUrl(lang, 'dashboard')} className="hover:text-zinc-900 dark:hover:text-zinc-300 transition-colors">Dashboard</Link>
+          <span>•</span>
+          <Link href={getLocalizedUrl(lang, 'history')} className="hover:text-zinc-900 dark:hover:text-zinc-300 transition-colors">History</Link>
+          <span>•</span>
+          <Link href={getLocalizedUrl(lang, 'guides')} className="hover:text-zinc-900 dark:hover:text-zinc-300 transition-colors font-bold">Guides</Link>
+          <span>•</span>
+          <Link href={getLocalizedUrl(lang, 'help')} className="hover:text-zinc-900 dark:hover:text-zinc-300 transition-colors">Support</Link>
+          <span>•</span>
+          <Link href={getLocalizedUrl(lang, 'terms')} className="hover:text-zinc-900 dark:hover:text-zinc-300 transition-colors">Terms</Link>
+          <span>•</span>
+          <Link href={getLocalizedUrl(lang, 'privacy')} className="hover:text-zinc-900 dark:hover:text-zinc-300 transition-colors">Privacy</Link>
         </div>
       </footer>
 
