@@ -134,8 +134,9 @@ export function getArticleByKey(lang: string, key: string): BlogArticle | null {
 
 // Read and parse an article by language and localized slug
 export function getArticleBySlug(lang: string, slug: string): BlogArticle | null {
+  const decodedSlug = decodeURIComponent(slug);
   const articles = getAllArticles(lang);
-  const match = articles.find(article => article.slug === slug);
+  const match = articles.find(article => article.slug === decodedSlug);
   if (match) {
     return match;
   }
@@ -143,7 +144,7 @@ export function getArticleBySlug(lang: string, slug: string): BlogArticle | null
   // Fallback check: if requested slug doesn't match localized slug, see if it matches English slug
   if (lang !== 'en') {
     const englishArticles = getAllArticles('en');
-    const englishMatch = englishArticles.find(article => article.slug === slug);
+    const englishMatch = englishArticles.find(article => article.slug === decodedSlug);
     if (englishMatch) {
       return getArticleByKey(lang, englishMatch.key);
     }
