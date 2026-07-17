@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { localizedSlugs } from '../lib/slugs';
+import { articleSlugsMap } from '../lib/blogArticles';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://invoiceonlinetool.com';
@@ -28,7 +29,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   });
 
-  // 2. Add localized pages for all remaining 20 languages using their focus keywords
+  // 2. Add English default blog article pages
+  const englishArticleSlugs = articleSlugsMap.en;
+  for (const articleSlug of Object.values(englishArticleSlugs)) {
+    entries.push({
+      url: `${baseUrl}/guides/${articleSlug}`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly',
+      priority: 0.6,
+    });
+  }
+
+  // 3. Add localized pages for all remaining 20 languages using their focus keywords
   for (const locale of Object.keys(localizedSlugs)) {
     if (locale === 'en') continue;
 
@@ -61,6 +73,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
           priority,
         });
       });
+
+      // Localized blog articles for this language (e.g., /es/guias-de-facturacion/crear-factura)
+      const slugsMap = articleSlugsMap[locale] || articleSlugsMap.en;
+      for (const articleSlug of Object.values(slugsMap)) {
+        entries.push({
+          url: `${baseUrl}/${locale}/${slugs.guides}/${articleSlug}`,
+          lastModified: currentDate,
+          changeFrequency: 'weekly',
+          priority: 0.5,
+        });
+      }
     }
   }
 
