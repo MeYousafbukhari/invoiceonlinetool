@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "प्रोफार्मा चालान क्या है? परिभाषा एवं सर्वोत्तम प्रथाएँ"
+metaTitle: "प्रोफार्मा चालान क्या है? परिभाषा एवं सर्वोत्तम प्रथाएँ"
+metaDescription: "प्रोफार्मा चालान को समझें, वे वाणिज्यिक चालान से कैसे भिन्न हैं, और अंतर्राष्ट्रीय व्यापार के लिए उनका उपयोग कब करना है।"
+category: "चालान के प्रकार"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "प्रोफार्मा-चालान"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### प्रोफार्मा चालान को परिभाषित करना
+प्रोफार्मा इनवॉइस बिक्री का एक प्रारंभिक बिल है जो माल की शिपमेंट या डिलीवरी से पहले खरीदारों को भेजा जाता है। यह एक विस्तृत उद्धरण या इरादे की घोषणा के रूप में कार्य करता है, जो माल के प्रकार और मात्रा, उनके मूल्य और अनुमानित शिपिंग लागत को दर्शाता है।
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### प्रोफार्मा चालान बनाम वाणिज्यिक चालान: मुख्य अंतर
+मुख्य अंतर कानूनी और वित्तीय वैधता है। एक वाणिज्यिक चालान भुगतान के लिए एक अनुरोध है और इसे प्राप्य खातों के रूप में दर्ज किया जाता है। प्रोफार्मा चालान भुगतान के लिए अनुरोध नहीं है, लेखांकन बहीखाता में दर्ज नहीं किया जाता है, और करों का भुगतान करने के लिए इसका उपयोग नहीं किया जा सकता है।
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### प्रोफार्मा चालान के लिए मुख्य उपयोग के मामले
+अंतर्राष्ट्रीय व्यापार और आयात/निर्यात में प्रोफार्मा चालान का भारी उपयोग किया जाता है। सीमा शुल्क अधिकारी सीमा शुल्क का अनुमान लगाने और माल की सीमा पार करने से पहले आयात परमिट को मंजूरी देने के लिए प्रोफार्मा चालान का उपयोग करते हैं। इन्हें उन खरीदारों को भी भेजा जाता है जिन्हें आंतरिक खरीद अनुमोदन के लिए अग्रिम दस्तावेज़ीकरण की आवश्यकता होती है।
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### क्या प्रोफार्मा चालान कानूनी रूप से बाध्यकारी है?
+नहीं, प्रोफार्मा चालान कानूनी रूप से बाध्यकारी नहीं है। हालाँकि, यह लेन-देन मूल्यों की स्पष्ट समझ स्थापित करता है। यदि शिपमेंट से पहले शर्तें बदलती हैं, तो अंतिम वाणिज्यिक चालान अद्यतन मूल्य निर्धारण को प्रतिबिंबित करेगा।
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### प्रोफार्मा चालान ऑनलाइन बनाना
+आप हमारे ऑनलाइन प्लेटफ़ॉर्म का उपयोग करके आसानी से प्रोफार्मा चालान तैयार कर सकते हैं। दस्तावेज़ को शीर्ष पर "प्रोफ़ॉर्मा इनवॉइस" के रूप में लेबल करें, अपने आइटमयुक्त मूल्यों को सूचीबद्ध करें, और ड्राफ्ट को सहेजें। एक बार खरीदार पुष्टि कर दे, तो आप इसे मानक वाणिज्यिक चालान में अपडेट कर सकते हैं।

@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "टैक्स चालान गाइड: वैट और जीएसटी अनुपालन नियम"
+metaTitle: "टैक्स चालान गाइड: वैट और जीएसटी अनुपालन नियम"
+metaDescription: "बिलिंग में मास्टर कर अनुपालन। वैट, जीएसटी और बिक्री कर नियम जानें, और छोटे व्यवसायों के लिए कर चालान कैसे प्रारूपित करें।"
+category: "टैक्स अनुपालन"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "चालान-कर"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### टैक्स चालान बनाम सरल चालान को समझना
+कर चालान एक विशेष चालान प्रकार है जो कर योग्य लेनदेन का विवरण दिखाता है। मानक सरल बिलिंग पर्चियों के विपरीत, एक कर चालान में स्पष्ट रूप से लागू कर की दर को सूचीबद्ध करना चाहिए, गणना की गई कर राशि दिखानी चाहिए, और कर सुधार के लिए पात्र होने के लिए दोनों पक्षों के औपचारिक कर पंजीकरण संख्या (जैसे वैट पंजीकरण या जीएसटीआईएन) का उल्लेख करना चाहिए।
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### इनवॉइसिंग में वैट कैसे काम करता है (यूके, ईयू और अंतर्राष्ट्रीय)
+यदि आप यूके या यूरोपीय संघ के अंदर काम करते हैं और वैट के लिए पंजीकृत हैं, तो आपको कानूनी तौर पर अपने बिलिंग पर मूल्य वर्धित कर लागू करना आवश्यक है। आपके चालान में आपकी वैट दर (उदाहरण के लिए, यूके में 20% मानक दर), शुद्ध उप-योग, सटीक वैट शुल्क और कुल सकल राशि दर्शानी चाहिए। अपना 9-अंकीय यूके वैट नंबर या ईयू उपसर्ग कोड शामिल करना याद रखें।
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### जीएसटी चालान को सही ढंग से सेट करना
+ऑस्ट्रेलिया, न्यूजीलैंड, कनाडा और भारत जैसे देशों में वस्तु एवं सेवा कर (जीएसटी) लागू होता है। उदाहरण के लिए, भारत में, आपको अपने 15-अंकीय जीएसटीआईएन के साथ अपने सीजीएसटी, एसजीएसटी, या आईजीएसटी को इस आधार पर वर्गीकृत करना होगा कि बिक्री राज्य के अंदर है या अंतर-राज्य है।
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### कौन सी कर जानकारी प्रदर्शित की जानी चाहिए?
+प्रत्येक अनुपालन कर चालान में शामिल होना चाहिए: शब्द "कर चालान" प्रमुखता से प्रदर्शित, कर राशि एक अलग कॉलम या लाइन आइटम के रूप में सूचीबद्ध, प्रत्येक व्यक्तिगत आइटम के लिए कर की दर, और दोनों व्यवसायों की आधिकारिक कॉर्पोरेट कर पहचानकर्ता संख्या।
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### इनवॉइसऑनलाइनटूल के साथ स्वचालित कर गणना
+बहु-आइटम कर दरों की गणना करते समय मानवीय गणितीय त्रुटियों से बचने के लिए, हमारा निःशुल्क जनरेटर सभी कर अंकगणित को संभालता है। आप प्रति पंक्ति आइटम या विश्व स्तर पर कस्टम कर प्रतिशत कॉन्फ़िगर कर सकते हैं, और निर्यात से पहले वास्तविक समय में उप-योग अपडेट देख सकते हैं।

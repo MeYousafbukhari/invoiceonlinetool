@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "ما هي الفاتورة الأولية؟ التعريف وأفضل الممارسات"
+metaTitle: "ما هي الفاتورة الأولية؟ التعريف وأفضل الممارسات"
+metaDescription: "فهم الفواتير الأولية، وكيفية اختلافها عن الفواتير التجارية، ومتى يتم استخدامها للتجارة الدولية."
+category: "أنواع الفواتير"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "الفاتورة-الأولية"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### تعريف الفاتورة الأولية
+الفاتورة الأولية هي فاتورة بيع أولية يتم إرسالها إلى المشترين قبل الشحن أو تسليم البضائع. وهو بمثابة عرض أسعار تفصيلي أو إعلان نوايا، يوضح أنواع وكميات البضائع وقيمتها وتكاليف الشحن المقدرة.
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### الفاتورة الأولية مقابل الفاتورة التجارية: الاختلافات الرئيسية
+والفرق الرئيسي هو الصلاحية القانونية والمالية. الفاتورة التجارية هي طلب للدفع ويتم تسجيلها كحسابات مدينة. الفاتورة الأولية ليست طلبًا للدفع، ولا يتم تسجيلها في دفاتر المحاسبة، ولا يمكن استخدامها لدفع الضرائب.
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### حالات الاستخدام الرئيسية للفواتير الأولية
+تُستخدم الفواتير الأولية بشكل كبير في التجارة الدولية والاستيراد/التصدير. تستخدم سلطات الجمارك الفواتير الأولية لتقدير الرسوم الجمركية والموافقة على تصاريح الاستيراد قبل عبور البضائع للحدود. ويتم إرسالها أيضًا إلى المشترين الذين يحتاجون إلى وثائق مسبقة للحصول على موافقات الشراء الداخلية.
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### هل الفاتورة الأولية ملزمة قانونًا؟
+لا، الفاتورة الأولية ليست ملزمة قانونًا. ومع ذلك، فإنه يرسي فهمًا واضحًا لقيم المعاملات. إذا تغيرت الشروط قبل الشحن، فسوف تعكس الفاتورة التجارية النهائية الأسعار المحدثة.
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### إنشاء فاتورة أولية عبر الإنترنت
+يمكنك بسهولة إنشاء فواتير أولية باستخدام منصتنا عبر الإنترنت. قم بتسمية المستند باسم "الفاتورة الأولية" في الجزء العلوي، وقم بإدراج القيم المفصلة الخاصة بك، واحفظ المسودة. بمجرد تأكيد المشتري، يمكنك تحديثه إلى فاتورة تجارية قياسية.

@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "Guide de facturation fiscale : règles de conformité à la TVA et à la TPS"
+metaTitle: "Guide de facturation fiscale : règles de conformité à la TVA et à la TPS"
+metaDescription: "Maîtrisez la conformité fiscale dans la facturation. Découvrez les règles relatives à la TVA, à la TPS et à la taxe de vente, ainsi que comment formater les factures fiscales pour les petites entreprises."
+category: "Fiscalité et conformité"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "facture-taxes"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### Comprendre les factures fiscales et les factures simples
+Une facture fiscale est un type de facture spécialisé qui affiche les détails des transactions taxables. Contrairement aux simples bordereaux de facturation standards, une facture fiscale doit détailler explicitement le taux d'imposition appliqué, indiquer le montant de la taxe calculé et indiquer les numéros d'enregistrement fiscaux formels (comme l'enregistrement à la TVA ou le GSTIN) des deux parties pour être éligible à la récupération de la taxe.
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### Comment fonctionne la TVA dans la facturation (Royaume-Uni, UE et international)
+Si vous opérez au Royaume-Uni ou dans l'Union européenne et êtes inscrit à la TVA, vous êtes légalement tenu d'appliquer la taxe sur la valeur ajoutée à votre facturation. Vos factures doivent indiquer votre taux de TVA (par exemple, taux standard de 20 % au Royaume-Uni), indiquer le sous-total net, le montant exact de la TVA et le montant brut total. N'oubliez pas d'inclure votre numéro de TVA britannique à 9 chiffres ou votre code préfixe européen.
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### Configurer correctement la facturation de la TPS
+Dans des pays comme l'Australie, la Nouvelle-Zélande, le Canada et l'Inde, la taxe sur les produits et services (TPS) est appliquée. En Inde, par exemple, vous devez classer votre CGST, SGST ou IGST selon que la vente est intra-étatique ou inter-étatique, ainsi que votre GSTIN à 15 chiffres.
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### Quelles informations fiscales doivent être affichées ?
+Chaque facture fiscale conforme doit contenir : les mots « FACTURE TAXE » affichés bien en évidence, le montant de la taxe indiqué dans une colonne ou une ligne distincte, le taux de taxe pour chaque élément individuel et les numéros d'identification officiels de l'impôt sur les sociétés des deux entreprises.
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### Calculs automatiques de taxes avec InvoiceOnlineTool
+Pour éviter les erreurs mathématiques humaines lors du calcul des taux d'imposition multi-éléments, notre générateur gratuit gère toutes les opérations arithmétiques fiscales. Vous pouvez configurer des pourcentages de taxe personnalisés par élément de campagne ou globalement, et regarder la mise à jour des sous-totaux en temps réel avant l'exportation.

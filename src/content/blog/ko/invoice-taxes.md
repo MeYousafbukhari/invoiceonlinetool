@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "세금계산서 발행 가이드: VAT 및 GST 준수 규칙"
+metaTitle: "세금계산서 발행 가이드: VAT 및 GST 준수 규칙"
+metaDescription: "청구 시 세금 준수를 마스터하세요. VAT, GST, 판매세 규정과 중소기업을 위한 세금 송장 형식을 알아보십시오."
+category: "세금 및 규정 준수"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "송장세"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### 세금계산서와 단순송장 이해하기
+세금계산서는 과세거래의 세부사항을 보여주는 특수계산서 유형입니다. 표준 단순 청구 전표와 달리 세금 계산서는 적용된 세율을 명시적으로 항목화하고, 계산된 세액을 표시하고, 세금 환급 자격을 얻으려면 양 당사자의 공식 세금 등록 번호(예: VAT 등록 또는 GSTIN)를 명시해야 합니다.
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### 송장 발행에서 VAT가 작동하는 방식(영국, EU 및 국제)
+영국 또는 유럽 연합 내에서 사업을 운영하고 VAT에 등록된 경우 법적으로 청구서에 부가가치세를 적용해야 합니다. 송장에는 VAT 세율(예: 영국의 경우 표준 세율 20%)을 명시하고 순 소계, 정확한 VAT 청구액 및 총 총액을 표시해야 합니다. 9자리 영국 VAT 번호 또는 EU 접두사 코드를 포함해야 합니다.
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### GST 송장 발행을 올바르게 설정하기
+호주, 뉴질랜드, 캐나다, 인도와 같은 국가에서는 상품서비스세(GST)가 적용됩니다. 예를 들어 인도에서는 판매가 주 내인지 주 간인지에 따라 15자리 GSTIN과 함께 CGST, SGST 또는 IGST를 분류해야 합니다.
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### 어떤 세금 정보를 표시해야 합니까?
+모든 규정 준수 세금 계산서에는 눈에 띄게 표시된 "세금 계산서"라는 단어, 별도의 열 또는 항목으로 나열된 세액, 각 개별 항목에 대한 세율 및 두 기업의 공식 법인세 식별 번호가 포함되어야 합니다.
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### InvoiceOnlineTool을 사용한 자동 세금 계산
+다중 항목 세율을 계산할 때 인간의 수학적 오류를 방지하기 위해 무료 생성기가 모든 세금 산술을 처리합니다. 품목별로 또는 전체적으로 맞춤 세율을 구성할 수 있으며, 내보내기 전에 소계 업데이트를 실시간으로 확인할 수 있습니다.

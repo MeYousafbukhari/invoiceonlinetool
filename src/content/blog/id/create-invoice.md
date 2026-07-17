@@ -1,24 +1,24 @@
 ---
-title: "How to Write a Professional Invoice: Step-by-Step Billing Guide"
-metaTitle: "How to Write an Invoice: Step-by-Step Billing Guide"
-metaDescription: "Learn how to create invoices for your business. Step-by-step instructions on invoice details, client info, terms, and tax regulations."
-category: "Invoicing Basics"
+title: "Cara Menulis Faktur Profesional: Panduan Penagihan Langkah demi Langkah"
+metaTitle: "Cara Menulis Faktur: Panduan Penagihan Langkah demi Langkah"
+metaDescription: "Pelajari cara membuat faktur untuk bisnis Anda. Petunjuk langkah demi langkah tentang detail faktur, info klien, persyaratan, dan peraturan pajak."
+category: "Dasar-dasar Faktur"
 date: "July 17, 2026"
-slug: "create-invoice"
+slug: "buat-faktur"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### What is an Invoice and Why Do You Need It?
-An invoice is a legally binding financial document issued by a seller (such as a freelancer or small business) to a buyer. It details the products or services provided, the quantities, the agreed prices, and the payment terms. Invoices serve multiple purposes: they request payment from clients, act as a record for tax and audit purposes, and help track company revenue streams.
+### Apa itu Faktur dan Mengapa Anda Membutuhkannya?
+Faktur adalah dokumen keuangan yang mengikat secara hukum yang dikeluarkan oleh penjual (seperti pekerja lepas atau usaha kecil) kepada pembeli. Ini merinci produk atau layanan yang disediakan, jumlah, harga yang disepakati, dan syarat pembayaran. Faktur memiliki banyak tujuan: meminta pembayaran dari klien, bertindak sebagai catatan untuk tujuan pajak dan audit, dan membantu melacak aliran pendapatan perusahaan.
 
-### Key Components of a Professional Invoice
-To ensure your invoices are legally compliant and look professional, you must include a standard set of elements: a unique invoice number for reference, the issue and due dates, complete contact info for both you and your client, an itemized list of products or services with pricing, and your payment details.
+### Komponen Utama dari Faktur Profesional
+Untuk memastikan faktur Anda mematuhi hukum dan terlihat profesional, Anda harus menyertakan serangkaian elemen standar: nomor faktur unik untuk referensi, tanggal penerbitan dan jatuh tempo, informasi kontak lengkap untuk Anda dan klien Anda, daftar produk atau layanan dengan harga, dan detail pembayaran Anda.
 
-### How to Structure Your Billing Information
-Start with your business branding: place your logo at the top left or top right to make a strong impression. Below that, write "INVOICE" in bold, followed by your company name, email, phone, and physical address. Ensure your client's billing details are clearly grouped under a "Bill To" header, specifying their company name, email, and address.
+### Cara Menyusun Informasi Penagihan Anda
+Mulailah dengan branding bisnis Anda: letakkan logo Anda di kiri atas atau kanan atas untuk memberikan kesan yang kuat. Di bawahnya, tulis "FAKTUR" yang dicetak tebal, diikuti nama perusahaan, email, telepon, dan alamat fisik Anda. Pastikan detail penagihan klien Anda dikelompokkan dengan jelas di bawah header "Tagih Ke", yang mencantumkan nama perusahaan, email, dan alamatnya.
 
-### Setting Clear Payment Terms & Instructions
-Specify payment expectations to prevent collection friction. State your payment terms (e.g. Net 15, Net 30, or "Due on Receipt") clearly. Always provide bank routing numbers, IBAN details, or direct payment platform links to make it as simple as possible for clients to send funds.
+### Menetapkan Syarat & Instruksi Pembayaran yang Jelas
+Tentukan ekspektasi pembayaran untuk mencegah gesekan penagihan. Nyatakan ketentuan pembayaran Anda (misalnya Net 15, Net 30, atau "Batas Waktu Penerimaan") dengan jelas. Selalu berikan nomor perutean bank, detail IBAN, atau tautan platform pembayaran langsung untuk mempermudah klien mengirim dana.
 
-### Creating Your First Invoice in 30 Seconds
-Instead of manually compiling invoices in Excel or Word, you can use our 100% free invoice generator. Simply enter your company details, add your client’s address, list your service line items, set the tax rates, and download a clean, high-resolution PDF instantly with zero platform branding.
+### Membuat Faktur Pertama Anda dalam 30 Detik
+Daripada menyusun faktur secara manual di Excel atau Word, Anda dapat menggunakan pembuat faktur 100% gratis kami. Cukup masukkan detail perusahaan Anda, tambahkan alamat klien Anda, daftarkan item baris layanan Anda, tetapkan tarif pajak, dan unduh PDF yang bersih dan beresolusi tinggi secara instan tanpa branding platform.

@@ -1,24 +1,24 @@
 ---
-title: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaTitle: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaDescription: "Confused between estimates, invoices, and quotes? Learn the differences, legal status, and when to send each document to clients."
-category: "Billing Workflows"
+title: "Szacunek a faktura a wycena: kiedy którego używać?"
+metaTitle: "Szacunek a faktura a wycena: kiedy którego używać?"
+metaDescription: "Nie masz pewności co do szacunków, faktur i ofert? Poznaj różnice, status prawny i czas wysyłania poszczególnych dokumentów do klientów."
+category: "Procesy rozliczeniowe"
 date: "July 17, 2026"
-slug: "invoice-estimate"
+slug: "kosztorys-fakturowy"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining Quotes, Estimates, and Invoices
-Many freelancers and small business owners use quotes, estimates, and invoices interchangeably, but they serve completely different purposes in the sales funnel. A quote is a fixed-price offer, an estimate is a rough price guess, and an invoice is a binding request for payment once services are performed.
+### Definiowanie ofert, szacunków i faktur
+Wielu freelancerów i właścicieli małych firm używa wycen, szacunków i faktur zamiennie, ale służą one zupełnie innym celom w ścieżce sprzedaży. Wycena jest ofertą o stałej cenie, kosztorys jest przybliżonym przybliżeniem, a faktura stanowi wiążące wezwanie do zapłaty po wykonaniu usług.
 
-### The Legal and Financial Differences Exploded
-A quote is legally binding once accepted by the client, meaning you cannot change the final price. An estimate is not binding and can change as project scope expands. An invoice is a formal billing request that records the transaction for accounts receivable and tax collection purposes.
+### Eksplodowały różnice prawne i finansowe
+Wycena staje się prawnie wiążąca po jej zaakceptowaniu przez klienta, co oznacza, że ​​nie można zmienić ostatecznej ceny. Szacunek nie jest wiążący i może ulec zmianie w miarę rozszerzania się zakresu projektu. Faktura to formalne żądanie rozliczenia, które rejestruje transakcję dla celów związanych z należnościami i poborem podatków.
 
-### The Project Lifecycle Workflow: Quote to Payment
-The standard business invoicing pipeline runs as follows: First, discuss the project scope and issue an Estimate. Second, once client scope is clarified, issue a formal Quote. Third, once services are finalized or milestones are hit, convert the quote into an Invoice to collect the funds.
+### Przepływ pracy w cyklu życia projektu: od wyceny do płatności
+Standardowy proces fakturowania biznesowego przebiega w następujący sposób: Najpierw omów zakres projektu i wyślij kosztorys. Po drugie, po wyjaśnieniu zakresu klienta, wystaw formalną wycenę. Po trzecie, po sfinalizowaniu usług lub osiągnięciu kamieni milowych zamień wycenę na fakturę, aby odebrać środki.
 
-### When Should You Send an Estimate vs. Invoice?
-Send an Estimate early in discussions to align on budget ranges. Send an Invoice ONLY after the work has been completed or according to milestone schedules agreed in the initial contract.
+### Kiedy należy wysłać kosztorys zamiast faktury?
+Wyślij oszacowanie na początku dyskusji, aby dopasować je do zakresów budżetu. Wyślij fakturę TYLKO po zakończeniu pracy lub zgodnie z harmonogramami kamieni milowych uzgodnionymi w początkowej umowie.
 
-### Generating Quotes and Invoices Online
-Using InvoiceOnlineTool, you can easily toggle template layouts to act as quotes, estimates, or invoices. You can manage drafts directly from your dashboard and convert estimate details to billing structures with a single click.
+### Generowanie ofert i faktur online
+Za pomocą InvoiceOnlineTool możesz łatwo przełączać układy szablonów, aby działały jak oferty, szacunki lub faktury. Możesz zarządzać wersjami roboczymi bezpośrednio ze swojego pulpitu nawigacyjnego i jednym kliknięciem konwertować szczegóły szacunków do struktur rozliczeniowych.

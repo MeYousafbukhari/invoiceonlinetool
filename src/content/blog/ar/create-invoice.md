@@ -1,24 +1,24 @@
 ---
-title: "How to Write a Professional Invoice: Step-by-Step Billing Guide"
-metaTitle: "How to Write an Invoice: Step-by-Step Billing Guide"
-metaDescription: "Learn how to create invoices for your business. Step-by-step instructions on invoice details, client info, terms, and tax regulations."
-category: "Invoicing Basics"
+title: "كيفية كتابة فاتورة احترافية: دليل إعداد الفواتير خطوة بخطوة"
+metaTitle: "كيفية كتابة فاتورة: دليل الفواتير خطوة بخطوة"
+metaDescription: "تعرف على كيفية إنشاء فواتير لشركتك. تعليمات خطوة بخطوة حول تفاصيل الفاتورة ومعلومات العميل والشروط واللوائح الضريبية."
+category: "أساسيات الفواتير"
 date: "July 17, 2026"
-slug: "create-invoice"
+slug: "إنشاء-فاتورة"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### What is an Invoice and Why Do You Need It?
-An invoice is a legally binding financial document issued by a seller (such as a freelancer or small business) to a buyer. It details the products or services provided, the quantities, the agreed prices, and the payment terms. Invoices serve multiple purposes: they request payment from clients, act as a record for tax and audit purposes, and help track company revenue streams.
+### ما هي الفاتورة ولماذا تحتاجها؟
+الفاتورة هي مستند مالي ملزم قانونًا يصدره بائع (مثل صاحب عمل حر أو شركة صغيرة) للمشتري. وهي تتضمن تفاصيل المنتجات أو الخدمات المقدمة والكميات والأسعار المتفق عليها وشروط الدفع. تخدم الفواتير أغراضًا متعددة: فهي تطلب الدفع من العملاء، وتكون بمثابة سجل لأغراض الضرائب والتدقيق، وتساعد في تتبع تدفقات إيرادات الشركة.
 
-### Key Components of a Professional Invoice
-To ensure your invoices are legally compliant and look professional, you must include a standard set of elements: a unique invoice number for reference, the issue and due dates, complete contact info for both you and your client, an itemized list of products or services with pricing, and your payment details.
+### المكونات الرئيسية للفاتورة المهنية
+للتأكد من أن فواتيرك متوافقة قانونيًا وتبدو احترافية، يجب عليك تضمين مجموعة قياسية من العناصر: رقم فاتورة فريد للرجوع إليه، والإصدار وتواريخ الاستحقاق، ومعلومات الاتصال الكاملة لك ولعميلك، وقائمة مفصلة بالمنتجات أو الخدمات مع الأسعار، وتفاصيل الدفع الخاصة بك.
 
-### How to Structure Your Billing Information
-Start with your business branding: place your logo at the top left or top right to make a strong impression. Below that, write "INVOICE" in bold, followed by your company name, email, phone, and physical address. Ensure your client's billing details are clearly grouped under a "Bill To" header, specifying their company name, email, and address.
+### كيفية تنظيم معلومات الفواتير الخاصة بك
+ابدأ بالعلامة التجارية لشركتك: ضع شعارك في أعلى اليسار أو أعلى اليمين لترك انطباع قوي. أسفل ذلك، اكتب "INVOICE" بالخط العريض، متبوعًا باسم شركتك والبريد الإلكتروني والهاتف والعنوان الفعلي. تأكد من تجميع تفاصيل فواتير عميلك بشكل واضح تحت عنوان "إرسال الفاتورة إلى"، مع تحديد اسم الشركة والبريد الإلكتروني والعنوان.
 
-### Setting Clear Payment Terms & Instructions
-Specify payment expectations to prevent collection friction. State your payment terms (e.g. Net 15, Net 30, or "Due on Receipt") clearly. Always provide bank routing numbers, IBAN details, or direct payment platform links to make it as simple as possible for clients to send funds.
+### تحديد شروط وتعليمات الدفع الواضحة
+حدد توقعات الدفع لمنع احتكاك التحصيل. اذكر شروط الدفع الخاصة بك (على سبيل المثال، صافي 15، أو صافي 30، أو "مستحق عند الاستلام") بوضوح. قم دائمًا بتوفير أرقام توجيه البنك أو تفاصيل رقم IBAN أو روابط منصة الدفع المباشرة لتسهيل عملية إرسال الأموال للعملاء قدر الإمكان.
 
-### Creating Your First Invoice in 30 Seconds
-Instead of manually compiling invoices in Excel or Word, you can use our 100% free invoice generator. Simply enter your company details, add your client’s address, list your service line items, set the tax rates, and download a clean, high-resolution PDF instantly with zero platform branding.
+### إنشاء فاتورتك الأولى في 30 ثانية
+بدلاً من تجميع الفواتير يدويًا في Excel أو Word، يمكنك استخدام منشئ الفواتير المجاني بنسبة 100%. ما عليك سوى إدخال تفاصيل شركتك، وإضافة عنوان عميلك، وإدراج عناصر الخدمة الخاصة بك، وتعيين معدلات الضرائب، وتنزيل ملف PDF واضح وعالي الدقة على الفور بدون أي علامة تجارية للمنصة.

@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "پروفارما انوائس کیا ہے؟ تعریف اور بہترین طرز عمل"
+metaTitle: "پروفارما انوائس کیا ہے؟ تعریف اور بہترین طرز عمل"
+metaDescription: "پروفارما انوائس کو سمجھیں کہ وہ تجارتی رسیدوں سے کیسے مختلف ہیں، اور انہیں بین الاقوامی تجارت کے لیے کب استعمال کرنا ہے۔"
+category: "انوائسنگ کی اقسام"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "پروفارما-انوائس"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### پروفارما انوائس کی وضاحت کرنا
+پروفارما انوائس فروخت کا ایک ابتدائی بل ہے جو خریداروں کو سامان کی ترسیل یا ترسیل سے پہلے بھیجا جاتا ہے۔ یہ ایک تفصیلی اقتباس یا ارادے کے اعلان کے طور پر کام کرتا ہے، جس میں اشیا کی اقسام اور مقدار، ان کی قیمت، اور تخمینہ شدہ ترسیل کے اخراجات دکھائے جاتے ہیں۔
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### پروفارما انوائس بمقابلہ کمرشل انوائس: کلیدی فرق
+اہم فرق قانونی اور مالی اعتبار ہے۔ تجارتی انوائس ادائیگی کی درخواست ہے اور اسے اکاؤنٹس کے طور پر ریکارڈ کیا جاتا ہے۔ پروفارما انوائس ادائیگی کی درخواست نہیں ہے، اکاؤنٹنگ لیجرز میں درج نہیں ہے، اور ٹیکس ادا کرنے کے لیے استعمال نہیں کیا جا سکتا۔
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### پروفارما انوائسنگ کے لیے استعمال کے اہم کیسز
+پروفارما رسیدیں بین الاقوامی تجارت اور درآمد/برآمد میں بہت زیادہ استعمال ہوتی ہیں۔ کسٹم حکام کسٹم ڈیوٹی کا تخمینہ لگانے اور سامان کی سرحدوں سے گزرنے سے پہلے درآمدی اجازت نامے کی منظوری کے لیے پروفارما انوائس استعمال کرتے ہیں۔ وہ خریداروں کو بھی بھیجے جاتے ہیں جنہیں اندرونی خریداری کی منظوری کے لیے پیشگی دستاویزات کی ضرورت ہوتی ہے۔
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### کیا پروفارما انوائس قانونی طور پر پابند ہے؟
+نہیں، پروفارما انوائس قانونی طور پر پابند نہیں ہے۔ تاہم، یہ لین دین کی اقدار کی واضح تفہیم قائم کرتا ہے۔ اگر شپمنٹ سے پہلے شرائط بدل جاتی ہیں، تو حتمی تجارتی انوائس اپ ڈیٹ شدہ قیمتوں کی عکاسی کرے گی۔
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### ایک پروفارما انوائس آن لائن بنانا
+آپ ہمارے آن لائن پلیٹ فارم کا استعمال کرتے ہوئے آسانی سے پروفارما انوائسز تیار کر سکتے ہیں۔ دستاویز کو سب سے اوپر "پروفارما انوائس" کے طور پر لیبل کریں، اپنی آئٹمائزڈ اقدار کی فہرست بنائیں، اور مسودہ کو محفوظ کریں۔ خریدار کی تصدیق ہوجانے کے بعد، آپ اسے معیاری تجارتی انوائس میں اپ ڈیٹ کر سکتے ہیں۔

@@ -1,24 +1,24 @@
 ---
-title: "How to Write a Professional Invoice: Step-by-Step Billing Guide"
-metaTitle: "How to Write an Invoice: Step-by-Step Billing Guide"
-metaDescription: "Learn how to create invoices for your business. Step-by-step instructions on invoice details, client info, terms, and tax regulations."
-category: "Invoicing Basics"
+title: "Hoe u een professionele factuur schrijft: stapsgewijze factureringshandleiding"
+metaTitle: "Een factuur schrijven: stapsgewijze factureringshandleiding"
+metaDescription: "Leer hoe u facturen voor uw bedrijf kunt maken. Stapsgewijze instructies over factuurgegevens, klantinformatie, voorwaarden en belastingregels."
+category: "Basisprincipes van facturering"
 date: "July 17, 2026"
-slug: "create-invoice"
+slug: "maak-factuur"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### What is an Invoice and Why Do You Need It?
-An invoice is a legally binding financial document issued by a seller (such as a freelancer or small business) to a buyer. It details the products or services provided, the quantities, the agreed prices, and the payment terms. Invoices serve multiple purposes: they request payment from clients, act as a record for tax and audit purposes, and help track company revenue streams.
+### Wat is een factuur en waarom heeft u deze nodig?
+Een factuur is een juridisch bindend financieel document dat door een verkoper (zoals een freelancer of een klein bedrijf) aan een koper wordt uitgegeven. Hierin worden de geleverde producten of diensten, de hoeveelheden, de overeengekomen prijzen en de betalingsvoorwaarden vermeld. Facturen dienen meerdere doeleinden: ze vragen om betaling van klanten, fungeren als een registratie voor belasting- en auditdoeleinden en helpen de inkomstenstromen van het bedrijf te volgen.
 
-### Key Components of a Professional Invoice
-To ensure your invoices are legally compliant and look professional, you must include a standard set of elements: a unique invoice number for reference, the issue and due dates, complete contact info for both you and your client, an itemized list of products or services with pricing, and your payment details.
+### Belangrijkste componenten van een professionele factuur
+Om ervoor te zorgen dat uw facturen juridisch conform zijn en er professioneel uitzien, moet u een standaardset elementen opnemen: een uniek factuurnummer ter referentie, de uitgifte- en vervaldata, volledige contactgegevens van zowel u als uw klant, een gespecificeerde lijst van producten of diensten met prijzen, en uw betalingsgegevens.
 
-### How to Structure Your Billing Information
-Start with your business branding: place your logo at the top left or top right to make a strong impression. Below that, write "INVOICE" in bold, followed by your company name, email, phone, and physical address. Ensure your client's billing details are clearly grouped under a "Bill To" header, specifying their company name, email, and address.
+### Hoe u uw factuurgegevens kunt structureren
+Begin met uw bedrijfsbranding: plaats uw logo linksboven of rechtsboven om een ​​sterke indruk te maken. Schrijf daaronder 'FACTUUR' vetgedrukt, gevolgd door uw bedrijfsnaam, e-mailadres, telefoonnummer en fysiek adres. Zorg ervoor dat de factuurgegevens van uw klant duidelijk gegroepeerd zijn onder de kop 'Factureren aan', met vermelding van de bedrijfsnaam, het e-mailadres en het adres.
 
-### Setting Clear Payment Terms & Instructions
-Specify payment expectations to prevent collection friction. State your payment terms (e.g. Net 15, Net 30, or "Due on Receipt") clearly. Always provide bank routing numbers, IBAN details, or direct payment platform links to make it as simple as possible for clients to send funds.
+### Duidelijke betalingsvoorwaarden en -instructies instellen
+Specificeer betalingsverwachtingen om incassoproblemen te voorkomen. Vermeld duidelijk uw betalingsvoorwaarden (bijvoorbeeld netto 15, netto 30 of 'verschuldigd bij ontvangst'). Geef altijd bankrouteringsnummers, IBAN-gegevens of directe betalingsplatformlinks op om het voor klanten zo eenvoudig mogelijk te maken om geld te verzenden.
 
-### Creating Your First Invoice in 30 Seconds
-Instead of manually compiling invoices in Excel or Word, you can use our 100% free invoice generator. Simply enter your company details, add your client’s address, list your service line items, set the tax rates, and download a clean, high-resolution PDF instantly with zero platform branding.
+### Maak uw eerste factuur in 30 seconden
+In plaats van facturen handmatig samen te stellen in Excel of Word, kunt u gebruik maken van onze 100% gratis factuurgenerator. Voer eenvoudig uw bedrijfsgegevens in, voeg het adres van uw klant toe, vermeld uw serviceregelitems, stel de belastingtarieven in en download direct een overzichtelijke pdf met hoge resolutie zonder platformbranding.

@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "دليل الفواتير الضريبية: قواعد الامتثال لضريبة القيمة المضافة وضريبة السلع والخدمات"
+metaTitle: "دليل الفواتير الضريبية: قواعد الامتثال لضريبة القيمة المضافة وضريبة السلع والخدمات"
+metaDescription: "السيطرة على الامتثال الضريبي في الفواتير. تعرف على قواعد ضريبة القيمة المضافة وضريبة السلع والخدمات وضريبة المبيعات وكيفية تنسيق الفواتير الضريبية للشركات الصغيرة."
+category: "الضرائب والامتثال"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "ضرائب-الفاتورة"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### فهم الفواتير الضريبية مقابل الفواتير البسيطة
+الفاتورة الضريبية هي نوع فاتورة متخصص يعرض تفاصيل المعاملات الخاضعة للضريبة. على عكس قسائم الفوترة البسيطة القياسية، يجب أن تفصل الفاتورة الضريبية بشكل صريح معدل الضريبة المطبق، وتظهر مبلغ الضريبة المحسوب، وتذكر أرقام التسجيل الضريبي الرسمية (مثل تسجيل ضريبة القيمة المضافة أو ضريبة السلع والخدمات) لكلا الطرفين ليكونا مؤهلين لاسترداد الضرائب.
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### كيفية عمل ضريبة القيمة المضافة في الفواتير (المملكة المتحدة والاتحاد الأوروبي والدولي)
+إذا كنت تعمل داخل المملكة المتحدة أو الاتحاد الأوروبي ومسجلاً في ضريبة القيمة المضافة، فأنت ملزم قانونًا بتطبيق ضريبة القيمة المضافة على فواتيرك. يجب أن تشير فواتيرك إلى معدل ضريبة القيمة المضافة (على سبيل المثال، المعدل القياسي 20% في المملكة المتحدة)، وإظهار الإجمالي الفرعي الصافي، ورسوم ضريبة القيمة المضافة الدقيقة، وإجمالي المبلغ. تذكر تضمين رقم ضريبة القيمة المضافة في المملكة المتحدة المكون من 9 أرقام أو رمز البادئة الخاص بالاتحاد الأوروبي.
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### إعداد فواتير ضريبة السلع والخدمات (GST) بشكل صحيح
+في دول مثل أستراليا ونيوزيلندا وكندا والهند، يتم تطبيق ضريبة السلع والخدمات (GST). في الهند، على سبيل المثال، يجب عليك تصنيف CGST أو SGST أو IGST اعتمادًا على ما إذا كان البيع داخل الولاية أو بين الولايات، بالإضافة إلى رقم GSTIN المكون من 15 رقمًا.
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### ما هي المعلومات الضريبية التي يجب عرضها؟
+يجب أن تحتوي كل فاتورة ضريبية متوافقة على ما يلي: الكلمات "فاتورة الضريبة" المعروضة بشكل بارز، ومبلغ الضريبة المدرج كعمود أو بند منفصل، ومعدل الضريبة لكل بند على حدة، وأرقام معرف ضريبة الشركات الرسمية لكلتا الشركتين.
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### حسابات الضرائب التلقائية مع InvoiceOnlineTool
+لتجنب الأخطاء الحسابية البشرية عند حساب معدلات الضرائب متعددة العناصر، يتعامل المولد المجاني الخاص بنا مع جميع حسابات الضرائب. يمكنك تكوين نسب ضريبية مخصصة لكل عنصر أو عالميًا، ومشاهدة تحديث الإجماليات الفرعية في الوقت الفعلي قبل التصدير.

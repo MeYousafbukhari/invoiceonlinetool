@@ -1,24 +1,24 @@
 ---
-title: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaTitle: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaDescription: "Confused between estimates, invoices, and quotes? Learn the differences, legal status, and when to send each document to clients."
-category: "Billing Workflows"
+title: "Оценка, счет или цитата: когда что использовать?"
+metaTitle: "Оценка, счет или цитата: когда что использовать?"
+metaDescription: "Запутались между оценками, счетами и расценками? Узнайте о различиях, правовом статусе и о том, когда отправлять каждый документ клиентам."
+category: "Рабочие процессы выставления счетов"
 date: "July 17, 2026"
-slug: "invoice-estimate"
+slug: "счет-смета"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining Quotes, Estimates, and Invoices
-Many freelancers and small business owners use quotes, estimates, and invoices interchangeably, but they serve completely different purposes in the sales funnel. A quote is a fixed-price offer, an estimate is a rough price guess, and an invoice is a binding request for payment once services are performed.
+### Определение расценок, оценок и счетов-фактур
+Многие фрилансеры и владельцы малого бизнеса используют расценки, оценки и счета как взаимозаменяемые, но они служат совершенно разным целям в воронке продаж. Ценовое предложение — это предложение с фиксированной ценой, смета — это приблизительное предположение цены, а счет-фактура — это обязательный запрос на оплату после оказания услуг.
 
-### The Legal and Financial Differences Exploded
-A quote is legally binding once accepted by the client, meaning you cannot change the final price. An estimate is not binding and can change as project scope expands. An invoice is a formal billing request that records the transaction for accounts receivable and tax collection purposes.
+### Юридические и финансовые разногласия резко возросли
+Предложение становится юридически обязывающим после его принятия клиентом, а это означает, что вы не можете изменить окончательную цену. Оценка не является обязательной и может меняться по мере расширения объема проекта. Счет-фактура — это формальный запрос на выставление счета, в котором фиксируется операция по дебиторской задолженности и сбору налогов.
 
-### The Project Lifecycle Workflow: Quote to Payment
-The standard business invoicing pipeline runs as follows: First, discuss the project scope and issue an Estimate. Second, once client scope is clarified, issue a formal Quote. Third, once services are finalized or milestones are hit, convert the quote into an Invoice to collect the funds.
+### Рабочий процесс жизненного цикла проекта: от расчета до платежа
+Стандартный процесс выставления счетов для бизнеса работает следующим образом: сначала обсудите масштаб проекта и выдайте смету. Во-вторых, как только объем клиента будет уточнен, оформите официальное ценовое предложение. В-третьих, как только услуги будут завершены или достигнуты основные этапы, преобразуйте предложение в счет-фактуру для получения средств.
 
-### When Should You Send an Estimate vs. Invoice?
-Send an Estimate early in discussions to align on budget ranges. Send an Invoice ONLY after the work has been completed or according to milestone schedules agreed in the initial contract.
+### Когда следует отправлять смету, а не счет?
+Отправьте оценку на раннем этапе обсуждения, чтобы согласовать диапазоны бюджета. Отправляйте счет-фактуру ТОЛЬКО после завершения работы или в соответствии с графиками этапов, согласованными в первоначальном контракте.
 
-### Generating Quotes and Invoices Online
-Using InvoiceOnlineTool, you can easily toggle template layouts to act as quotes, estimates, or invoices. You can manage drafts directly from your dashboard and convert estimate details to billing structures with a single click.
+### Генерация котировок и счетов онлайн
+Используя InvoiceOnlineTool, вы можете легко переключать макеты шаблонов, чтобы они работали как котировки, оценки или счета-фактуры. Вы можете управлять черновиками прямо со своей панели управления и конвертировать детали сметы в структуры выставления счетов одним щелчком мыши.

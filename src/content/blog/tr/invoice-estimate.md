@@ -1,24 +1,24 @@
 ---
-title: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaTitle: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaDescription: "Confused between estimates, invoices, and quotes? Learn the differences, legal status, and when to send each document to clients."
-category: "Billing Workflows"
+title: "Tahmin mi, Fatura mı, Fiyat Teklifi: Hangisi Ne Zaman Kullanılmalı?"
+metaTitle: "Tahmin mi, Fatura mı, Fiyat Teklifi: Hangisi Ne Zaman Kullanılmalı?"
+metaDescription: "Tahminler, faturalar ve fiyat teklifleri arasında kafanız mı karıştı? Farklılıkları, yasal durumu ve her belgenin müşterilere ne zaman gönderileceğini öğrenin."
+category: "Faturalandırma İş Akışları"
 date: "July 17, 2026"
-slug: "invoice-estimate"
+slug: "fatura-tahmini"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining Quotes, Estimates, and Invoices
-Many freelancers and small business owners use quotes, estimates, and invoices interchangeably, but they serve completely different purposes in the sales funnel. A quote is a fixed-price offer, an estimate is a rough price guess, and an invoice is a binding request for payment once services are performed.
+### Fiyat Tekliflerini, Tahminleri ve Faturaları Tanımlama
+Birçok serbest çalışan ve küçük işletme sahibi, teklifleri, tahminleri ve faturaları birbirinin yerine kullanır, ancak bunlar satış hunisinde tamamen farklı amaçlara hizmet eder. Fiyat teklifi sabit fiyatlı bir tekliftir, tahmin kaba bir fiyat tahminidir ve fatura, hizmetler gerçekleştirildikten sonra yapılan ödeme için bağlayıcı bir taleptir.
 
-### The Legal and Financial Differences Exploded
-A quote is legally binding once accepted by the client, meaning you cannot change the final price. An estimate is not binding and can change as project scope expands. An invoice is a formal billing request that records the transaction for accounts receivable and tax collection purposes.
+### Yasal ve Mali Farklılıklar Patladı
+Teklif, müşteri tarafından kabul edildiğinde yasal olarak bağlayıcıdır; yani nihai fiyatı değiştiremezsiniz. Tahmin bağlayıcı değildir ve proje kapsamı genişledikçe değişebilir. Fatura, alacak hesapları ve vergi tahsilatı amacıyla işlemi kaydeden resmi bir faturalandırma talebidir.
 
-### The Project Lifecycle Workflow: Quote to Payment
-The standard business invoicing pipeline runs as follows: First, discuss the project scope and issue an Estimate. Second, once client scope is clarified, issue a formal Quote. Third, once services are finalized or milestones are hit, convert the quote into an Invoice to collect the funds.
+### Proje Yaşam Döngüsü İş Akışı: Tekliften Ödemeye
+Standart işletme faturalandırma hattı şu şekilde çalışır: Öncelikle proje kapsamını tartışın ve bir Tahmin yayınlayın. İkinci olarak, müşteri kapsamı netleştirildikten sonra resmi bir Fiyat Teklifi yayınlayın. Üçüncüsü, hizmetler tamamlandığında veya kilometre taşlarına ulaşıldığında, parayı toplamak için teklifi bir Faturaya dönüştürün.
 
-### When Should You Send an Estimate vs. Invoice?
-Send an Estimate early in discussions to align on budget ranges. Send an Invoice ONLY after the work has been completed or according to milestone schedules agreed in the initial contract.
+### Tahmini ve Faturayı Ne Zaman Göndermelisiniz?
+Bütçe aralıklarına uyum sağlamak için görüşmelerin başında bir Tahmin gönderin. YALNIZCA iş tamamlandıktan sonra veya ilk sözleşmede kararlaştırılan kilometre taşı programlarına göre bir Fatura gönderin.
 
-### Generating Quotes and Invoices Online
-Using InvoiceOnlineTool, you can easily toggle template layouts to act as quotes, estimates, or invoices. You can manage drafts directly from your dashboard and convert estimate details to billing structures with a single click.
+### Çevrimiçi Teklif ve Fatura Oluşturma
+InvoiceOnlineTool'u kullanarak şablon düzenlerini fiyat teklifi, tahmin veya fatura görevi görecek şekilde kolayca değiştirebilirsiniz. Taslakları doğrudan kontrol panelinizden yönetebilir ve tahmin ayrıntılarını tek tıklamayla faturalandırma yapılarına dönüştürebilirsiniz.

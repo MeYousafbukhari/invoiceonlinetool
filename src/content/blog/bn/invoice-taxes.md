@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "ট্যাক্স ইনভয়েসিং গাইড: ভ্যাট এবং জিএসটি সম্মতি বিধি"
+metaTitle: "ট্যাক্স ইনভয়েসিং গাইড: ভ্যাট এবং জিএসটি সম্মতি বিধি"
+metaDescription: "বিলিং-এ মাস্টার ট্যাক্স সম্মতি। ভ্যাট, জিএসটি এবং বিক্রয় করের নিয়ম এবং ছোট ব্যবসার জন্য ট্যাক্স ইনভয়েস কীভাবে ফর্ম্যাট করতে হয় তা জানুন।"
+category: "ট্যাক্স ও কমপ্লায়েন্স"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "চালান-কর"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### ট্যাক্স ইনভয়েস বনাম সহজ চালান বোঝা
+একটি ট্যাক্স ইনভয়েস হল একটি বিশেষ ধরনের চালান যা করযোগ্য লেনদেনের বিবরণ দেখায়। স্ট্যান্ডার্ড সাধারণ বিলিং স্লিপের বিপরীতে, ট্যাক্স ইনভয়েসকে স্পষ্টভাবে প্রযোজ্য করের হারের আইটেমাইজ করতে হবে, গণনাকৃত করের পরিমাণ দেখাতে হবে এবং ট্যাক্স পুনরুদ্ধারের জন্য যোগ্য হতে উভয় পক্ষের আনুষ্ঠানিক ট্যাক্স রেজিস্ট্রেশন নম্বর (যেমন VAT নিবন্ধন বা GSTIN) উল্লেখ করতে হবে।
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### ইনভয়েসিং-এ কীভাবে ভ্যাট কাজ করে (ইউকে, ইইউ এবং আন্তর্জাতিক)
+আপনি যদি ইউকে বা ইউরোপীয় ইউনিয়নের মধ্যে কাজ করেন এবং ভ্যাটের জন্য নিবন্ধিত হন, তাহলে আপনাকে আইনত আপনার বিলিংয়ে মূল্য সংযোজন কর প্রয়োগ করতে হবে। আপনার চালানগুলিতে আপনার ভ্যাট হার (যেমন, ইউকেতে 20% স্ট্যান্ডার্ড রেট) উল্লেখ করতে হবে, নেট সাবটোটাল, সঠিক ভ্যাট চার্জ এবং মোট মোট পরিমাণ দেখান। আপনার 9-সংখ্যার ইউকে ভ্যাট নম্বর বা ইইউ প্রিফিক্স কোড অন্তর্ভুক্ত করতে মনে রাখবেন।
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### সঠিকভাবে জিএসটি চালান সেট আপ করা হচ্ছে
+অস্ট্রেলিয়া, নিউজিল্যান্ড, কানাডা এবং ভারতের মতো দেশগুলিতে পণ্য ও পরিষেবা কর (জিএসটি) প্রয়োগ করা হয়। ভারতে, উদাহরণস্বরূপ, আপনার 15-সংখ্যার GSTIN সহ বিক্রয়টি আন্তঃরাজ্য বা আন্তঃরাজ্য কিনা তার উপর নির্ভর করে আপনাকে অবশ্যই আপনার CGST, SGST বা IGST শ্রেণীবদ্ধ করতে হবে।
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### কি ট্যাক্স তথ্য প্রদর্শন করা আবশ্যক?
+প্রতিটি কমপ্লায়েন্ট ট্যাক্স ইনভয়েসে অবশ্যই থাকতে হবে: "TAX INVOICE" শব্দগুলি স্পষ্টভাবে প্রদর্শিত, একটি পৃথক কলাম বা লাইন আইটেম হিসাবে তালিকাভুক্ত করের পরিমাণ, প্রতিটি পৃথক আইটেমের জন্য করের হার এবং উভয় ব্যবসার অফিসিয়াল কর্পোরেট ট্যাক্স শনাক্তকারী নম্বর৷
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### InvoiceOnlineTool সহ স্বয়ংক্রিয় ট্যাক্স গণনা
+বহু-আইটেম করের হার গণনা করার সময় মানুষের গাণিতিক ত্রুটিগুলি এড়াতে, আমাদের বিনামূল্যে জেনারেটর সমস্ত ট্যাক্স পাটিগণিত পরিচালনা করে। আপনি প্রতি লাইন আইটেম বা বিশ্বব্যাপী কাস্টম ট্যাক্স শতাংশ কনফিগার করতে পারেন এবং রপ্তানির আগে রিয়েল-টাইমে সাবটোটাল আপডেট দেখতে পারেন।

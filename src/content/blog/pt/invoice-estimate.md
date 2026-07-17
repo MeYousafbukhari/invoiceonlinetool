@@ -1,24 +1,24 @@
 ---
-title: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaTitle: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaDescription: "Confused between estimates, invoices, and quotes? Learn the differences, legal status, and when to send each document to clients."
-category: "Billing Workflows"
+title: "Estimativa x fatura x cotação: quando usar qual?"
+metaTitle: "Estimativa x fatura x cotação: quando usar qual?"
+metaDescription: "Confuso entre estimativas, faturas e orçamentos? Aprenda as diferenças, situação legal e quando enviar cada documento aos clientes."
+category: "Fluxos de trabalho de cobrança"
 date: "July 17, 2026"
-slug: "invoice-estimate"
+slug: "estimativa-de-fatura"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining Quotes, Estimates, and Invoices
-Many freelancers and small business owners use quotes, estimates, and invoices interchangeably, but they serve completely different purposes in the sales funnel. A quote is a fixed-price offer, an estimate is a rough price guess, and an invoice is a binding request for payment once services are performed.
+### Definição de cotações, estimativas e faturas
+Muitos freelancers e proprietários de pequenas empresas usam cotações, estimativas e faturas de forma intercambiável, mas servem a propósitos completamente diferentes no funil de vendas. Uma cotação é uma oferta de preço fixo, uma estimativa é uma estimativa aproximada de preço e uma fatura é uma solicitação vinculativa de pagamento assim que os serviços forem executados.
 
-### The Legal and Financial Differences Exploded
-A quote is legally binding once accepted by the client, meaning you cannot change the final price. An estimate is not binding and can change as project scope expands. An invoice is a formal billing request that records the transaction for accounts receivable and tax collection purposes.
+### As diferenças jurídicas e financeiras explodiram
+Uma cotação é juridicamente vinculativa uma vez aceita pelo cliente, o que significa que você não pode alterar o preço final. Uma estimativa não é vinculativa e pode mudar à medida que o escopo do projeto se expande. Uma fatura é uma solicitação formal de faturamento que registra a transação para fins de contas a receber e cobrança de impostos.
 
-### The Project Lifecycle Workflow: Quote to Payment
-The standard business invoicing pipeline runs as follows: First, discuss the project scope and issue an Estimate. Second, once client scope is clarified, issue a formal Quote. Third, once services are finalized or milestones are hit, convert the quote into an Invoice to collect the funds.
+### O fluxo de trabalho do ciclo de vida do projeto: cotação até pagamento
+O pipeline de faturamento comercial padrão funciona da seguinte forma: Primeiro, discuta o escopo do projeto e emita uma estimativa. Segundo, uma vez esclarecido o escopo do cliente, emita uma cotação formal. Terceiro, assim que os serviços forem finalizados ou os marcos atingidos, converta a cotação em uma fatura para coletar os fundos.
 
-### When Should You Send an Estimate vs. Invoice?
-Send an Estimate early in discussions to align on budget ranges. Send an Invoice ONLY after the work has been completed or according to milestone schedules agreed in the initial contract.
+### Quando você deve enviar um orçamento versus fatura?
+Envie uma estimativa no início das discussões para alinhar as faixas orçamentárias. Envie uma fatura SOMENTE após a conclusão do trabalho ou de acordo com os cronogramas acordados no contrato inicial.
 
-### Generating Quotes and Invoices Online
-Using InvoiceOnlineTool, you can easily toggle template layouts to act as quotes, estimates, or invoices. You can manage drafts directly from your dashboard and convert estimate details to billing structures with a single click.
+### Gerando cotações e faturas on-line
+Usando o InvoiceOnlineTool, você pode alternar facilmente os layouts dos modelos para atuarem como cotações, estimativas ou faturas. Você pode gerenciar rascunhos diretamente de seu painel e converter detalhes de estimativas em estruturas de faturamento com um único clique.

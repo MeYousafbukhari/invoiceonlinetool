@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "Руководство по выставлению налоговых счетов: правила соблюдения НДС и GST"
+metaTitle: "Руководство по выставлению налоговых счетов: правила соблюдения НДС и GST"
+metaDescription: "Мастер соблюдения налогового законодательства при выставлении счетов. Изучите правила НДС, GST и налога с продаж, а также способы форматирования налоговых счетов для малого бизнеса."
+category: "Налоги и соблюдение требований"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "налоги-фактуры"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### Понимание налоговых счетов-фактур и простых счетов-фактур
+Налоговый счет — это специализированный тип счета, в котором показаны подробности налогооблагаемых операций. В отличие от стандартных простых платежных квитанций, в налоговом счете должна быть четко указана примененная налоговая ставка, указана рассчитанная сумма налога и указаны официальные регистрационные номера налогоплательщиков (например, регистрационный номер НДС или GSTIN) обеих сторон, чтобы иметь право на возмещение налога.
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### Как НДС работает при выставлении счетов (Великобритания, ЕС и другие страны)
+Если вы работаете на территории Великобритании или Европейского Союза и зарегистрированы как плательщик НДС, вы по закону обязаны учитывать налог на добавленную стоимость в своих счетах. В ваших счетах должна быть указана ставка НДС (например, стандартная ставка 20 % в Великобритании), чистая промежуточная сумма, точная сумма НДС и общая сумма брутто. Не забудьте указать свой 9-значный номер плательщика НДС в Великобритании или префиксный код ЕС.
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### Правильная настройка выставления счетов GST
+В таких странах, как Австралия, Новая Зеландия, Канада и Индия, применяется налог на товары и услуги (GST). Например, в Индии вы должны классифицировать свой CGST, SGST или IGST в зависимости от того, осуществляется ли продажа внутри штата или между штатами, а также свой 15-значный GSTIN.
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### Какая налоговая информация должна быть отображена?
+Каждый соответствующий налоговый счет должен содержать: слова «НАЛОГОВЫЙ СЧЕТ», выделенные на видном месте, сумму налога, указанную в отдельном столбце или строке, налоговую ставку для каждой отдельной позиции, а также официальные идентификационные номера корпоративного налога обеих компаний.
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### Автоматические расчеты налогов с помощью InvoiceOnlineTool
+Чтобы избежать математических ошибок, вызванных человеческим фактором, при расчете ставок налога по нескольким статьям, наш бесплатный генератор выполняет всю налоговую арифметику. Вы можете настроить процентные ставки налога для каждой позиции или глобально и наблюдать за обновлением промежуточных итогов в режиме реального времени перед экспортом.

@@ -1,24 +1,24 @@
 ---
-title: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaTitle: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaDescription: "Confused between estimates, invoices, and quotes? Learn the differences, legal status, and when to send each document to clients."
-category: "Billing Workflows"
+title: "견적 vs. 송장 vs. 견적: 언제 무엇을 사용해야 할까요?"
+metaTitle: "견적 vs. 송장 vs. 견적: 언제 무엇을 사용해야 할까요?"
+metaDescription: "견적, 송장, 견적이 헷갈리시나요? 차이점, 법적 상태 및 각 문서를 고객에게 보내는 시기를 알아보세요."
+category: "청구 워크플로"
 date: "July 17, 2026"
-slug: "invoice-estimate"
+slug: "송장-견적"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining Quotes, Estimates, and Invoices
-Many freelancers and small business owners use quotes, estimates, and invoices interchangeably, but they serve completely different purposes in the sales funnel. A quote is a fixed-price offer, an estimate is a rough price guess, and an invoice is a binding request for payment once services are performed.
+### 견적, 견적 및 송장 정의
+많은 프리랜서와 중소기업 소유자는 견적, 견적 및 송장을 같은 의미로 사용하지만 판매 유입 경로에서는 완전히 다른 목적으로 사용됩니다. 견적은 고정 가격 제안이고, 견적은 대략적인 가격 추측이며, 송장은 서비스 수행 후 지불에 대한 구속력 있는 요청입니다.
 
-### The Legal and Financial Differences Exploded
-A quote is legally binding once accepted by the client, meaning you cannot change the final price. An estimate is not binding and can change as project scope expands. An invoice is a formal billing request that records the transaction for accounts receivable and tax collection purposes.
+### 폭발적인 법적, 재정적 차이
+고객이 수락한 견적은 법적 구속력이 있으므로 최종 가격을 변경할 수 없습니다. 견적은 구속력이 없으며 프로젝트 범위가 확장됨에 따라 변경될 수 있습니다. 송장은 미수금 및 세금 징수 목적으로 거래를 기록하는 공식적인 청구 요청입니다.
 
-### The Project Lifecycle Workflow: Quote to Payment
-The standard business invoicing pipeline runs as follows: First, discuss the project scope and issue an Estimate. Second, once client scope is clarified, issue a formal Quote. Third, once services are finalized or milestones are hit, convert the quote into an Invoice to collect the funds.
+### 프로젝트 수명주기 워크플로우: 견적에서 결제까지
+표준 비즈니스 송장 발행 파이프라인은 다음과 같이 실행됩니다. 먼저 프로젝트 범위를 논의하고 견적을 발행합니다. 둘째, 고객 범위가 명확해지면 정식 견적을 발행합니다. 셋째, 서비스가 완료되거나 마일스톤에 도달하면 견적을 송장으로 변환하여 자금을 수집합니다.
 
-### When Should You Send an Estimate vs. Invoice?
-Send an Estimate early in discussions to align on budget ranges. Send an Invoice ONLY after the work has been completed or according to milestone schedules agreed in the initial contract.
+### 견적과 송장을 언제 보내야 합니까?
+예산 범위에 맞춰 논의 초기에 견적을 보내세요. 작업이 완료된 후에만 또는 초기 계약에서 합의한 마일스톤 일정에 따라 송장을 보내십시오.
 
-### Generating Quotes and Invoices Online
-Using InvoiceOnlineTool, you can easily toggle template layouts to act as quotes, estimates, or invoices. You can manage drafts directly from your dashboard and convert estimate details to billing structures with a single click.
+### 온라인으로 견적 및 송장 생성
+InvoiceOnlineTool을 사용하면 템플릿 레이아웃을 쉽게 전환하여 견적, 견적 또는 송장 역할을 할 수 있습니다. 대시보드에서 직접 초안을 관리하고 클릭 한 번으로 견적 세부정보를 청구 구조로 변환할 수 있습니다.

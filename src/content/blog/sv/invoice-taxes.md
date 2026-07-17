@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "Skattefaktureringsguide: Regler för efterlevnad av moms och moms"
+metaTitle: "Skattefaktureringsguide: Regler för efterlevnad av moms och moms"
+metaDescription: "Master skatteefterlevnad vid fakturering. Lär dig regler för moms, moms och moms och hur du formaterar skattefakturor för småföretag."
+category: "Skatt och efterlevnad"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "faktura-skatter"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### Förstå skattefakturor kontra enkla fakturor
+En skattefaktura är en specialiserad fakturatyp som visar detaljer om skattepliktiga transaktioner. Till skillnad från vanliga enkla faktureringsbesked måste en skattefaktura uttryckligen specificera den tillämpade skattesatsen, visa det beräknade skattebeloppet och ange de formella skatteregistreringsnumren (som VAT Registration eller GSTIN) för båda parter för att vara berättigad till skatteåtervinning.
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### Så fungerar moms vid fakturering (Storbritannien, EU och internationellt)
+Om du är verksam inom Storbritannien eller Europeiska unionen och är registrerad för moms, är du lagligt skyldig att tillämpa mervärdesskatt på din fakturering. Dina fakturor måste ange din momssats (t.ex. 20 % standardsats i Storbritannien), visa nettodelsumman, den exakta momsavgiften och det totala bruttobeloppet. Kom ihåg att inkludera ditt niosiffriga UK VAT-nummer eller EU-prefixkod.
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### Ställa in GST-fakturering korrekt
+I länder som Australien, Nya Zeeland, Kanada och Indien tillämpas skatt på varor och tjänster (GST). I Indien måste du till exempel kategorisera ditt CGST, SGST eller IGST beroende på om försäljningen är inom- eller mellanstatlig, tillsammans med ditt 15-siffriga GSTIN.
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### Vilken skatteinformation måste visas?
+Varje skattefaktura som uppfyller kraven måste innehålla: orden "SKATTSFAKTURA" väl synligt, skattebeloppet som anges som en separat kolumn eller rad, skattesatsen för varje enskild artikel och de officiella företagsskattenummerna för båda företagen.
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### Automatiska skatteberäkningar med InvoiceOnlineTool
+För att undvika mänskliga matematiska fel vid beräkning av skattesatser för flera artiklar, hanterar vår kostnadsfria generator all skatteräkning. Du kan konfigurera anpassade skatteprocent per rad eller globalt och se delsummor uppdateras i realtid före export.

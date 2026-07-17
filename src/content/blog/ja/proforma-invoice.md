@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "プロフォーマインボイスとは何ですか?定義とベストプラクティス"
+metaTitle: "プロフォーマインボイスとは何ですか?定義とベストプラクティス"
+metaDescription: "プロフォーマインボイス、コマーシャルインボイスとの違い、国際貿易にいつ使用するかを理解します。"
+category: "請求書の種類"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "見積請求書"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### プロフォーマインボイスの定義
+プロフォーマインボイスは、商品の出荷または配達に先立って購入者に送信される仮の販売請求書です。これは、商品の種類と数量、その価値、推定送料を示す、詳細な見積もりまたは意思表示として機能します。
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### プロフォーマインボイスとコマーシャルインボイス: 主な違い
+主な違いは、法的および財務上の正当性です。コマーシャルインボイスは支払いの請求であり、売掛金として記録されます。プロフォーマインボイスは支払いの要求ではなく、会計台帳に記録されず、税金の支払いに使用することはできません。
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### プロフォーマ請求の主な使用例
+プロフォーマインボイスは、国際貿易や輸出入で頻繁に使用されます。税関当局はプロフォーマインボイスを使用して関税を見積もり、商品が国境を越える前に輸入許可を承認します。また、社内の購入承認のために事前文書を必要とする購入者にも送信されます。
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### プロフォーマインボイスには法的拘束力がありますか?
+いいえ、プロフォーマインボイスには法的拘束力がありません。ただし、これにより、取引価値を明確に理解できます。出荷前に条件が変更された場合、最終的な商業請求書には更新された価格が反映されます。
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### オンラインでプロフォーマインボイスを作成する
+当社のオンラインプラットフォームを使用して、プロフォーマインボイスを簡単に生成できます。文書の上部に「PROFORMA INVOICE」というラベルを付け、項目別の値をリストし、下書きを保存します。購入者が確認したら、標準の商業請求書に更新できます。

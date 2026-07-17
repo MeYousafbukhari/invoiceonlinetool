@@ -1,24 +1,24 @@
 ---
-title: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaTitle: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaDescription: "Confused between estimates, invoices, and quotes? Learn the differences, legal status, and when to send each document to clients."
-category: "Billing Workflows"
+title: "التقدير مقابل الفاتورة مقابل عرض الأسعار: متى يتم استخدام أيهما؟"
+metaTitle: "التقدير مقابل الفاتورة مقابل عرض الأسعار: متى يتم استخدام أيهما؟"
+metaDescription: "هل أنت محتار بين التقديرات والفواتير وعروض الأسعار؟ تعرف على الاختلافات والوضع القانوني ومتى يتم إرسال كل مستند إلى العملاء."
+category: "سير عمل الفواتير"
 date: "July 17, 2026"
-slug: "invoice-estimate"
+slug: "تقدير-الفاتورة"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining Quotes, Estimates, and Invoices
-Many freelancers and small business owners use quotes, estimates, and invoices interchangeably, but they serve completely different purposes in the sales funnel. A quote is a fixed-price offer, an estimate is a rough price guess, and an invoice is a binding request for payment once services are performed.
+### تحديد الأسعار والتقديرات والفواتير
+يستخدم العديد من المستقلين وأصحاب الأعمال الصغيرة عروض الأسعار والتقديرات والفواتير بالتبادل، ولكنها تخدم أغراضًا مختلفة تمامًا في مسار تحويل المبيعات. عرض الأسعار هو عرض بسعر ثابت، والتقدير هو تخمين تقريبي للسعر، والفاتورة هي طلب ملزم للدفع بمجرد تنفيذ الخدمات.
 
-### The Legal and Financial Differences Exploded
-A quote is legally binding once accepted by the client, meaning you cannot change the final price. An estimate is not binding and can change as project scope expands. An invoice is a formal billing request that records the transaction for accounts receivable and tax collection purposes.
+### وانفجرت الخلافات القانونية والمالية
+يكون عرض الأسعار ملزمًا قانونًا بمجرد قبوله من قبل العميل، مما يعني أنه لا يمكنك تغيير السعر النهائي. التقدير ليس ملزمًا ويمكن أن يتغير مع توسع نطاق المشروع. الفاتورة هي طلب فوترة رسمي يسجل المعاملة لأغراض الحسابات المدينة وتحصيل الضرائب.
 
-### The Project Lifecycle Workflow: Quote to Payment
-The standard business invoicing pipeline runs as follows: First, discuss the project scope and issue an Estimate. Second, once client scope is clarified, issue a formal Quote. Third, once services are finalized or milestones are hit, convert the quote into an Invoice to collect the funds.
+### سير عمل دورة حياة المشروع: عرض الأسعار حتى الدفع
+يتم تشغيل المسار القياسي لفواتير الأعمال على النحو التالي: أولاً، ناقش نطاق المشروع وأصدر تقديرًا. ثانيًا، بمجرد توضيح نطاق العميل، قم بإصدار عرض أسعار رسمي. ثالثًا، بمجرد الانتهاء من الخدمات أو الوصول إلى المعالم الرئيسية، قم بتحويل عرض الأسعار إلى فاتورة لجمع الأموال.
 
-### When Should You Send an Estimate vs. Invoice?
-Send an Estimate early in discussions to align on budget ranges. Send an Invoice ONLY after the work has been completed or according to milestone schedules agreed in the initial contract.
+### متى يجب عليك إرسال تقدير مقابل الفاتورة؟
+أرسل تقديرًا مبكرًا في المناقشات للتوافق مع نطاقات الميزانية. أرسل الفاتورة فقط بعد اكتمال العمل أو وفقًا للجداول الزمنية المتفق عليها في العقد الأولي.
 
-### Generating Quotes and Invoices Online
-Using InvoiceOnlineTool, you can easily toggle template layouts to act as quotes, estimates, or invoices. You can manage drafts directly from your dashboard and convert estimate details to billing structures with a single click.
+### إنشاء عروض الأسعار والفواتير عبر الإنترنت
+باستخدام InvoiceOnlineTool، يمكنك بسهولة تبديل تخطيطات القالب لتعمل كعروض أسعار أو تقديرات أو فواتير. يمكنك إدارة المسودات مباشرة من لوحة المعلومات الخاصة بك وتحويل تفاصيل التقدير إلى هياكل الفوترة بنقرة واحدة.

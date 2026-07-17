@@ -1,24 +1,24 @@
 ---
-title: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaTitle: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaDescription: "Confused between estimates, invoices, and quotes? Learn the differences, legal status, and when to send each document to clients."
-category: "Billing Workflows"
+title: "অনুমান বনাম চালান বনাম উদ্ধৃতি: কখন কোনটি ব্যবহার করবেন?"
+metaTitle: "অনুমান বনাম চালান বনাম উদ্ধৃতি: কখন কোনটি ব্যবহার করবেন?"
+metaDescription: "অনুমান, চালান এবং উদ্ধৃতিগুলির মধ্যে বিভ্রান্ত? পার্থক্য, আইনি অবস্থা এবং ক্লায়েন্টদের কাছে প্রতিটি নথি কখন পাঠাতে হবে তা জানুন।"
+category: "বিলিং কর্মপ্রবাহ"
 date: "July 17, 2026"
-slug: "invoice-estimate"
+slug: "চালান-অনুমান"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining Quotes, Estimates, and Invoices
-Many freelancers and small business owners use quotes, estimates, and invoices interchangeably, but they serve completely different purposes in the sales funnel. A quote is a fixed-price offer, an estimate is a rough price guess, and an invoice is a binding request for payment once services are performed.
+### উদ্ধৃতি, অনুমান, এবং চালান সংজ্ঞায়িত করা
+অনেক ফ্রিল্যান্সার এবং ছোট ব্যবসার মালিকরা বিনিময়যোগ্যভাবে উদ্ধৃতি, অনুমান এবং চালান ব্যবহার করে, কিন্তু তারা বিক্রয় ফানেলে সম্পূর্ণ ভিন্ন উদ্দেশ্যে পরিবেশন করে। একটি উদ্ধৃতি হল একটি নির্দিষ্ট-মূল্যের অফার, একটি অনুমান হল একটি মোটামুটি মূল্য অনুমান, এবং একটি চালান হল পরিষেবাগুলি সঞ্চালিত হওয়ার পরে অর্থপ্রদানের জন্য একটি বাধ্যতামূলক অনুরোধ৷
 
-### The Legal and Financial Differences Exploded
-A quote is legally binding once accepted by the client, meaning you cannot change the final price. An estimate is not binding and can change as project scope expands. An invoice is a formal billing request that records the transaction for accounts receivable and tax collection purposes.
+### আইনি এবং আর্থিক পার্থক্য বিস্ফোরিত
+একটি উদ্ধৃতি ক্লায়েন্ট দ্বারা একবার গৃহীত হলে আইনত বাধ্যতামূলক, যার অর্থ আপনি চূড়ান্ত মূল্য পরিবর্তন করতে পারবেন না। একটি অনুমান বাধ্যতামূলক নয় এবং প্রকল্পের সুযোগ প্রসারিত হওয়ার সাথে সাথে পরিবর্তন হতে পারে। একটি চালান হল একটি আনুষ্ঠানিক বিলিং অনুরোধ যা প্রাপ্য অ্যাকাউন্ট এবং ট্যাক্স সংগ্রহের উদ্দেশ্যে লেনদেন রেকর্ড করে।
 
-### The Project Lifecycle Workflow: Quote to Payment
-The standard business invoicing pipeline runs as follows: First, discuss the project scope and issue an Estimate. Second, once client scope is clarified, issue a formal Quote. Third, once services are finalized or milestones are hit, convert the quote into an Invoice to collect the funds.
+### প্রজেক্ট লাইফসাইকেল ওয়ার্কফ্লো: পেমেন্টের উদ্ধৃতি
+স্ট্যান্ডার্ড বিজনেস ইনভয়েসিং পাইপলাইন নিম্নরূপ চালিত হয়: প্রথমে, প্রকল্পের সুযোগ নিয়ে আলোচনা করুন এবং একটি অনুমান জারি করুন। দ্বিতীয়ত, একবার ক্লায়েন্টের সুযোগ স্পষ্ট হয়ে গেলে, একটি আনুষ্ঠানিক উদ্ধৃতি জারি করুন। তৃতীয়ত, একবার পরিষেবাগুলি চূড়ান্ত হয়ে গেলে বা মাইলস্টোন হিট হয়ে গেলে, তহবিল সংগ্রহের জন্য উদ্ধৃতিটিকে একটি চালানে রূপান্তর করুন৷
 
-### When Should You Send an Estimate vs. Invoice?
-Send an Estimate early in discussions to align on budget ranges. Send an Invoice ONLY after the work has been completed or according to milestone schedules agreed in the initial contract.
+### কখন আপনার একটি অনুমান বনাম চালান পাঠাতে হবে?
+বাজেট রেঞ্জে সারিবদ্ধ করার জন্য আলোচনার প্রথম দিকে একটি অনুমান পাঠান। কাজ শেষ হওয়ার পরে বা প্রাথমিক চুক্তিতে সম্মত মাইলফলক সময়সূচী অনুযায়ী শুধুমাত্র একটি চালান পাঠান।
 
-### Generating Quotes and Invoices Online
-Using InvoiceOnlineTool, you can easily toggle template layouts to act as quotes, estimates, or invoices. You can manage drafts directly from your dashboard and convert estimate details to billing structures with a single click.
+### অনলাইনে উদ্ধৃতি এবং চালান তৈরি করা হচ্ছে
+InvoiceOnlineTool ব্যবহার করে, আপনি সহজেই উদ্ধৃতি, অনুমান বা চালান হিসাবে কাজ করতে টেমপ্লেট লেআউটগুলি টগল করতে পারেন। আপনি আপনার ড্যাশবোর্ড থেকে সরাসরি ড্রাফ্ট পরিচালনা করতে পারেন এবং আনুমানিক বিবরণকে বিলিং স্ট্রাকচারে রূপান্তর করতে পারেন এক ক্লিকে।

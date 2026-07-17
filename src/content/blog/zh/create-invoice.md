@@ -1,24 +1,24 @@
 ---
-title: "How to Write a Professional Invoice: Step-by-Step Billing Guide"
-metaTitle: "How to Write an Invoice: Step-by-Step Billing Guide"
-metaDescription: "Learn how to create invoices for your business. Step-by-step instructions on invoice details, client info, terms, and tax regulations."
-category: "Invoicing Basics"
+title: "如何撰写专业发票：分步计费指南"
+metaTitle: "如何编写发票：分步计费指南"
+metaDescription: "了解如何为您的企业创建发票。有关发票详细信息、客户信息、条款和税务法规的分步说明。"
+category: "发票基础知识"
 date: "July 17, 2026"
-slug: "create-invoice"
+slug: "创建发票"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### What is an Invoice and Why Do You Need It?
-An invoice is a legally binding financial document issued by a seller (such as a freelancer or small business) to a buyer. It details the products or services provided, the quantities, the agreed prices, and the payment terms. Invoices serve multiple purposes: they request payment from clients, act as a record for tax and audit purposes, and help track company revenue streams.
+### 什么是发票以及为什么需要它？
+发票是卖方（例如自由职业者或小型企业）向买方签发的具有法律约束力的财务文件。它详细说明了所提供的产品或服务、数量、商定的价格和付款条件。发票有多种用途：它们要求客户付款，作为税务和审计目的的记录，并帮助跟踪公司的收入流。
 
-### Key Components of a Professional Invoice
-To ensure your invoices are legally compliant and look professional, you must include a standard set of elements: a unique invoice number for reference, the issue and due dates, complete contact info for both you and your client, an itemized list of products or services with pricing, and your payment details.
+### 专业发票的关键组成部分
+为了确保您的发票合法合规且看起来专业，您必须包含一组标准元素：供参考的唯一发票编号、开具日期和到期日期、您和您的客户的完整联系信息、包含定价的产品或服务的详细列表以及您的付款详细信息。
 
-### How to Structure Your Billing Information
-Start with your business branding: place your logo at the top left or top right to make a strong impression. Below that, write "INVOICE" in bold, followed by your company name, email, phone, and physical address. Ensure your client's billing details are clearly grouped under a "Bill To" header, specifying their company name, email, and address.
+### 如何构建您的账单信息
+从您的企业品牌开始：将您的徽标放在左上角或右上角以给人留下深刻的印象。在其下方，以粗体写下“发票”，然后是您的公司名称、电子邮件、电话和实际地址。确保客户的账单详细信息清晰地分组在“账单收件人”标题下，并指定他们的公司名称、电子邮件和地址。
 
-### Setting Clear Payment Terms & Instructions
-Specify payment expectations to prevent collection friction. State your payment terms (e.g. Net 15, Net 30, or "Due on Receipt") clearly. Always provide bank routing numbers, IBAN details, or direct payment platform links to make it as simple as possible for clients to send funds.
+### 设定明确的付款条款和说明
+指定付款预期以防止收款摩擦。明确说明您的付款条件（例如 Net 15、Net 30 或“收到后到期”）。始终提供银行路由号码、IBAN 详细信息或直接支付平台链接，以使客户能够尽可能简单地发送资金。
 
-### Creating Your First Invoice in 30 Seconds
-Instead of manually compiling invoices in Excel or Word, you can use our 100% free invoice generator. Simply enter your company details, add your client’s address, list your service line items, set the tax rates, and download a clean, high-resolution PDF instantly with zero platform branding.
+### 30 秒内创建您的第一张发票
+您可以使用我们 100% 免费的发票生成器，而不是在 Excel 或 Word 中手动编译发票。只需输入您的公司详细信息、添加客户地址、列出您的服务项目、设置税率，然后立即下载干净、高分辨率的 PDF，平台品牌为零。

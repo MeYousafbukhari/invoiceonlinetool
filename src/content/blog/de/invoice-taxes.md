@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "Leitfaden zur Steuerrechnung: Umsatzsteuer- und GST-Konformitätsregeln"
+metaTitle: "Leitfaden zur Steuerrechnung: Umsatzsteuer- und GST-Konformitätsregeln"
+metaDescription: "Beherrschen Sie die Steuerkonformität bei der Abrechnung. Erfahren Sie mehr über die Mehrwertsteuer-, GST- und Umsatzsteuerregeln und erfahren Sie, wie Sie Steuerrechnungen für kleine Unternehmen formatieren."
+category: "Steuern & Compliance"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "rechnungssteuern"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### Steuerrechnungen im Vergleich zu einfachen Rechnungen verstehen
+Eine Steuerrechnung ist ein spezieller Rechnungstyp, der Details zu steuerpflichtigen Transaktionen enthält. Im Gegensatz zu herkömmlichen einfachen Abrechnungsbelegen muss eine Steuerrechnung den angewandten Steuersatz explizit angeben, den berechneten Steuerbetrag ausweisen und die formellen Steuerregistrierungsnummern (z. B. Umsatzsteuer-Registrierung oder GSTIN) beider Parteien angeben, um für eine Steuerrückforderung in Frage zu kommen.
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### So funktioniert die Mehrwertsteuer bei der Rechnungsstellung (Großbritannien, EU und International)
+Wenn Sie innerhalb des Vereinigten Königreichs oder der Europäischen Union tätig sind und für die Mehrwertsteuer registriert sind, sind Sie gesetzlich verpflichtet, auf Ihrer Rechnung Mehrwertsteuer anzugeben. Ihre Rechnungen müssen Ihren Mehrwertsteuersatz (z. B. 20 % Standardsatz im Vereinigten Königreich), die Nettozwischensumme, den genauen Mehrwertsteuersatz und den Gesamtbruttobetrag enthalten. Denken Sie daran, Ihre 9-stellige britische Umsatzsteuer-Identifikationsnummer oder Ihren EU-Präfixcode anzugeben.
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### GST-Rechnung richtig einrichten
+In Ländern wie Australien, Neuseeland, Kanada und Indien wird die Waren- und Dienstleistungssteuer (GST) erhoben. In Indien müssen Sie beispielsweise Ihre CGST, SGST oder IGST zusammen mit Ihrer 15-stelligen GSTIN kategorisieren, je nachdem, ob der Verkauf innerhalb oder zwischen Bundesstaaten erfolgt.
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### Welche Steuerinformationen müssen angezeigt werden?
+Jede konforme Steuerrechnung muss Folgendes enthalten: die gut sichtbar angebrachten Worte „STEUERRECHNUNG“, den Steuerbetrag, der als separate Spalte oder Zeile aufgeführt ist, den Steuersatz für jeden einzelnen Posten und die offiziellen Körperschaftssteuer-Identifikationsnummern beider Unternehmen.
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### Automatische Steuerberechnungen mit InvoiceOnlineTool
+Um menschliche mathematische Fehler bei der Berechnung von Steuersätzen mit mehreren Posten zu vermeiden, übernimmt unser kostenloser Generator die gesamte Steuerarithmetik. Sie können benutzerdefinierte Steuerprozentsätze pro Einzelposten oder global konfigurieren und die Aktualisierung der Zwischensummen vor dem Export in Echtzeit beobachten.

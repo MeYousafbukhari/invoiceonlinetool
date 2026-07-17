@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "税务发票指南：增值税和消费税合规规则"
+metaTitle: "税务发票指南：增值税和消费税合规规则"
+metaDescription: "掌握计费中的税务合规性。了解增值税、商品及服务税和销售税规则，以及如何格式化小型企业的税务发票。"
+category: "税务与合规"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "发票税"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### 了解税务发票与简单发票
+税务发票是一种特殊的发票类型，显示应税交易的详细信息。与标准的简单帐单不同，税务发票必须明确列出所适用的税率，显示计算出的税额，并注明双方的正式税务登记号（如增值税登记或 GSTIN），才有资格获得退税。
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### 增值税在发票中的运作方式（英国、欧盟和国际）
+如果您在英国或欧盟境内运营并注册了增值税，则法律要求您在帐单中缴纳增值税。您的发票必须注明您的增值税税率（例如，英国为 20% 标准税率），并显示净小计、确切的增值税费用和总金额。请记住附上您的 9 位英国增值税号码或欧盟前缀代码。
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### 正确设置 GST 发票
+澳大利亚、新西兰、加拿大和印度等国家/地区适用商品及服务税 (GST)。例如，在印度，您必须根据销售是州内还是州际销售对 CGST、SGST 或 IGST 以及 15 位 GSTIN 进行分类。
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### 必须显示哪些税务信息？
+每张合规的税务发票必须包含：突出显示的“税务发票”字样、作为单独的列或行项目列出的税额、每个单独项目的税率以及两家企业的官方公司税务识别号。
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### 使用 InvoiceOnlineTool 自动计算税务
+为了避免在计算多项目税率时出现人为数学错误，我们的免费生成器可以处理所有税收算术。您可以为每个行项目或全局配置自定义税率，并在导出前实时查看小计更新。

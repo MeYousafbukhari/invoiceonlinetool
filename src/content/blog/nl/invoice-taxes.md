@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "Gids voor belastingfacturering: regels voor naleving van btw en GST"
+metaTitle: "Gids voor belastingfacturering: regels voor naleving van btw en GST"
+metaDescription: "Beheers de belastingnaleving bij facturering. Leer btw-, GST- en omzetbelastingregels en hoe u belastingfacturen voor kleine bedrijven opmaakt."
+category: "Belastingen en compliance"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "factuur-belastingen"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### Belastingfacturen versus eenvoudige facturen begrijpen
+Een belastingfactuur is een gespecialiseerd factuurtype dat details van belastbare transacties weergeeft. In tegenstelling tot standaard eenvoudige factuurbewijzen moet een belastingfactuur expliciet het toegepaste belastingtarief specificeren, het berekende belastingbedrag weergeven en de formele belastingregistratienummers (zoals btw-registratie of GSTIN) van beide partijen vermelden om in aanmerking te komen voor belastingteruggave.
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### Hoe BTW werkt bij facturering (VK, EU en internationaal)
+Als u binnen het Verenigd Koninkrijk of de Europese Unie actief bent en voor BTW geregistreerd bent, bent u wettelijk verplicht om BTW op uw facturering toe te passen. Op uw facturen moet uw BTW-tarief worden vermeld (bijvoorbeeld het standaardtarief van 20% in het Verenigd Koninkrijk), het netto subtotaal, het exacte BTW-tarief en het totale brutobedrag. Vergeet niet uw 9-cijferige Britse BTW-nummer of EU-voorvoegselcode te vermelden.
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### GST-facturering correct instellen
+In landen als Australië, Nieuw-Zeeland, Canada en India wordt Goods and Services Tax (GST) toegepast. In India moet u bijvoorbeeld uw CGST, SGST of IGST categoriseren, afhankelijk van of de verkoop intrastatelijk of interstatelijk is, samen met uw 15-cijferige GSTIN.
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### Welke belastinggegevens moeten worden weergegeven?
+Elke conforme belastingfactuur moet het volgende bevatten: de woorden 'BELASTINGSFACTUUR' prominent weergegeven, het belastingbedrag vermeld als een afzonderlijke kolom of regelitem, het belastingtarief voor elk afzonderlijk item en de officiële vennootschapsbelastingidentificatienummers van beide bedrijven.
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### Automatische belastingberekeningen met InvoiceOnlineTool
+Om menselijke wiskundige fouten te voorkomen bij het berekenen van belastingtarieven voor meerdere artikelen, verwerkt onze gratis generator alle belastingberekeningen. U kunt aangepaste belastingpercentages per regelitem of globaal configureren en zien hoe de subtotalen in realtime worden bijgewerkt voordat u deze exporteert.

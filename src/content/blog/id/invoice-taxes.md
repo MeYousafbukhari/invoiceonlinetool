@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "Panduan Faktur Pajak: Aturan Kepatuhan PPN & GST"
+metaTitle: "Panduan Faktur Pajak: Aturan Kepatuhan PPN & GST"
+metaDescription: "Kuasai kepatuhan pajak dalam penagihan. Pelajari aturan PPN, GST, dan pajak penjualan, serta cara memformat faktur pajak untuk usaha kecil."
+category: "Pajak & Kepatuhan"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "faktur-pajak"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### Pengertian Faktur Pajak vs Faktur Sederhana
+Faktur pajak adalah jenis faktur khusus yang menunjukkan rincian transaksi kena pajak. Berbeda dengan slip tagihan standar yang sederhana, faktur pajak harus secara eksplisit memerinci tarif pajak yang berlaku, menunjukkan jumlah pajak yang dihitung, dan mencantumkan nomor pendaftaran pajak formal (seperti Pendaftaran PPN atau GSTIN) dari kedua belah pihak agar memenuhi syarat untuk reklamasi pajak.
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### Cara Kerja PPN dalam Faktur (Inggris Raya, UE, & Internasional)
+Jika Anda beroperasi di Inggris atau Uni Eropa dan terdaftar untuk PPN, Anda diwajibkan secara hukum untuk menerapkan Pajak Pertambahan Nilai pada tagihan Anda. Faktur Anda harus mencantumkan tarif PPN Anda (misalnya, tarif standar 20% di Inggris), menunjukkan subtotal bersih, biaya PPN yang sebenarnya, dan total jumlah kotor. Ingatlah untuk menyertakan 9 digit nomor PPN Inggris atau kode awalan UE.
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### Menyiapkan Faktur GST dengan Benar
+Di negara-negara seperti Australia, Selandia Baru, Kanada, dan India, Pajak Barang dan Jasa (GST) diterapkan. Di India, misalnya, Anda harus mengategorikan CGST, SGST, atau IGST bergantung pada apakah penjualan tersebut dilakukan dalam negara bagian atau antar negara bagian, bersama dengan 15 digit GSTIN Anda.
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### Informasi Pajak Apa yang Harus Ditampilkan?
+Setiap faktur pajak yang sesuai harus memuat: kata "FAKTUR PAJAK" yang ditampilkan dengan jelas, jumlah pajak yang dicantumkan sebagai kolom atau item baris terpisah, tarif pajak untuk setiap item, dan nomor pengenal pajak perusahaan resmi dari kedua bisnis.
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### Perhitungan Pajak Otomatis dengan InvoiceOnlineTool
+Untuk menghindari kesalahan matematis manusia saat menghitung tarif pajak multi-item, generator gratis kami menangani semua aritmatika pajak. Anda dapat mengonfigurasi persentase pajak khusus per item baris atau secara global, dan melihat subtotal diperbarui secara real-time sebelum diekspor.

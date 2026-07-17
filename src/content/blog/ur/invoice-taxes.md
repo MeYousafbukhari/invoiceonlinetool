@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "ٹیکس انوائسنگ گائیڈ: VAT اور GST تعمیل کے قواعد"
+metaTitle: "ٹیکس انوائسنگ گائیڈ: VAT اور GST تعمیل کے قواعد"
+metaDescription: "بلنگ میں ٹیکس کی تعمیل کا ماسٹر۔ VAT، GST، اور سیلز ٹیکس کے قوانین، اور چھوٹے کاروباروں کے لیے ٹیکس انوائس کو فارمیٹ کرنے کا طریقہ سیکھیں۔"
+category: "ٹیکس اور تعمیل"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "انوائس-ٹیکس"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### ٹیکس انوائسز بمقابلہ سادہ انوائس کو سمجھنا
+ٹیکس انوائس ایک خصوصی انوائس کی قسم ہے جو قابل ٹیکس لین دین کی تفصیلات دکھاتی ہے۔ معیاری سادہ بلنگ سلپس کے برعکس، ٹیکس انوائس کو واضح طور پر لاگو ٹیکس کی شرح کو آئٹمائز کرنا چاہیے، ٹیکس کی حساب سے رقم ظاہر کرنا چاہیے، اور ٹیکس کی بحالی کے لیے اہل ہونے کے لیے دونوں فریقوں کے رسمی ٹیکس رجسٹریشن نمبر (جیسے VAT رجسٹریشن یا GSTIN) بیان کرنا چاہیے۔
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### انوائسنگ میں VAT کیسے کام کرتا ہے (برطانیہ، یورپی یونین، اور بین الاقوامی)
+اگر آپ UK یا یورپی یونین کے اندر کام کرتے ہیں اور VAT کے لیے رجسٹرڈ ہیں، تو آپ کو قانونی طور پر اپنی بلنگ پر ویلیو ایڈڈ ٹیکس لاگو کرنا ہوگا۔ آپ کے انوائسز میں آپ کی VAT کی شرح (مثال کے طور پر، UK میں 20% معیاری شرح) بیان کرنی چاہیے، خالص ذیلی کل، عین مطابق VAT چارج، اور کل مجموعی رقم دکھائیں۔ اپنا 9 ہندسوں والا UK VAT نمبر یا EU سابقہ ​​کوڈ شامل کرنا یاد رکھیں۔
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### جی ایس ٹی انوائسنگ کو درست طریقے سے ترتیب دینا
+آسٹریلیا، نیوزی لینڈ، کینیڈا، اور ہندوستان جیسے ممالک میں، سامان اور خدمات ٹیکس (GST) لاگو ہوتا ہے۔ ہندوستان میں، مثال کے طور پر، آپ کو اپنے CGST، SGST، یا IGST کی اس بات پر منحصر ہے کہ آیا فروخت انٹرا اسٹیٹ ہے یا بین ریاستی، آپ کے 15 ہندسوں کے GSTIN کے ساتھ۔
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### ٹیکس کی کون سی معلومات ظاہر کی جانی چاہیے؟
+ہر کمپلائنٹ ٹیکس انوائس پر مشتمل ہونا چاہیے: نمایاں طور پر دکھائے گئے الفاظ "TAX INVOICE"، ایک علیحدہ کالم یا لائن آئٹم کے طور پر درج ٹیکس کی رقم، ہر انفرادی آئٹم کے لیے ٹیکس کی شرح، اور دونوں کاروباروں کے سرکاری کارپوریٹ ٹیکس شناخت کنندہ نمبر۔
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### InvoiceOnlineTool کے ساتھ خودکار ٹیکس کا حساب
+کثیر آئٹم ٹیکس کی شرحوں کا حساب لگاتے وقت انسانی ریاضی کی غلطیوں سے بچنے کے لیے، ہمارا مفت جنریٹر ٹیکس کے تمام ریاضی کو ہینڈل کرتا ہے۔ آپ اپنی مرضی کے مطابق ٹیکس فیصد فی لائن آئٹم یا عالمی سطح پر کنفیگر کر سکتے ہیں، اور ایکسپورٹ سے پہلے ریئل ٹائم میں ذیلی ٹوٹل اپ ڈیٹ دیکھ سکتے ہیں۔

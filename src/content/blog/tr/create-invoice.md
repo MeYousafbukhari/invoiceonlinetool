@@ -1,24 +1,24 @@
 ---
-title: "How to Write a Professional Invoice: Step-by-Step Billing Guide"
-metaTitle: "How to Write an Invoice: Step-by-Step Billing Guide"
-metaDescription: "Learn how to create invoices for your business. Step-by-step instructions on invoice details, client info, terms, and tax regulations."
-category: "Invoicing Basics"
+title: "Profesyonel Fatura Nasıl Yazılır: Adım Adım Faturalandırma Kılavuzu"
+metaTitle: "Fatura Nasıl Yazılır: Adım Adım Faturalandırma Kılavuzu"
+metaDescription: "İşletmeniz için nasıl fatura oluşturacağınızı öğrenin. Fatura ayrıntıları, müşteri bilgileri, şartlar ve vergi düzenlemeleri hakkında adım adım talimatlar."
+category: "Faturalandırmanın Temelleri"
 date: "July 17, 2026"
-slug: "create-invoice"
+slug: "fatura-oluştur"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### What is an Invoice and Why Do You Need It?
-An invoice is a legally binding financial document issued by a seller (such as a freelancer or small business) to a buyer. It details the products or services provided, the quantities, the agreed prices, and the payment terms. Invoices serve multiple purposes: they request payment from clients, act as a record for tax and audit purposes, and help track company revenue streams.
+### Fatura nedir ve neden buna ihtiyacınız var?
+Fatura, bir satıcı (serbest çalışan veya küçük işletme gibi) tarafından alıcıya verilen, yasal olarak bağlayıcı bir mali belgedir. Sağlanan ürün veya hizmetleri, miktarları, mutabakata varılan fiyatları ve ödeme koşullarını ayrıntılarıyla belirtir. Faturalar birçok amaca hizmet eder: Müşterilerden ödeme talep eder, vergi ve denetim amacıyla kayıt görevi görür ve şirketin gelir akışlarının izlenmesine yardımcı olur.
 
-### Key Components of a Professional Invoice
-To ensure your invoices are legally compliant and look professional, you must include a standard set of elements: a unique invoice number for reference, the issue and due dates, complete contact info for both you and your client, an itemized list of products or services with pricing, and your payment details.
+### Profesyonel Faturanın Temel Bileşenleri
+Faturalarınızın yasal olarak uyumlu olduğundan ve profesyonel göründüğünden emin olmak için standart bir dizi öğe eklemelisiniz: referans için benzersiz bir fatura numarası, düzenleme ve son tarihler, hem sizin hem de müşteriniz için eksiksiz iletişim bilgileri, fiyatla birlikte ürün veya hizmetlerin ayrıntılı bir listesi ve ödeme ayrıntılarınız.
 
-### How to Structure Your Billing Information
-Start with your business branding: place your logo at the top left or top right to make a strong impression. Below that, write "INVOICE" in bold, followed by your company name, email, phone, and physical address. Ensure your client's billing details are clearly grouped under a "Bill To" header, specifying their company name, email, and address.
+### Fatura Bilgilerinizi Nasıl Yapılandırabilirsiniz?
+İşletmenizin markalaşmasıyla başlayın: güçlü bir izlenim bırakmak için logonuzu sol üst veya sağ üst köşeye yerleştirin. Bunun altına kalın harflerle "FATURA" yazın ve ardından şirketinizin adını, e-posta adresini, telefonunu ve fiziksel adresini yazın. Müşterinizin fatura ayrıntılarının, şirket adını, e-posta adresini ve adresini belirterek "Fatura Alıcısı" başlığı altında açıkça gruplandığından emin olun.
 
-### Setting Clear Payment Terms & Instructions
-Specify payment expectations to prevent collection friction. State your payment terms (e.g. Net 15, Net 30, or "Due on Receipt") clearly. Always provide bank routing numbers, IBAN details, or direct payment platform links to make it as simple as possible for clients to send funds.
+### Net Ödeme Koşulları ve Talimatlarını Ayarlama
+Tahsilat anlaşmazlıklarını önlemek için ödeme beklentilerini belirtin. Ödeme koşullarınızı açıkça belirtin (ör. Net 15, Net 30 veya "Makbuzda Vadesi"). Müşterilerin para göndermesini mümkün olduğunca kolaylaştırmak için her zaman banka yönlendirme numaralarını, IBAN ayrıntılarını veya doğrudan ödeme platformu bağlantılarını sağlayın.
 
-### Creating Your First Invoice in 30 Seconds
-Instead of manually compiling invoices in Excel or Word, you can use our 100% free invoice generator. Simply enter your company details, add your client’s address, list your service line items, set the tax rates, and download a clean, high-resolution PDF instantly with zero platform branding.
+### 30 Saniyede İlk Faturanızı Oluşturun
+Faturaları Excel veya Word'de manuel olarak derlemek yerine %100 ücretsiz fatura oluşturucumuzu kullanabilirsiniz. Basitçe şirket ayrıntılarınızı girin, müşterinizin adresini ekleyin, hizmet satır öğelerinizi listeleyin, vergi oranlarını ayarlayın ve sıfır platform markalamayla anında temiz, yüksek çözünürlüklü bir PDF indirin.

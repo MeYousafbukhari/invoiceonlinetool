@@ -1,24 +1,24 @@
 ---
-title: "How to Write a Professional Invoice: Step-by-Step Billing Guide"
-metaTitle: "How to Write an Invoice: Step-by-Step Billing Guide"
-metaDescription: "Learn how to create invoices for your business. Step-by-step instructions on invoice details, client info, terms, and tax regulations."
-category: "Invoicing Basics"
+title: "কিভাবে একটি পেশাদার চালান লিখতে হয়: ধাপে ধাপে বিলিং গাইড"
+metaTitle: "কিভাবে একটি চালান লিখবেন: ধাপে ধাপে বিলিং গাইড"
+metaDescription: "আপনার ব্যবসার জন্য চালান তৈরি করতে শিখুন। চালানের বিশদ বিবরণ, ক্লায়েন্টের তথ্য, শর্তাবলী এবং ট্যাক্স প্রবিধানের ধাপে ধাপে নির্দেশাবলী।"
+category: "ইনভয়েসিং বেসিক"
 date: "July 17, 2026"
-slug: "create-invoice"
+slug: "চালান-তৈরি-করুন"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### What is an Invoice and Why Do You Need It?
-An invoice is a legally binding financial document issued by a seller (such as a freelancer or small business) to a buyer. It details the products or services provided, the quantities, the agreed prices, and the payment terms. Invoices serve multiple purposes: they request payment from clients, act as a record for tax and audit purposes, and help track company revenue streams.
+### একটি চালান কি এবং কেন আপনার এটি প্রয়োজন?
+একটি চালান হল একটি আইনত বাধ্যতামূলক আর্থিক নথি যা একজন বিক্রেতার দ্বারা জারি করা হয় (যেমন একজন ফ্রিল্যান্সার বা ছোট ব্যবসা) একজন ক্রেতাকে। এটি প্রদত্ত পণ্য বা পরিষেবা, পরিমাণ, সম্মত মূল্য এবং অর্থপ্রদানের শর্তাবলীর বিবরণ দেয়। চালানগুলি একাধিক উদ্দেশ্য পরিবেশন করে: তারা ক্লায়েন্টদের কাছ থেকে অর্থপ্রদানের অনুরোধ করে, ট্যাক্স এবং অডিটের উদ্দেশ্যে একটি রেকর্ড হিসাবে কাজ করে এবং কোম্পানির রাজস্ব স্ট্রীম ট্র্যাক করতে সহায়তা করে।
 
-### Key Components of a Professional Invoice
-To ensure your invoices are legally compliant and look professional, you must include a standard set of elements: a unique invoice number for reference, the issue and due dates, complete contact info for both you and your client, an itemized list of products or services with pricing, and your payment details.
+### একটি পেশাদার চালানের মূল উপাদান
+আপনার চালানগুলি আইনত সম্মত এবং পেশাদার দেখায় তা নিশ্চিত করতে, আপনাকে অবশ্যই উপাদানগুলির একটি মানক সেট অন্তর্ভুক্ত করতে হবে: রেফারেন্সের জন্য একটি অনন্য চালান নম্বর, ইস্যু এবং নির্ধারিত তারিখ, আপনি এবং আপনার ক্লায়েন্ট উভয়ের জন্য সম্পূর্ণ যোগাযোগের তথ্য, মূল্য সহ পণ্য বা পরিষেবাগুলির একটি আইটেমাইজড তালিকা এবং আপনার অর্থপ্রদানের বিবরণ।
 
-### How to Structure Your Billing Information
-Start with your business branding: place your logo at the top left or top right to make a strong impression. Below that, write "INVOICE" in bold, followed by your company name, email, phone, and physical address. Ensure your client's billing details are clearly grouped under a "Bill To" header, specifying their company name, email, and address.
+### কিভাবে আপনার বিলিং তথ্য গঠন
+আপনার ব্যবসার ব্র্যান্ডিং দিয়ে শুরু করুন: একটি শক্তিশালী ছাপ তৈরি করতে আপনার লোগো উপরের বাম বা উপরে ডানদিকে রাখুন। তার নিচে, বোল্ডে "INVOICE" লিখুন, তারপরে আপনার কোম্পানির নাম, ইমেল, ফোন এবং প্রকৃত ঠিকানা লিখুন। নিশ্চিত করুন যে আপনার ক্লায়েন্টের বিলিং বিশদ একটি "বিল টু" শিরোনামের অধীনে স্পষ্টভাবে গোষ্ঠীভুক্ত হয়েছে, তাদের কোম্পানির নাম, ইমেল এবং ঠিকানা উল্লেখ করে৷
 
-### Setting Clear Payment Terms & Instructions
-Specify payment expectations to prevent collection friction. State your payment terms (e.g. Net 15, Net 30, or "Due on Receipt") clearly. Always provide bank routing numbers, IBAN details, or direct payment platform links to make it as simple as possible for clients to send funds.
+### পরিষ্কার অর্থপ্রদানের শর্তাবলী এবং নির্দেশাবলী সেট করা
+সংগ্রহের ঘর্ষণ প্রতিরোধ করতে অর্থপ্রদানের প্রত্যাশা নির্দিষ্ট করুন। আপনার অর্থপ্রদানের শর্তাবলী (যেমন Net 15, Net 30, অথবা "Receipt এর কারণে") স্পষ্টভাবে উল্লেখ করুন। ক্লায়েন্টদের তহবিল পাঠাতে যতটা সম্ভব সহজ করতে সর্বদা ব্যাঙ্ক রাউটিং নম্বর, IBAN বিবরণ, বা সরাসরি পেমেন্ট প্ল্যাটফর্মের লিঙ্কগুলি প্রদান করুন।
 
-### Creating Your First Invoice in 30 Seconds
-Instead of manually compiling invoices in Excel or Word, you can use our 100% free invoice generator. Simply enter your company details, add your client’s address, list your service line items, set the tax rates, and download a clean, high-resolution PDF instantly with zero platform branding.
+### 30 সেকেন্ডের মধ্যে আপনার প্রথম চালান তৈরি করা
+এক্সেল বা ওয়ার্ডে ম্যানুয়ালি ইনভয়েস কম্পাইল করার পরিবর্তে, আপনি আমাদের 100% ফ্রি ইনভয়েস জেনারেটর ব্যবহার করতে পারেন। শুধু আপনার কোম্পানির বিশদ লিখুন, আপনার ক্লায়েন্টের ঠিকানা যোগ করুন, আপনার পরিষেবা লাইন আইটেমগুলি তালিকাভুক্ত করুন, ট্যাক্সের হার সেট করুন এবং শূন্য প্ল্যাটফর্ম ব্র্যান্ডিং সহ অবিলম্বে একটি পরিষ্কার, উচ্চ-রেজোলিউশন PDF ডাউনলোড করুন৷

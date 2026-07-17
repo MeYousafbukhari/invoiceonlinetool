@@ -1,24 +1,24 @@
 ---
-title: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaTitle: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaDescription: "Confused between estimates, invoices, and quotes? Learn the differences, legal status, and when to send each document to clients."
-category: "Billing Workflows"
+title: "Ước tính so với Hóa đơn so với Báo giá: Khi nào nên sử dụng cái nào?"
+metaTitle: "Ước tính so với Hóa đơn so với Báo giá: Khi nào nên sử dụng cái nào?"
+metaDescription: "Nhầm lẫn giữa ước tính, hóa đơn và báo giá? Tìm hiểu sự khác biệt, tình trạng pháp lý và thời điểm gửi từng tài liệu cho khách hàng."
+category: "Quy trình thanh toán"
 date: "July 17, 2026"
-slug: "invoice-estimate"
+slug: "ước-tính-hoá-đơn"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining Quotes, Estimates, and Invoices
-Many freelancers and small business owners use quotes, estimates, and invoices interchangeably, but they serve completely different purposes in the sales funnel. A quote is a fixed-price offer, an estimate is a rough price guess, and an invoice is a binding request for payment once services are performed.
+### Xác định báo giá, ước tính và hóa đơn
+Nhiều người làm việc tự do và chủ doanh nghiệp nhỏ sử dụng báo giá, ước tính và hóa đơn thay thế cho nhau nhưng chúng phục vụ các mục đích hoàn toàn khác nhau trong kênh bán hàng. Báo giá là một đề nghị có giá cố định, ước tính là ước tính giá sơ bộ và hóa đơn là yêu cầu thanh toán ràng buộc sau khi dịch vụ được thực hiện.
 
-### The Legal and Financial Differences Exploded
-A quote is legally binding once accepted by the client, meaning you cannot change the final price. An estimate is not binding and can change as project scope expands. An invoice is a formal billing request that records the transaction for accounts receivable and tax collection purposes.
+### Sự khác biệt về pháp lý và tài chính bùng nổ
+Báo giá sẽ bị ràng buộc về mặt pháp lý sau khi được khách hàng chấp nhận, nghĩa là bạn không thể thay đổi giá cuối cùng. Ước tính không mang tính ràng buộc và có thể thay đổi khi phạm vi dự án mở rộng. Hóa đơn là một yêu cầu thanh toán chính thức ghi lại giao dịch cho các khoản phải thu và mục đích thu thuế.
 
-### The Project Lifecycle Workflow: Quote to Payment
-The standard business invoicing pipeline runs as follows: First, discuss the project scope and issue an Estimate. Second, once client scope is clarified, issue a formal Quote. Third, once services are finalized or milestones are hit, convert the quote into an Invoice to collect the funds.
+### Quy trình làm việc của Vòng đời Dự án: Báo giá để thanh toán
+Quy trình lập hóa đơn kinh doanh tiêu chuẩn hoạt động như sau: Đầu tiên, thảo luận về phạm vi dự án và đưa ra Ước tính. Thứ hai, khi phạm vi khách hàng đã được làm rõ, hãy đưa ra Báo giá chính thức. Thứ ba, sau khi hoàn thành các dịch vụ hoặc đạt được các mốc quan trọng, hãy chuyển báo giá thành Hóa đơn để thu tiền.
 
-### When Should You Send an Estimate vs. Invoice?
-Send an Estimate early in discussions to align on budget ranges. Send an Invoice ONLY after the work has been completed or according to milestone schedules agreed in the initial contract.
+### Khi nào bạn nên gửi ước tính và hóa đơn?
+Gửi Ước tính sớm trong các cuộc thảo luận để điều chỉnh trong phạm vi ngân sách. CHỈ gửi Hóa đơn sau khi công việc đã hoàn thành hoặc theo lịch trình quan trọng đã thỏa thuận trong hợp đồng ban đầu.
 
-### Generating Quotes and Invoices Online
-Using InvoiceOnlineTool, you can easily toggle template layouts to act as quotes, estimates, or invoices. You can manage drafts directly from your dashboard and convert estimate details to billing structures with a single click.
+### Tạo báo giá và hóa đơn trực tuyến
+Sử dụng InvoiceOnlineTool, bạn có thể dễ dàng chuyển đổi bố cục mẫu để hoạt động như báo giá, ước tính hoặc hóa đơn. Bạn có thể quản lý bản nháp trực tiếp từ trang tổng quan của mình và chuyển đổi chi tiết ước tính sang cấu trúc thanh toán chỉ bằng một cú nhấp chuột.

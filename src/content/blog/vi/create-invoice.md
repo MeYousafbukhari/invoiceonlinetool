@@ -1,24 +1,24 @@
 ---
-title: "How to Write a Professional Invoice: Step-by-Step Billing Guide"
-metaTitle: "How to Write an Invoice: Step-by-Step Billing Guide"
-metaDescription: "Learn how to create invoices for your business. Step-by-step instructions on invoice details, client info, terms, and tax regulations."
-category: "Invoicing Basics"
+title: "Cách viết hóa đơn chuyên nghiệp: Hướng dẫn thanh toán từng bước"
+metaTitle: "Cách viết hóa đơn: Hướng dẫn thanh toán từng bước"
+metaDescription: "Tìm hiểu cách tạo hóa đơn cho doanh nghiệp của bạn. Hướng dẫn từng bước về chi tiết hóa đơn, thông tin khách hàng, điều khoản và quy định về thuế."
+category: "Khái niệm cơ bản về lập hóa đơn"
 date: "July 17, 2026"
-slug: "create-invoice"
+slug: "tạo-hóa-đơn"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### What is an Invoice and Why Do You Need It?
-An invoice is a legally binding financial document issued by a seller (such as a freelancer or small business) to a buyer. It details the products or services provided, the quantities, the agreed prices, and the payment terms. Invoices serve multiple purposes: they request payment from clients, act as a record for tax and audit purposes, and help track company revenue streams.
+### Hóa đơn là gì và tại sao bạn cần nó?
+Hóa đơn là một tài liệu tài chính có tính ràng buộc về mặt pháp lý do người bán (chẳng hạn như người làm việc tự do hoặc doanh nghiệp nhỏ) cấp cho người mua. Nó nêu chi tiết các sản phẩm hoặc dịch vụ được cung cấp, số lượng, giá thỏa thuận và điều khoản thanh toán. Hóa đơn phục vụ nhiều mục đích: chúng yêu cầu khách hàng thanh toán, hoạt động như một bản ghi cho mục đích thuế và kiểm toán, đồng thời giúp theo dõi dòng doanh thu của công ty.
 
-### Key Components of a Professional Invoice
-To ensure your invoices are legally compliant and look professional, you must include a standard set of elements: a unique invoice number for reference, the issue and due dates, complete contact info for both you and your client, an itemized list of products or services with pricing, and your payment details.
+### Các thành phần chính của một hóa đơn chuyên nghiệp
+Để đảm bảo hóa đơn của bạn tuân thủ pháp luật và trông chuyên nghiệp, bạn phải bao gồm một bộ yếu tố tiêu chuẩn: số hóa đơn duy nhất để tham khảo, ngày phát hành và ngày đáo hạn, thông tin liên hệ đầy đủ cho cả bạn và khách hàng, danh sách chi tiết các sản phẩm hoặc dịch vụ kèm theo giá cả và chi tiết thanh toán của bạn.
 
-### How to Structure Your Billing Information
-Start with your business branding: place your logo at the top left or top right to make a strong impression. Below that, write "INVOICE" in bold, followed by your company name, email, phone, and physical address. Ensure your client's billing details are clearly grouped under a "Bill To" header, specifying their company name, email, and address.
+### Cách cấu trúc thông tin thanh toán của bạn
+Bắt đầu với việc xây dựng thương hiệu doanh nghiệp của bạn: đặt logo của bạn ở trên cùng bên trái hoặc trên cùng bên phải để tạo ấn tượng mạnh mẽ. Bên dưới, hãy viết đậm "HÓA ĐƠN", theo sau là tên công ty, email, số điện thoại và địa chỉ thực của bạn. Đảm bảo chi tiết thanh toán của khách hàng của bạn được nhóm rõ ràng dưới tiêu đề "Người nhận hóa đơn", chỉ định tên công ty, email và địa chỉ của họ.
 
-### Setting Clear Payment Terms & Instructions
-Specify payment expectations to prevent collection friction. State your payment terms (e.g. Net 15, Net 30, or "Due on Receipt") clearly. Always provide bank routing numbers, IBAN details, or direct payment platform links to make it as simple as possible for clients to send funds.
+### Đặt điều khoản và hướng dẫn thanh toán rõ ràng
+Chỉ định kỳ vọng thanh toán để tránh xung đột trong việc thu nợ. Nêu rõ các điều khoản thanh toán của bạn (ví dụ: Net 15, Net 30 hoặc "Đến hạn khi nhận được"). Luôn cung cấp số định tuyến ngân hàng, chi tiết IBAN hoặc liên kết nền tảng thanh toán trực tiếp để giúp khách hàng gửi tiền đơn giản nhất có thể.
 
-### Creating Your First Invoice in 30 Seconds
-Instead of manually compiling invoices in Excel or Word, you can use our 100% free invoice generator. Simply enter your company details, add your client’s address, list your service line items, set the tax rates, and download a clean, high-resolution PDF instantly with zero platform branding.
+### Tạo hóa đơn đầu tiên của bạn sau 30 giây
+Thay vì biên soạn hóa đơn theo cách thủ công trong Excel hoặc Word, bạn có thể sử dụng trình tạo hóa đơn miễn phí 100% của chúng tôi. Chỉ cần nhập chi tiết công ty của bạn, thêm địa chỉ khách hàng, liệt kê các chi tiết đơn hàng dịch vụ của bạn, đặt thuế suất và tải xuống bản PDF rõ ràng, độ phân giải cao ngay lập tức mà không cần xây dựng thương hiệu nền tảng.

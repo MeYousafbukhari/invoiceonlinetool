@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "Qu'est-ce qu'une facture pro forma ? Définition et bonnes pratiques"
+metaTitle: "Qu'est-ce qu'une facture pro forma ? Définition et bonnes pratiques"
+metaDescription: "Comprenez les factures pro forma, en quoi elles diffèrent des factures commerciales et quand les utiliser pour le commerce international."
+category: "Types de facturation"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "facture-pro-forma"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### Définir la facture pro forma
+Une facture pro forma est un acte de vente préliminaire envoyé aux acheteurs avant une expédition ou une livraison de marchandises. Il s'agit d'un devis détaillé ou d'une déclaration d'intention, indiquant les types et les quantités de marchandises, leur valeur et les frais d'expédition estimés.
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### Facture pro forma et facture commerciale : principales différences
+La différence majeure réside dans la validité juridique et financière. Une facture commerciale est une demande de paiement et est enregistrée en comptes clients. Une facture pro forma ne constitue pas une demande de paiement, n’est pas enregistrée dans les grands livres comptables et ne peut pas être utilisée pour payer des taxes.
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### Principaux cas d'utilisation de la facturation pro forma
+Les factures pro forma sont très utilisées dans le commerce international et l’import/export. Les autorités douanières utilisent des factures pro forma pour estimer les droits de douane et approuver les permis d'importation avant que les marchandises ne traversent les frontières. Ils sont également envoyés aux acheteurs qui ont besoin de documents préalables pour les approbations d'achat internes.
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### Une facture pro forma est-elle juridiquement contraignante ?
+Non, une facture pro forma n'est pas juridiquement contraignante. Cependant, cela établit une compréhension claire des valeurs transactionnelles. Si les conditions changent avant l'expédition, la facture commerciale finale reflétera le prix mis à jour.
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### Créer une facture pro forma en ligne
+Vous pouvez facilement générer des factures pro forma en utilisant notre plateforme en ligne. Étiquetez le document comme « FACTURE PROFORMA » en haut, répertoriez vos valeurs détaillées et enregistrez le brouillon. Une fois l’acheteur confirmé, vous pouvez la mettre à jour vers une facture commerciale standard.

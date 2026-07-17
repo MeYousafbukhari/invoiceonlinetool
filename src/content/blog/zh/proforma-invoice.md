@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "什么是形式发票？定义和最佳实践"
+metaTitle: "什么是形式发票？定义和最佳实践"
+metaDescription: "了解形式发票、它们与商业发票的区别以及何时将其用于国际贸易。"
+category: "发票类型"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "形式发票"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### 定义形式发票
+形式发票是在货物装运或交付之前发送给买方的初步销售单。它充当详细的报价或意向声明，显示货物的类型和数量、价值以及估计的运输成本。
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### 形式发票与商业发票：主要区别
+主要区别在于法律和财务有效性。商业发票是付款请求，记录为应收账款。形式发票不是付款请求，不记录在会计分类账中，也不能用于纳税。
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### 形式发票的主要用例
+形式发票在国际贸易和进出口中大量使用。海关当局在货物跨境之前使用形式发票来估算关税并批准进口许可证。它们还会发送给需要预先提供内部采购批准文件的买家。
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### 形式发票具有法律约束力吗？
+不，形式发票不具有法律约束力。然而，它建立了对交易价值的清晰理解。如果条款在发货前发生变化，最终商业发票将反映更新后的定价。
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### 在线创建形式发票
+您可以使用我们的在线平台轻松生成形式发票。在顶部将文档标记为“形式发票”，列出您的逐项值，然后保存草稿。买家确认后，您可以将其更新为标准商业发票。

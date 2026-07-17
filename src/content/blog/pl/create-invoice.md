@@ -1,24 +1,24 @@
 ---
-title: "How to Write a Professional Invoice: Step-by-Step Billing Guide"
-metaTitle: "How to Write an Invoice: Step-by-Step Billing Guide"
-metaDescription: "Learn how to create invoices for your business. Step-by-step instructions on invoice details, client info, terms, and tax regulations."
-category: "Invoicing Basics"
+title: "Jak wystawić profesjonalną fakturę: przewodnik dotyczący rozliczeń krok po kroku"
+metaTitle: "Jak wystawić fakturę: przewodnik dotyczący rozliczeń krok po kroku"
+metaDescription: "Dowiedz się, jak tworzyć faktury dla swojej firmy. Instrukcje krok po kroku dotyczące szczegółów faktury, danych klienta, warunków i przepisów podatkowych."
+category: "Podstawy fakturowania"
 date: "July 17, 2026"
-slug: "create-invoice"
+slug: "utwórz-fakturę"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### What is an Invoice and Why Do You Need It?
-An invoice is a legally binding financial document issued by a seller (such as a freelancer or small business) to a buyer. It details the products or services provided, the quantities, the agreed prices, and the payment terms. Invoices serve multiple purposes: they request payment from clients, act as a record for tax and audit purposes, and help track company revenue streams.
+### Co to jest faktura i dlaczego jest potrzebna?
+Faktura to prawnie wiążący dokument finansowy wystawiony kupującemu przez sprzedawcę (np. freelancera lub małą firmę). Zawiera szczegółowe informacje na temat dostarczonych produktów lub usług, ilości, uzgodnionych cen i warunków płatności. Faktury służą wielu celom: żądają zapłaty od klientów, służą jako dokument do celów podatkowych i audytowych oraz pomagają śledzić strumienie przychodów firmy.
 
-### Key Components of a Professional Invoice
-To ensure your invoices are legally compliant and look professional, you must include a standard set of elements: a unique invoice number for reference, the issue and due dates, complete contact info for both you and your client, an itemized list of products or services with pricing, and your payment details.
+### Kluczowe elementy profesjonalnej faktury
+Aby mieć pewność, że Twoje faktury są zgodne z prawem i wyglądają profesjonalnie, musisz uwzględnić standardowy zestaw elementów: unikalny numer faktury w celach informacyjnych, datę wystawienia i termin płatności, pełne dane kontaktowe Ciebie i Twojego klienta, szczegółową listę produktów lub usług z cenami oraz szczegóły płatności.
 
-### How to Structure Your Billing Information
-Start with your business branding: place your logo at the top left or top right to make a strong impression. Below that, write "INVOICE" in bold, followed by your company name, email, phone, and physical address. Ensure your client's billing details are clearly grouped under a "Bill To" header, specifying their company name, email, and address.
+### Jak uporządkować informacje rozliczeniowe
+Zacznij od brandingu swojej firmy: umieść swoje logo w lewym górnym lub prawym górnym rogu, aby zrobić dobre wrażenie. Poniżej napisz pogrubioną czcionką „FAKTURA”, a następnie nazwę firmy, adres e-mail, telefon i adres fizyczny. Upewnij się, że szczegóły rozliczeniowe Twojego klienta są wyraźnie pogrupowane w nagłówku „Rozlicz się na”, podając nazwę firmy, adres e-mail i adres.
 
-### Setting Clear Payment Terms & Instructions
-Specify payment expectations to prevent collection friction. State your payment terms (e.g. Net 15, Net 30, or "Due on Receipt") clearly. Always provide bank routing numbers, IBAN details, or direct payment platform links to make it as simple as possible for clients to send funds.
+### Ustawianie jasnych warunków i instrukcji płatności
+Określ oczekiwania dotyczące płatności, aby zapobiec tarciom związanym ze ściąganiem należności. Jasno określ warunki płatności (np. Net 15, Net 30 lub „Termina przy odbiorze”). Zawsze podawaj numery rozliczeniowe banku, dane IBAN lub linki do platform płatności bezpośrednich, aby maksymalnie ułatwić klientom wysyłanie środków.
 
-### Creating Your First Invoice in 30 Seconds
-Instead of manually compiling invoices in Excel or Word, you can use our 100% free invoice generator. Simply enter your company details, add your client’s address, list your service line items, set the tax rates, and download a clean, high-resolution PDF instantly with zero platform branding.
+### Tworzenie pierwszej faktury w 30 sekund
+Zamiast ręcznie zestawiać faktury w Excelu lub Wordzie, możesz skorzystać z naszego w 100% darmowego generatora faktur. Po prostu wprowadź dane swojej firmy, dodaj adres klienta, wymień pozycje usług, ustaw stawki podatkowe i natychmiast pobierz czysty plik PDF w wysokiej rozdzielczości, bez oznakowania platformy.

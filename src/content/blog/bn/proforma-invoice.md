@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "একটি প্রফর্মা চালান কি? সংজ্ঞা এবং সর্বোত্তম অনুশীলন"
+metaTitle: "একটি প্রফর্মা চালান কি? সংজ্ঞা এবং সর্বোত্তম অনুশীলন"
+metaDescription: "প্রফর্মা চালানগুলি বুঝুন, কীভাবে তারা বাণিজ্যিক চালান থেকে আলাদা, এবং কখন আন্তর্জাতিক বাণিজ্যের জন্য তাদের ব্যবহার করতে হবে।"
+category: "চালানের ধরন"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "proforma-চালান"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### প্রফর্মা চালান সংজ্ঞায়িত করা
+একটি প্রোফর্মা চালান হল বিক্রয়ের একটি প্রাথমিক বিল যা ক্রেতাদের কাছে একটি চালান বা পণ্য সরবরাহের আগে পাঠানো হয়। এটি একটি বিশদ উদ্ধৃতি বা অভিপ্রায়ের ঘোষণা হিসাবে কাজ করে, পণ্যের ধরন এবং পরিমাণ, তাদের মূল্য এবং আনুমানিক শিপিং খরচ দেখায়।
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### প্রফর্মা চালান বনাম বাণিজ্যিক চালান: মূল পার্থক্য
+প্রধান পার্থক্য আইনি এবং আর্থিক বৈধতা. একটি বাণিজ্যিক চালান হল অর্থপ্রদানের জন্য একটি অনুরোধ এবং প্রাপ্য অ্যাকাউন্ট হিসাবে রেকর্ড করা হয়। একটি প্রফর্মা চালান অর্থপ্রদানের জন্য একটি অনুরোধ নয়, অ্যাকাউন্টিং লেজারে রেকর্ড করা হয় না এবং ট্যাক্স দিতে ব্যবহার করা যায় না।
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### প্রোফর্মা ইনভয়েসিংয়ের জন্য প্রধান ব্যবহারের ক্ষেত্রে
+প্রফর্মা চালানগুলি আন্তর্জাতিক বাণিজ্য এবং আমদানি/রপ্তানিতে ব্যাপকভাবে ব্যবহৃত হয়। শুল্ক কর্তৃপক্ষ শুল্ক অনুমান করার জন্য প্রফর্মা চালান ব্যবহার করে এবং পণ্যগুলি সীমান্ত অতিক্রম করার আগে আমদানি পারমিট অনুমোদন করে। এগুলি সেই ক্রেতাদের কাছেও পাঠানো হয় যাদের অভ্যন্তরীণ ক্রয়ের অনুমোদনের জন্য অগ্রিম ডকুমেন্টেশন প্রয়োজন।
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### একটি প্রফর্মা চালান আইনত বাধ্যতামূলক?
+না, একটি প্রফর্মা চালান আইনত বাধ্যতামূলক নয়। যাইহোক, এটি লেনদেনের মানগুলির একটি পরিষ্কার বোঝার প্রতিষ্ঠা করে। যদি শিপমেন্টের আগে শর্তগুলি স্থানান্তরিত হয়, চূড়ান্ত বাণিজ্যিক চালান আপডেট করা মূল্য প্রতিফলিত করবে।
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### অনলাইনে একটি প্রফর্মা চালান তৈরি করা
+আপনি আমাদের অনলাইন প্ল্যাটফর্ম ব্যবহার করে সহজেই প্রোফর্মা চালান তৈরি করতে পারেন। ডকুমেন্টটিকে শীর্ষে "প্রোফরমা ইনভয়েস" হিসাবে লেবেল করুন, আপনার আইটেমযুক্ত মানগুলি তালিকাভুক্ত করুন এবং খসড়াটি সংরক্ষণ করুন৷ ক্রেতা নিশ্চিত হয়ে গেলে, আপনি এটিকে একটি আদর্শ বাণিজ্যিক চালানে আপডেট করতে পারেন।

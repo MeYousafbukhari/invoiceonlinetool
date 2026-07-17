@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "Что такое счет-проформа? Определение и лучшие практики"
+metaTitle: "Что такое счет-проформа? Определение и лучшие практики"
+metaDescription: "Поймите счета-проформы, чем они отличаются от коммерческих счетов-фактур и когда их следует использовать в международной торговле."
+category: "Типы выставления счетов"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "счет-проформа"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### Определение счета-проформы
+Счет-проформа — это предварительная счет-фактура, направляемая покупателям перед отгрузкой или доставкой товаров. Он действует как подробное предложение или декларация о намерениях, показывая типы и количества товаров, их стоимость и предполагаемую стоимость доставки.
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### Счет-проформа и коммерческий счет-фактура: ключевые различия
+Основное различие заключается в юридической и финансовой обоснованности. Коммерческий счет-фактура представляет собой требование об оплате и учитывается как дебиторская задолженность. Счет-проформа не является требованием к оплате, не учитывается в книгах бухгалтерского учета и не может быть использован для уплаты налогов.
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### Основные варианты использования предварительных счетов-фактур
+Счета-проформы широко используются в международной торговле и импорте/экспорте. Таможенные органы используют счета-проформы для расчета таможенных пошлин и утверждения разрешений на импорт до того, как товары пересекают границу. Они также рассылаются покупателям, которым требуется предварительная документация для внутреннего одобрения покупки.
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### Имеет ли счет-проформа юридическую силу?
+Нет, счет-проформа не имеет юридической силы. Тем не менее, он устанавливает четкое понимание транзакционных ценностей. Если условия изменятся до отгрузки, в окончательном коммерческом счете будут отражены обновленные цены.
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### Создание счета-проформы онлайн
+Вы можете легко генерировать счета-проформы, используя нашу онлайн-платформу. Пометьте документ вверху как «ПРОФОРМА-СЧЕТ», перечислите детализированные значения и сохраните черновик. Как только покупатель подтвердит, вы можете обновить его до стандартного коммерческого счета.

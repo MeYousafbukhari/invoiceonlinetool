@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "Hướng dẫn lập hóa đơn thuế: Quy tắc tuân thủ VAT & GST"
+metaTitle: "Hướng dẫn lập hóa đơn thuế: Quy tắc tuân thủ VAT & GST"
+metaDescription: "Nắm vững việc tuân thủ thuế trong thanh toán. Tìm hiểu các quy tắc về VAT, GST và thuế bán hàng cũng như cách định dạng hóa đơn thuế cho doanh nghiệp nhỏ."
+category: "Thuế & Tuân thủ"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "thuế-hóa-đơn"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### Hiểu hóa đơn thuế so với hóa đơn đơn giản
+Hóa đơn thuế là loại hóa đơn chuyên dùng thể hiện chi tiết các giao dịch chịu thuế. Không giống như các phiếu thanh toán đơn giản tiêu chuẩn, hóa đơn thuế phải ghi rõ từng khoản thuế suất áp dụng, thể hiện số thuế đã tính và ghi rõ mã số đăng ký thuế chính thức (như Đăng ký VAT hoặc GSTIN) của cả hai bên để đủ điều kiện được hoàn thuế.
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### Cách thức hoạt động của VAT trong lập hóa đơn (Vương quốc Anh, EU và quốc tế)
+Nếu bạn hoạt động bên trong Vương quốc Anh hoặc Liên minh Châu Âu và được đăng ký VAT, thì về mặt pháp lý, bạn phải áp dụng Thuế Giá trị Gia tăng vào hóa đơn của mình. Hóa đơn của bạn phải nêu rõ thuế suất VAT (ví dụ: thuế suất tiêu chuẩn 20% ở Vương quốc Anh), hiển thị tổng phụ ròng, khoản thuế VAT chính xác và tổng số tiền. Hãy nhớ bao gồm số VAT gồm 9 chữ số của Vương quốc Anh hoặc mã tiền tố EU.
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### Thiết lập hóa đơn GST chính xác
+Ở các quốc gia như Úc, New Zealand, Canada và Ấn Độ, Thuế hàng hóa và dịch vụ (GST) được áp dụng. Ví dụ: ở Ấn Độ, bạn phải phân loại CGST, SGST hoặc IGST tùy thuộc vào hoạt động bán hàng trong tiểu bang hay liên tiểu bang, cùng với GSTIN gồm 15 chữ số của bạn.
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### Thông tin thuế nào phải được hiển thị?
+Mỗi hóa đơn thuế tuân thủ phải có: dòng chữ "HÓA ĐƠN THUẾ" được hiển thị nổi bật, số tiền thuế được liệt kê dưới dạng cột hoặc dòng riêng biệt, thuế suất cho từng mặt hàng riêng lẻ và mã số thuế doanh nghiệp chính thức của cả hai doanh nghiệp.
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### Tính thuế tự động với InvoiceOnlineTool
+Để tránh các lỗi toán học của con người khi tính thuế suất cho nhiều mặt hàng, trình tạo miễn phí của chúng tôi xử lý tất cả số học về thuế. Bạn có thể định cấu hình tỷ lệ phần trăm thuế tùy chỉnh cho mỗi mục hàng hoặc trên toàn cầu và xem cập nhật tổng phụ theo thời gian thực trước khi xuất.

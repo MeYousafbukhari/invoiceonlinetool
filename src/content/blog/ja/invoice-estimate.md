@@ -1,24 +1,24 @@
 ---
-title: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaTitle: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaDescription: "Confused between estimates, invoices, and quotes? Learn the differences, legal status, and when to send each document to clients."
-category: "Billing Workflows"
+title: "見積書、請求書、見積書: いつどちらを使用するべきですか?"
+metaTitle: "見積書、請求書、見積書: いつどちらを使用するべきですか?"
+metaDescription: "見積書、請求書、見積り書の間で混乱していませんか?違い、法的ステータス、各文書をいつクライアントに送信するかを学びます。"
+category: "請求ワークフロー"
 date: "July 17, 2026"
-slug: "invoice-estimate"
+slug: "請求書見積"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining Quotes, Estimates, and Invoices
-Many freelancers and small business owners use quotes, estimates, and invoices interchangeably, but they serve completely different purposes in the sales funnel. A quote is a fixed-price offer, an estimate is a rough price guess, and an invoice is a binding request for payment once services are performed.
+### 見積書、見積もり、請求書の定義
+多くのフリーランサーや中小企業経営者は見積書、見積書、請求書を同じ意味で使用していますが、販売目標到達プロセス内ではまったく異なる目的を果たします。見積もりは固定価格の提示であり、見積もりは大まかな価格の推測であり、請求書はサービスが実行された後の拘束力のある支払い要求です。
 
-### The Legal and Financial Differences Exploded
-A quote is legally binding once accepted by the client, meaning you cannot change the final price. An estimate is not binding and can change as project scope expands. An invoice is a formal billing request that records the transaction for accounts receivable and tax collection purposes.
+### 法的および財務上の相違が爆発的に拡大
+見積書は、クライアントが承諾すると法的拘束力を持つため、最終価格を変更することはできません。見積もりには拘束力はなく、プロジェクトの範囲が拡大するにつれて変更される可能性があります。請求書は、売掛金および税金徴収の目的で取引を記録する正式な請求要求です。
 
-### The Project Lifecycle Workflow: Quote to Payment
-The standard business invoicing pipeline runs as follows: First, discuss the project scope and issue an Estimate. Second, once client scope is clarified, issue a formal Quote. Third, once services are finalized or milestones are hit, convert the quote into an Invoice to collect the funds.
+### プロジェクトのライフサイクル ワークフロー: 見積から支払いまで
+標準的なビジネス請求パイプラインは次のように実行されます。まず、プロジェクトの範囲について話し合い、見積もりを発行します。次に、クライアントの範囲が明確になったら、正式な見積書を発行します。 3 番目に、サービスが完了するかマイルストーンに達したら、見積書を請求書に変換して資金を回収します。
 
-### When Should You Send an Estimate vs. Invoice?
-Send an Estimate early in discussions to align on budget ranges. Send an Invoice ONLY after the work has been completed or according to milestone schedules agreed in the initial contract.
+### 見積書と請求書はいつ送信すべきですか?
+予算範囲を調整するために、話し合いの早い段階で見積もりを送信します。請求書は、作業が完了した後、または最初の契約で合意されたマイルストーン スケジュールに従ってのみ送信してください。
 
-### Generating Quotes and Invoices Online
-Using InvoiceOnlineTool, you can easily toggle template layouts to act as quotes, estimates, or invoices. You can manage drafts directly from your dashboard and convert estimate details to billing structures with a single click.
+### オンラインで見積書と請求書を作成する
+InvoiceOnlineTool を使用すると、テンプレートのレイアウトを簡単に切り替えて、見積書、見積書、または請求書として機能させることができます。ダッシュボードから直接下書きを管理し、ワンクリックで見積もりの​​詳細を請求構造に変換できます。

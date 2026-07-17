@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "O que é uma fatura pró-forma? Definição e melhores práticas"
+metaTitle: "O que é uma fatura pró-forma? Definição e melhores práticas"
+metaDescription: "Entenda as faturas pró-forma, como elas diferem das faturas comerciais e quando usá-las no comércio internacional."
+category: "Tipos de faturamento"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "fatura-proforma"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### Definição da fatura pró-forma
+Uma fatura pró-forma é uma nota fiscal de venda preliminar enviada aos compradores antes de uma remessa ou entrega de mercadorias. Funciona como um orçamento detalhado ou uma declaração de intenções, mostrando os tipos e quantidades das mercadorias, seu valor e custos estimados de envio.
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### Fatura pró-forma vs. fatura comercial: principais diferenças
+A principal diferença é a validade jurídica e financeira. Uma fatura comercial é uma solicitação de pagamento e é registrada como contas a receber. Uma fatura pró-forma não é uma solicitação de pagamento, não é registrada nos livros contábeis e não pode ser usada para pagar impostos.
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### Principais casos de uso para faturamento pró-forma
+As faturas pró-forma são muito utilizadas no comércio internacional e na importação/exportação. As autoridades aduaneiras utilizam faturas pró-forma para estimar os direitos aduaneiros e aprovar licenças de importação antes das mercadorias atravessarem as fronteiras. Eles também são enviados a compradores que necessitam de documentação antecipada para aprovações internas de compras.
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### Uma fatura pró-forma é juridicamente vinculativa?
+Não, uma fatura pró-forma não é juridicamente vinculativa. No entanto, estabelece uma compreensão clara dos valores transacionais. Se os termos mudarem antes do envio, a fatura comercial final refletirá o preço atualizado.
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### Criando uma fatura pró-forma online
+Você pode gerar facilmente faturas pró-forma usando nossa plataforma online. Rotule o documento como "FATURA PROFORMA" na parte superior, liste seus valores detalhados e salve o rascunho. Assim que o comprador confirmar, você poderá atualizá-la para uma fatura comercial padrão.

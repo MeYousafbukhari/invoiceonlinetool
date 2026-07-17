@@ -1,24 +1,24 @@
 ---
-title: "How to Write a Professional Invoice: Step-by-Step Billing Guide"
-metaTitle: "How to Write an Invoice: Step-by-Step Billing Guide"
-metaDescription: "Learn how to create invoices for your business. Step-by-step instructions on invoice details, client info, terms, and tax regulations."
-category: "Invoicing Basics"
+title: "전문 송장 작성 방법: 단계별 청구 가이드"
+metaTitle: "송장 작성 방법: 단계별 청구 가이드"
+metaDescription: "귀하의 비즈니스에 대한 송장을 생성하는 방법을 알아보세요. 송장 세부정보, 고객 정보, 약관 및 세금 규정에 대한 단계별 지침입니다."
+category: "인보이스 발행 기본사항"
 date: "July 17, 2026"
-slug: "create-invoice"
+slug: "송장-생성"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### What is an Invoice and Why Do You Need It?
-An invoice is a legally binding financial document issued by a seller (such as a freelancer or small business) to a buyer. It details the products or services provided, the quantities, the agreed prices, and the payment terms. Invoices serve multiple purposes: they request payment from clients, act as a record for tax and audit purposes, and help track company revenue streams.
+### 송장이란 무엇이며 왜 필요한가요?
+송장은 판매자(예: 프리랜서 또는 중소기업)가 구매자에게 발행한 법적 구속력이 있는 금융 문서입니다. 여기에는 제공되는 제품 또는 서비스, 수량, 합의된 가격 및 지불 조건이 자세히 설명되어 있습니다. 송장은 다양한 목적으로 사용됩니다. 고객에게 지불을 요청하고, 세금 및 감사 목적을 위한 기록 역할을 하며, 회사 수익 흐름을 추적하는 데 도움이 됩니다.
 
-### Key Components of a Professional Invoice
-To ensure your invoices are legally compliant and look professional, you must include a standard set of elements: a unique invoice number for reference, the issue and due dates, complete contact info for both you and your client, an itemized list of products or services with pricing, and your payment details.
+### 전문 송장의 주요 구성 요소
+귀하의 송장이 법적 규정을 준수하고 전문적으로 보이도록 하려면 참조용 고유 송장 번호, 발행 및 만기일, 귀하와 고객 모두의 전체 연락처 정보, 가격이 포함된 제품 또는 서비스의 항목별 목록, 결제 세부정보 등 표준 요소 세트를 포함해야 합니다.
 
-### How to Structure Your Billing Information
-Start with your business branding: place your logo at the top left or top right to make a strong impression. Below that, write "INVOICE" in bold, followed by your company name, email, phone, and physical address. Ensure your client's billing details are clearly grouped under a "Bill To" header, specifying their company name, email, and address.
+### 청구 정보를 구성하는 방법
+비즈니스 브랜딩으로 시작하세요. 로고를 왼쪽 상단이나 오른쪽 상단에 배치하여 강한 인상을 남기세요. 그 아래에 굵은 글씨로 "INVOICE"를 적고 그 뒤에 회사 이름, 이메일, 전화번호, 실제 주소를 적습니다. 고객의 청구 세부정보가 회사 이름, 이메일 및 주소를 지정하여 "청구지" 헤더 아래에 명확하게 그룹화되어 있는지 확인하세요.
 
-### Setting Clear Payment Terms & Instructions
-Specify payment expectations to prevent collection friction. State your payment terms (e.g. Net 15, Net 30, or "Due on Receipt") clearly. Always provide bank routing numbers, IBAN details, or direct payment platform links to make it as simple as possible for clients to send funds.
+### 명확한 결제 조건 및 지침 설정
+추심 마찰을 방지하기 위해 지불 기대치를 지정하십시오. 지불 조건(예: Net 15, Net 30 또는 "영수증 지급 기한")을 명확하게 명시하십시오. 고객이 최대한 간단하게 자금을 보낼 수 있도록 항상 은행 라우팅 번호, IBAN 세부정보 또는 직접 결제 플랫폼 링크를 제공하세요.
 
-### Creating Your First Invoice in 30 Seconds
-Instead of manually compiling invoices in Excel or Word, you can use our 100% free invoice generator. Simply enter your company details, add your client’s address, list your service line items, set the tax rates, and download a clean, high-resolution PDF instantly with zero platform branding.
+### 30초 안에 첫 번째 송장 만들기
+Excel이나 Word에서 수동으로 송장을 편집하는 대신 100% 무료 송장 생성기를 사용할 수 있습니다. 회사 세부 정보를 입력하고, 고객 주소를 추가하고, 서비스 항목을 나열하고, 세율을 설정하고, 플랫폼 브랜딩 없이 깨끗한 고해상도 PDF를 즉시 다운로드하세요.

@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "Wat is een proformafactuur? Definitie en beste praktijken"
+metaTitle: "Wat is een proformafactuur? Definitie en beste praktijken"
+metaDescription: "Begrijp proforma-facturen, hoe ze verschillen van handelsfacturen en wanneer u ze voor internationale handel kunt gebruiken."
+category: "Factureringstypen"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "proforma-factuur"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### De proformafactuur definiëren
+Een proformafactuur is een voorlopige verkoopfactuur die voorafgaand aan de verzending of levering van goederen naar kopers wordt verzonden. Het fungeert als een gedetailleerde prijsopgave of intentieverklaring, waarin de soorten en hoeveelheden goederen, hun waarde en de geschatte verzendkosten worden weergegeven.
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### Proforma-factuur versus handelsfactuur: belangrijkste verschillen
+Het belangrijkste verschil is de juridische en financiële geldigheid. Een handelsfactuur is een verzoek tot betaling en wordt geregistreerd als debiteuren. Een proformafactuur is geen betalingsverzoek, wordt niet geregistreerd in de boekhouding en kan niet worden gebruikt om belasting te betalen.
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### Belangrijkste gebruiksscenario's voor proforma-facturering
+Proforma-facturen worden veelvuldig gebruikt in de internationale handel en import/export. Douaneautoriteiten gebruiken proformafacturen om douanerechten te schatten en invoervergunningen goed te keuren voordat de goederen de grens overgaan. Ze worden ook verzonden naar kopers die voorafgaande documentatie nodig hebben voor interne aankoopgoedkeuringen.
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### Is een proformafactuur juridisch bindend?
+Nee, een proformafactuur is niet juridisch bindend. Het geeft echter een duidelijk inzicht in de transactionele waarden. Als de voorwaarden vóór verzending veranderen, zal de definitieve handelsfactuur de bijgewerkte prijs weergeven.
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### Online een proforma-factuur maken
+Via ons online platform kunt u eenvoudig proforma facturen genereren. Label het document bovenaan als 'PROFORMA INVOICE', vermeld uw gespecificeerde waarden en sla het concept op. Zodra de koper dit bevestigt, kunt u deze bijwerken naar een standaard handelsfactuur.

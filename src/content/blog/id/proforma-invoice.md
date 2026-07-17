@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "Apa itu Faktur Proforma? Definisi & Praktik Terbaik"
+metaTitle: "Apa itu Faktur Proforma? Definisi & Praktik Terbaik"
+metaDescription: "Memahami faktur proforma, perbedaannya dengan faktur komersial, dan kapan menggunakannya untuk perdagangan internasional."
+category: "Jenis Faktur"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "faktur-proforma"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### Mendefinisikan Faktur Proforma
+Faktur proforma adalah tagihan penjualan awal yang dikirimkan kepada pembeli sebelum pengiriman atau penyerahan barang. Ini bertindak sebagai kutipan rinci atau pernyataan niat, yang menunjukkan jenis dan jumlah barang, nilainya, dan perkiraan biaya pengiriman.
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### Faktur Proforma vs. Faktur Komersial: Perbedaan Utama
+Perbedaan utamanya adalah validitas hukum dan finansial. Faktur komersial adalah permintaan pembayaran dan dicatat sebagai piutang. Faktur proforma bukan merupakan permintaan pembayaran, tidak dicatat dalam buku besar akuntansi, dan tidak dapat digunakan untuk membayar pajak.
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### Kasus Penggunaan Utama untuk Faktur Proforma
+Faktur proforma banyak digunakan dalam perdagangan internasional dan impor/ekspor. Otoritas bea cukai menggunakan faktur proforma untuk memperkirakan bea masuk dan menyetujui izin impor sebelum barang melintasi perbatasan. Mereka juga dikirim ke pembeli yang memerlukan dokumentasi terlebih dahulu untuk persetujuan pembelian internal.
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### Apakah Faktur Proforma Mengikat Secara Hukum?
+Tidak, faktur proforma tidak mengikat secara hukum. Namun, ini menetapkan pemahaman yang jelas tentang nilai transaksional. Jika ketentuan berubah sebelum pengiriman, faktur komersial akhir akan mencerminkan harga yang diperbarui.
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### Membuat Faktur Proforma Online
+Anda dapat dengan mudah membuat faktur proforma menggunakan platform online kami. Beri label dokumen sebagai "PROFORMA INVOICE" di bagian atas, cantumkan nilai yang diperinci, dan simpan drafnya. Setelah pembeli mengonfirmasi, Anda dapat memperbaruinya ke faktur komersial standar.

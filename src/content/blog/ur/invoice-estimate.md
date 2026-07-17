@@ -1,24 +1,24 @@
 ---
-title: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaTitle: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaDescription: "Confused between estimates, invoices, and quotes? Learn the differences, legal status, and when to send each document to clients."
-category: "Billing Workflows"
+title: "تخمینہ بمقابلہ انوائس بمقابلہ اقتباس: کون سا کب استعمال کریں؟"
+metaTitle: "تخمینہ بمقابلہ انوائس بمقابلہ اقتباس: کون سا کب استعمال کریں؟"
+metaDescription: "تخمینوں، رسیدوں اور قیمتوں کے درمیان الجھن ہے؟ اختلافات، قانونی حیثیت اور کلائنٹس کو ہر دستاویز کب بھیجنا ہے جانیں۔"
+category: "بلنگ ورک فلوز"
 date: "July 17, 2026"
-slug: "invoice-estimate"
+slug: "رسید-کا-تخمینہ"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining Quotes, Estimates, and Invoices
-Many freelancers and small business owners use quotes, estimates, and invoices interchangeably, but they serve completely different purposes in the sales funnel. A quote is a fixed-price offer, an estimate is a rough price guess, and an invoice is a binding request for payment once services are performed.
+### قیمتوں، تخمینوں، اور رسیدوں کی وضاحت کرنا
+بہت سے فری لانسرز اور چھوٹے کاروباری مالکان اقتباسات، تخمینوں اور رسیدوں کو ایک دوسرے کے ساتھ استعمال کرتے ہیں، لیکن وہ سیلز فنل میں بالکل مختلف مقاصد کی تکمیل کرتے ہیں۔ ایک اقتباس ایک مقررہ قیمت کی پیشکش ہے، ایک تخمینہ ایک معمولی قیمت کا اندازہ ہے، اور انوائس خدمات انجام دینے کے بعد ادائیگی کے لیے ایک پابند درخواست ہے۔
 
-### The Legal and Financial Differences Exploded
-A quote is legally binding once accepted by the client, meaning you cannot change the final price. An estimate is not binding and can change as project scope expands. An invoice is a formal billing request that records the transaction for accounts receivable and tax collection purposes.
+### قانونی اور مالی اختلافات پھٹ گئے۔
+کلائنٹ کی طرف سے ایک بار قبول کر لینے کے بعد ایک اقتباس قانونی طور پر پابند ہوتا ہے، یعنی آپ حتمی قیمت کو تبدیل نہیں کر سکتے۔ ایک تخمینہ پابند نہیں ہے اور پروجیکٹ کا دائرہ وسیع ہونے پر تبدیل ہو سکتا ہے۔ انوائس ایک باضابطہ بلنگ کی درخواست ہے جو قابل وصول اکاؤنٹس اور ٹیکس وصولی کے مقاصد کے لیے لین دین کو ریکارڈ کرتی ہے۔
 
-### The Project Lifecycle Workflow: Quote to Payment
-The standard business invoicing pipeline runs as follows: First, discuss the project scope and issue an Estimate. Second, once client scope is clarified, issue a formal Quote. Third, once services are finalized or milestones are hit, convert the quote into an Invoice to collect the funds.
+### پروجیکٹ لائف سائیکل ورک فلو: ادائیگی کا حوالہ
+معیاری بزنس انوائسنگ پائپ لائن اس طرح چلتی ہے: سب سے پہلے، پروجیکٹ کے دائرہ کار پر بات کریں اور تخمینہ جاری کریں۔ دوسرا، ایک بار کلائنٹ کا دائرہ واضح ہو جانے کے بعد، ایک رسمی اقتباس جاری کریں۔ تیسرا، ایک بار جب خدمات کو حتمی شکل دی جائے یا سنگ میل طے ہو جائیں، تو فنڈز جمع کرنے کے لیے اقتباس کو انوائس میں تبدیل کریں۔
 
-### When Should You Send an Estimate vs. Invoice?
-Send an Estimate early in discussions to align on budget ranges. Send an Invoice ONLY after the work has been completed or according to milestone schedules agreed in the initial contract.
+### آپ کو تخمینہ بمقابلہ رسید کب بھیجنا چاہئے؟
+بجٹ کی حدود میں سیدھ میں لانے کے لیے بات چیت میں ابتدائی تخمینہ بھیجیں۔ کام مکمل ہونے کے بعد یا ابتدائی معاہدے میں طے شدہ سنگ میل کے شیڈول کے مطابق ہی انوائس بھیجیں۔
 
-### Generating Quotes and Invoices Online
-Using InvoiceOnlineTool, you can easily toggle template layouts to act as quotes, estimates, or invoices. You can manage drafts directly from your dashboard and convert estimate details to billing structures with a single click.
+### کوٹس اور رسیدیں آن لائن تیار کرنا
+InvoiceOnlineTool کا استعمال کرتے ہوئے، آپ کوٹس، تخمینوں، یا انوائس کے طور پر کام کرنے کے لیے آسانی سے ٹیمپلیٹ لے آؤٹ کو ٹوگل کر سکتے ہیں۔ آپ اپنے ڈیش بورڈ سے براہ راست ڈرافٹس کا نظم کر سکتے ہیں اور تخمینہ کی تفصیلات کو ایک کلک سے بلنگ ڈھانچے میں تبدیل کر سکتے ہیں۔

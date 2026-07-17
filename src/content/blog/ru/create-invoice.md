@@ -1,24 +1,24 @@
 ---
-title: "How to Write a Professional Invoice: Step-by-Step Billing Guide"
-metaTitle: "How to Write an Invoice: Step-by-Step Billing Guide"
-metaDescription: "Learn how to create invoices for your business. Step-by-step instructions on invoice details, client info, terms, and tax regulations."
-category: "Invoicing Basics"
+title: "Как выписать профессиональный счет: пошаговое руководство по выставлению счетов"
+metaTitle: "Как выставить счет: пошаговое руководство по выставлению счетов"
+metaDescription: "Узнайте, как создавать счета-фактуры для вашего бизнеса. Пошаговые инструкции по деталям счетов, информации о клиенте, условиям и налоговому законодательству."
+category: "Основы выставления счетов"
 date: "July 17, 2026"
-slug: "create-invoice"
+slug: "создать-счет"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### What is an Invoice and Why Do You Need It?
-An invoice is a legally binding financial document issued by a seller (such as a freelancer or small business) to a buyer. It details the products or services provided, the quantities, the agreed prices, and the payment terms. Invoices serve multiple purposes: they request payment from clients, act as a record for tax and audit purposes, and help track company revenue streams.
+### Что такое счет-фактура и зачем он вам нужен?
+Счет-фактура — это юридически обязательный финансовый документ, выдаваемый продавцом (например, фрилансером или малым бизнесом) покупателю. В нем подробно описаны предоставляемые продукты или услуги, их количество, согласованные цены и условия оплаты. Счета-фактуры служат нескольким целям: они требуют оплаты от клиентов, служат записью для целей налогообложения и аудита и помогают отслеживать потоки доходов компании.
 
-### Key Components of a Professional Invoice
-To ensure your invoices are legally compliant and look professional, you must include a standard set of elements: a unique invoice number for reference, the issue and due dates, complete contact info for both you and your client, an itemized list of products or services with pricing, and your payment details.
+### Ключевые компоненты профессионального счета-фактуры
+Чтобы ваши счета соответствовали законодательству и выглядели профессионально, вы должны включать стандартный набор элементов: уникальный номер счета-фактуры для справки, дату выставления и оплаты, полную контактную информацию как для вас, так и для вашего клиента, подробный список продуктов или услуг с ценами, а также ваши платежные реквизиты.
 
-### How to Structure Your Billing Information
-Start with your business branding: place your logo at the top left or top right to make a strong impression. Below that, write "INVOICE" in bold, followed by your company name, email, phone, and physical address. Ensure your client's billing details are clearly grouped under a "Bill To" header, specifying their company name, email, and address.
+### Как структурировать свою платежную информацию
+Начните с брендинга своего бизнеса: разместите свой логотип в левом верхнем или правом верхнем углу, чтобы произвести сильное впечатление. Ниже напишите жирным шрифтом «СЧЕТ», а затем название вашей компании, адрес электронной почты, телефон и физический адрес. Убедитесь, что платежные данные вашего клиента четко сгруппированы под заголовком «Кому счет» с указанием названия компании, электронной почты и адреса.
 
-### Setting Clear Payment Terms & Instructions
-Specify payment expectations to prevent collection friction. State your payment terms (e.g. Net 15, Net 30, or "Due on Receipt") clearly. Always provide bank routing numbers, IBAN details, or direct payment platform links to make it as simple as possible for clients to send funds.
+### Установка четких условий и инструкций по оплате
+Укажите ожидаемые платежи, чтобы избежать проблем со сбором платежей. Четко укажите условия оплаты (например, «15 нетто», «30 нетто» или «К оплате при получении»). Всегда указывайте номера банковских маршрутов, данные IBAN или ссылки на прямые платежные платформы, чтобы клиентам было как можно проще отправлять средства.
 
-### Creating Your First Invoice in 30 Seconds
-Instead of manually compiling invoices in Excel or Word, you can use our 100% free invoice generator. Simply enter your company details, add your client’s address, list your service line items, set the tax rates, and download a clean, high-resolution PDF instantly with zero platform branding.
+### Создайте свой первый счет за 30 секунд
+Вместо того, чтобы вручную составлять счета в Excel или Word, вы можете использовать наш 100% бесплатный генератор счетов. Просто введите данные о своей компании, добавьте адрес своего клиента, перечислите позиции своих услуг, установите налоговые ставки и мгновенно загрузите чистый PDF-файл с высоким разрешением без брендинга платформы.

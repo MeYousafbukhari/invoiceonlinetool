@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "Che cos'è una fattura proforma? Definizione e migliori pratiche"
+metaTitle: "Che cos'è una fattura proforma? Definizione e migliori pratiche"
+metaDescription: "Comprendere le fatture proforma, in cosa differiscono dalle fatture commerciali e quando utilizzarle per il commercio internazionale."
+category: "Tipi di fatturazione"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "fattura-proforma"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### Definizione della fattura proforma
+Una fattura proforma è una fattura di vendita preliminare inviata agli acquirenti prima della spedizione o della consegna della merce. Funziona come un preventivo dettagliato o una dichiarazione di intenti, mostrando le tipologie e le quantità di merce, il loro valore e le spese di spedizione stimate.
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### Fattura proforma e fattura commerciale: differenze chiave
+La differenza principale è la validità giuridica e finanziaria. Una fattura commerciale è una richiesta di pagamento e viene registrata come contabilità clienti. Una fattura proforma non costituisce una richiesta di pagamento, non viene registrata nei libri contabili e non può essere utilizzata per pagare le tasse.
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### Principali casi d'uso per la fatturazione proforma
+Le fatture proforma sono ampiamente utilizzate nel commercio internazionale e nell'importazione/esportazione. Le autorità doganali utilizzano fatture proforma per stimare i dazi doganali e approvare i permessi di importazione prima che le merci attraversino le frontiere. Vengono inoltre inviati agli acquirenti che richiedono documentazione anticipata per le approvazioni interne degli acquisti.
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### Una fattura proforma è giuridicamente vincolante?
+No, una fattura proforma non è giuridicamente vincolante. Tuttavia, stabilisce una chiara comprensione dei valori transazionali. Se i termini cambiano prima della spedizione, la fattura commerciale finale rifletterà il prezzo aggiornato.
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### Creazione di una fattura proforma online
+Puoi generare facilmente fatture proforma utilizzando la nostra piattaforma online. Etichetta il documento come "FATTURA PROFORMA" in alto, elenca i tuoi valori dettagliati e salva la bozza. Una volta confermata dall'acquirente, puoi aggiornarla in una fattura commerciale standard.

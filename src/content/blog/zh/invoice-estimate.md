@@ -1,24 +1,24 @@
 ---
-title: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaTitle: "Estimate vs. Invoice vs. Quote: When to Use Which?"
-metaDescription: "Confused between estimates, invoices, and quotes? Learn the differences, legal status, and when to send each document to clients."
-category: "Billing Workflows"
+title: "估算、发票与报价：何时使用哪个？"
+metaTitle: "估算、发票与报价：何时使用哪个？"
+metaDescription: "对估算、发票和报价感到困惑吗？了解差异、法律地位以及何时将每个文档发送给客户。"
+category: "计费工作流程"
 date: "July 17, 2026"
-slug: "invoice-estimate"
+slug: "发票估价"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining Quotes, Estimates, and Invoices
-Many freelancers and small business owners use quotes, estimates, and invoices interchangeably, but they serve completely different purposes in the sales funnel. A quote is a fixed-price offer, an estimate is a rough price guess, and an invoice is a binding request for payment once services are performed.
+### 定义报价、估算和发票
+许多自由职业者和小企业主可以互换使用报价、估算和发票，但它们在销售漏斗中的用途完全不同。报价是固定价格的报价，估算是粗略的价格猜测，发票是服务执行后具有约束力的付款请求。
 
-### The Legal and Financial Differences Exploded
-A quote is legally binding once accepted by the client, meaning you cannot change the final price. An estimate is not binding and can change as project scope expands. An invoice is a formal billing request that records the transaction for accounts receivable and tax collection purposes.
+### 法律和财务差异爆发
+报价一旦被客户接受就具有法律约束力，这意味着您不能更改最终价格。估算不具有约束力，可能会随着项目范围的扩大而变化。发票是一种正式的账单请求，记录应收账款和征税目的的交易。
 
-### The Project Lifecycle Workflow: Quote to Payment
-The standard business invoicing pipeline runs as follows: First, discuss the project scope and issue an Estimate. Second, once client scope is clarified, issue a formal Quote. Third, once services are finalized or milestones are hit, convert the quote into an Invoice to collect the funds.
+### 项目生命周期工作流程：报价到付款
+标准业务发票流程如下：首先，讨论项目范围并发布估算。其次，明确客户范围后，发布正式报价。第三，一旦服务完成或达到里程碑，将报价转换为发票以收取资金。
 
-### When Should You Send an Estimate vs. Invoice?
-Send an Estimate early in discussions to align on budget ranges. Send an Invoice ONLY after the work has been completed or according to milestone schedules agreed in the initial contract.
+### 您应该何时发送估价与发票？
+在讨论中尽早发送估算以调整预算范围。仅在工作完成后或根据初始合同中商定的里程碑时间表发送发票。
 
-### Generating Quotes and Invoices Online
-Using InvoiceOnlineTool, you can easily toggle template layouts to act as quotes, estimates, or invoices. You can manage drafts directly from your dashboard and convert estimate details to billing structures with a single click.
+### 在线生成报价单和发票
+使用 InvoiceOnlineTool，您可以轻松切换模板布局以充当报价、估算或发票。您可以直接从仪表板管理草稿，只需单击一下即可将估算详细信息转换为计费结构。

@@ -1,24 +1,24 @@
 ---
-title: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaTitle: "Tax Invoicing Guide: VAT & GST Compliance Rules"
-metaDescription: "Master tax compliance in billing. Learn VAT, GST, and sales tax rules, and how to format tax invoices for small businesses."
-category: "Tax & Compliance"
+title: "税金請求ガイド: VAT および GST コンプライアンス ルール"
+metaTitle: "税金請求ガイド: VAT および GST コンプライアンス ルール"
+metaDescription: "請求における税務コンプライアンスをマスターします。 VAT、GST、売上税のルールと、中小企業向けの税請求書の書式設定方法を学びます。"
+category: "税金とコンプライアンス"
 date: "July 17, 2026"
-slug: "invoice-taxes"
+slug: "請求書税"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Understanding Tax Invoices vs. Simple Invoices
-A tax invoice is a specialized invoice type that shows details of taxable transactions. Unlike standard simple billing slips, a tax invoice must explicitly itemize the tax rate applied, show the calculated tax amount, and state the formal tax registration numbers (like VAT Registration or GSTIN) of both parties to be eligible for tax reclamation.
+### 税金請求書と単純な請求書を理解する
+納税請求書は、課税対象取引の詳細を示す特殊な請求書タイプです。標準的な単純な請求書とは異なり、税額請求書には、適用される税率を明示的に項目化し、計算された税額を示し、税還付の対象となる双方の正式な納税登録番号 (VAT 登録や GSTIN など) を記載する必要があります。
 
-### How VAT Works in Invoicing (UK, EU, & International)
-If you operate inside the UK or European Union and are registered for VAT, you are legally required to apply Value Added Tax to your billing. Your invoices must state your VAT rate (e.g., 20% standard rate in the UK), show the net subtotal, the exact VAT charge, and the total gross amount. Remember to include your 9-digit UK VAT number or EU prefix code.
+### 請求書発行における VAT の仕組み (英国、EU、および国際)
+英国または欧州連合内で事業を行っており、VAT に登録されている場合は、請求に付加価値税を適用することが法的に義務付けられています。請求書には VAT 税率 (例: 英国の標準税率 20%) を記載し、正味の小計、正確な VAT 請求額、および総額を示す必要があります。 9 桁の英国 VAT 番号または EU プレフィックス コードを忘れずに含めてください。
 
-### Setting Up GST Invoicing Correctly
-In countries like Australia, New Zealand, Canada, and India, Goods and Services Tax (GST) is applied. In India, for example, you must categorize your CGST, SGST, or IGST depending on whether the sale is intra-state or inter-state, along with your 15-digit GSTIN.
+### GST 請求を正しく設定する
+オーストラリア、ニュージーランド、カナダ、インドなどの国では、物品サービス税 (GST) が適用されます。たとえばインドでは、15 桁の GSTIN とともに、販売が州内か州間かに応じて CGST、SGST、または IGST を分類する必要があります。
 
-### What Tax Information Must Be Displayed?
-Every compliant tax invoice must contain: the words "TAX INVOICE" prominently displayed, the tax amount listed as a separate column or line item, the tax rate for each individual item, and the official corporate tax identifier numbers of both businesses.
+### どのような税情報を表示する必要がありますか?
+準拠したすべての税金請求書には、目立つように表示された「TAX INVOICE」という言葉、別の列または項目として記載された税額、各項目の税率、および両事業の正式な法人税識別番号が含まれている必要があります。
 
-### Automatic Tax Calculations with InvoiceOnlineTool
-To avoid human mathematical errors when calculating multi-item tax rates, our free generator handles all tax arithmetic. You can configure custom tax percentages per line item or globally, and watch subtotals update in real-time before export.
+### InvoiceOnlineTool による自動税計算
+複数項目の税率を計算する際の人為的な数学的エラーを避けるために、当社の無料ジェネレーターはすべての税計算を処理します。品目ごとまたはグローバルにカスタム税率を設定し、エクスポート前に小計がリアルタイムで更新されるのを確認できます。

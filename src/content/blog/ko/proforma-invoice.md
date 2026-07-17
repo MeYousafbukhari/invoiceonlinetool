@@ -1,24 +1,24 @@
 ---
-title: "What is a Proforma Invoice? Definition & Best Practices"
-metaTitle: "What is a Proforma Invoice? Definition & Best Practices"
-metaDescription: "Understand proforma invoices, how they differ from commercial invoices, and when to use them for international trade."
-category: "Invoicing Types"
+title: "견적 송장이란 무엇입니까? 정의 및 모범 사례"
+metaTitle: "견적 송장이란 무엇입니까? 정의 및 모범 사례"
+metaDescription: "견적 송장, 상업 송장과의 차이점, 국제 무역에 사용하는 경우를 이해합니다."
+category: "송장 유형"
 date: "July 17, 2026"
-slug: "proforma-invoice"
+slug: "견적-송장"
 author: "InvoiceOnlineTool Editorial"
 ---
 
-### Defining the Proforma Invoice
-A proforma invoice is a preliminary bill of sale sent to buyers in advance of a shipment or delivery of goods. It acts as a detailed quote or a declaration of intent, showing the types and quantities of goods, their value, and estimated shipping costs.
+### 견적 송장 정의
+견적 송장은 상품 배송 또는 배송에 앞서 구매자에게 발송되는 예비 판매 명세서입니다. 이는 상품의 종류와 수량, 상품의 가치, 예상 배송 비용을 보여주는 상세한 견적 또는 의도 선언의 역할을 합니다.
 
-### Proforma Invoice vs. Commercial Invoice: Key Differences
-The major difference is legal and financial validity. A commercial invoice is a request for payment and is recorded as accounts receivable. A proforma invoice is not a request for payment, is not recorded in accounting ledgers, and cannot be used to pay taxes.
+### 견적 송장과 상업 송장: 주요 차이점
+가장 큰 차이점은 법적, 재정적 타당성입니다. 상업송장은 지불을 요청하는 것이며 매출채권으로 기록됩니다. 견적 송장은 지불 요청이 아니며 회계 장부에 기록되지 않으며 세금 납부에 사용할 수 없습니다.
 
-### Main Use Cases for Proforma Invoicing
-Proforma invoices are heavily used in international trade and import/export. Customs authorities use proforma invoices to estimate customs duties and approve import permits before the goods cross borders. They are also sent to buyers who require advance documentation for internal purchase approvals.
+### 견적 송장 발행의 주요 사용 사례
+견적 송장은 국제 무역 및 수입/수출에 많이 사용됩니다. 세관 당국은 견적 송장을 사용하여 관세를 추정하고 상품이 국경을 넘기 전에 수입 허가를 승인합니다. 또한 내부 구매 승인을 위해 사전 문서가 필요한 구매자에게도 전송됩니다.
 
-### Is a Proforma Invoice Legally Binding?
-No, a proforma invoice is not legally binding. However, it establishes a clear understanding of the transactional values. If terms shift before shipment, the final commercial invoice will reflect the updated pricing.
+### 견적 송장은 법적 구속력이 있나요?
+아니요, 견적 송장은 법적 구속력이 없습니다. 그러나 이는 거래 가치에 대한 명확한 이해를 확립합니다. 배송 전에 조건이 변경되면 최종 상업 송장에 업데이트된 가격이 반영됩니다.
 
-### Creating a Proforma Invoice Online
-You can easily generate proforma invoices using our online platform. Label the document as "PROFORMA INVOICE" at the top, list your itemized values, and save the draft. Once the buyer confirms, you can update it to a standard commercial invoice.
+### 온라인으로 견적 송장 생성
+당사의 온라인 플랫폼을 사용하여 견적 송장을 쉽게 생성할 수 있습니다. 문서 상단에 "PROFORMA INVOICE"라는 라벨을 붙이고 항목별 값을 나열한 후 초안을 저장하세요. 구매자가 확인하면 이를 표준 상업 송장으로 업데이트할 수 있습니다.
