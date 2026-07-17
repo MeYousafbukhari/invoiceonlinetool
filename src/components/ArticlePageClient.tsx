@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { BlogArticle } from '../lib/blogArticles';
-import { getLocalizedUrl, languagesList } from '../lib/slugs';
+import { getLocalizedUrl, languagesList, localizedSlugs, getLocalizedArticleSlug } from '../lib/slugs';
 import { pageTranslations } from '../lib/translations';
 import ThemeToggle from './ThemeToggle';
 import { Globe, ChevronDown, Check, ArrowRight, BookOpen, Clock, User, Share2 } from 'lucide-react';
@@ -45,7 +45,7 @@ export default function ArticlePageClient({ lang, article }: ArticlePageClientPr
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/logo.png" className="w-5 h-5 rounded-md object-cover" alt="Logo" />
           <span className="font-bold text-base text-zinc-900 dark:text-zinc-50 tracking-tight">
-            InvoiceOnlineTool<span className="text-zinc-500 font-medium">.com</span>
+            InvoiceOnlineTool<span className="text-zinc-550 font-medium">.com</span>
           </span>
         </Link>
         <div className="flex items-center gap-4">
@@ -72,20 +72,27 @@ export default function ArticlePageClient({ lang, article }: ArticlePageClientPr
               <ChevronDown className="w-3 h-3 text-zinc-400 group-hover:rotate-180 transition-transform duration-200" />
             </button>
             <div className="absolute right-0 mt-1.5 w-48 bg-white dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-900/50 rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 py-1 max-h-64 overflow-y-auto">
-              {languagesList.map((l) => (
-                <Link
-                  key={l.code}
-                  href={getLocalizedUrl(l.code, 'guides')}
-                  className={`w-full text-left px-3 py-2 text-xs flex items-center justify-between transition-colors ${
-                    l.code === lang
-                      ? 'bg-zinc-50 dark:bg-zinc-900 text-zinc-950 dark:text-white font-bold'
-                      : 'text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white hover:bg-zinc-50/50 dark:hover:bg-zinc-900/50'
-                  }`}
-                >
-                  <span>{l.name}</span>
-                  {l.code === lang && <Check className="w-3.5 h-3.5 text-zinc-900 dark:text-white" />}
-                </Link>
-              ))}
+              {languagesList.map((l) => {
+                const parentSlug = localizedSlugs[l.code]?.guides || 'guides';
+                const articleSlug = getLocalizedArticleSlug(l.code, article.key);
+                const prefix = l.code === 'en' ? '' : `/${l.code}`;
+                const articleUrl = `${prefix}/${parentSlug}/${articleSlug}`;
+
+                return (
+                  <Link
+                    key={l.code}
+                    href={articleUrl}
+                    className={`w-full text-left px-3 py-2 text-xs flex items-center justify-between transition-colors ${
+                      l.code === lang
+                        ? 'bg-zinc-50 dark:bg-zinc-900 text-zinc-950 dark:text-white font-bold'
+                        : 'text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white hover:bg-zinc-50/50 dark:hover:bg-zinc-900/50'
+                    }`}
+                  >
+                    <span>{l.name}</span>
+                    {l.code === lang && <Check className="w-3.5 h-3.5 text-zinc-900 dark:text-white" />}
+                  </Link>
+                );
+              })}
             </div>
           </div>
         </div>
@@ -163,7 +170,7 @@ export default function ArticlePageClient({ lang, article }: ArticlePageClientPr
           {/* Hero Banner (WebP Banner Image) */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img 
-            src={`/images/blog/${article.slug}.webp`} 
+            src={`/images/blog/${article.key}.webp`} 
             alt={article.title}
             className="w-full aspect-[16/9] object-cover rounded-2xl shadow-sm border border-zinc-200/50 dark:border-zinc-900 bg-zinc-100 dark:bg-zinc-900"
           />

@@ -278,3 +278,34 @@ export const localizedGuideNav: Record<string, string> = {
   bn: "গাইড",
   uk: "Інструкції",
 };
+
+// Client-side static registry for localized article slugs
+export const articleSlugsMap: Record<string, Record<string, string>> = {
+  en: {
+    'create-invoice': 'create-invoice',
+    'invoice-taxes': 'invoice-taxes',
+    'invoice-estimate': 'invoice-estimate',
+    'proforma-invoice': 'proforma-invoice',
+    'invoice-payment': 'invoice-payment',
+  },
+  es: {
+    'create-invoice': 'crear-factura',
+    'invoice-taxes': 'impuestos-factura',
+    'invoice-estimate': 'presupuesto-factura',
+    'proforma-invoice': 'factura-proforma',
+    'invoice-payment': 'pago-factura',
+  },
+  uk: {
+    'create-invoice': 'stvoryty-invoys',
+    'invoice-taxes': 'podatky-rakhunok',
+    'invoice-estimate': 'rakhunok-koshtorys',
+    'proforma-invoice': 'proforma-rakhunok',
+    'invoice-payment': 'oplata-rakhunku',
+  },
+};
+
+export function getLocalizedArticleSlug(locale: string, key: string): string {
+  const mapped = articleSlugsMap[locale]?.[key];
+  if (mapped) return mapped;
+  return articleSlugsMap.en[key] || key;
+}
