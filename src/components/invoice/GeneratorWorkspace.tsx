@@ -139,100 +139,102 @@ export default function GeneratorWorkspace({ lang = 'en' }: { lang?: string }) {
       const html2canvas = (await import('html2canvas')).default;
       const { jsPDF } = await import('jspdf');
 
-      // Render hidden high-res A4 node to canvas
+      // Step 1: For any non-base64 image URLs, fetch and convert to base64
+      // so html2canvas never hits a CORS tainted-canvas block.
+      const toBase64 = async (url: string): Promise<string> => {
+        const res = await fetch(url);
+        const blob = await res.blob();
+        return new Promise<string>((resolve) => {
+          const reader = new FileReader();
+          reader.onloadend = () => resolve(reader.result as string);
+          reader.readAsDataURL(blob);
+        });
+      };
+
+      const imgEls = Array.from(captureElement.querySelectorAll('img')) as HTMLImageElement[];
+      await Promise.all(
+        imgEls.map(async (img) => {
+          if (img.src && !img.src.startsWith('data:')) {
+            try {
+              img.src = await toBase64(img.src);
+            } catch {
+              // If fetch fails (e.g. opaque resource), leave src as-is
+            }
+          }
+        })
+      );
+
+      // Step 2: Wait for all images inside the capture container to fully paint.
+      // Root cause of the original error: the hidden div with the logo img
+      // (even a data: URL) may not have finished rendering by the time
+      // html2canvas starts scanning the DOM.
+      await Promise.all(
+        (Array.from(captureElement.querySelectorAll('img')) as HTMLImageElement[]).map(
+          (img) =>
+            img.complete
+              ? Promise.resolve()
+              : new Promise<void>((resolve) => {
+                  img.onload = () => resolve();
+                  img.onerror = () => resolve(); // resolve on error so PDF is not blocked
+                })
+        )
+      );
+
+      // Step 3: Capture high-DPI screenshot and write to PDF
       const canvas = await html2canvas(captureElement, {
-        scale: 3, // High DPI factor
+        scale: 3,
         useCORS: true,
         logging: false,
         backgroundColor: '#ffffff',
       });
 
-      if (!canvas || canvas.width === 0) {
-        throw new Error("Invalid canvas width rendered.");
-      }
+      if (!canvas || canvas.width === 0) throw new Error('Blank canvas — nothing was rendered.');
 
       const imgData = canvas.toDataURL('image/png');
-      
-      const pdf = new jsPDF({
-        orientation: 'portrait',
-        unit: 'mm',
-        format: 'a4',
-      });
+      const pdf = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
+      const pageW = 210;
+      const pageH = (canvas.height * pageW) / canvas.width;
+      pdf.addImage(imgData, 'PNG', 0, 0, pageW, pageH, undefined, 'FAST');
+      pdf.save(`${invoice.details.invoiceNumber || 'invoice'}.pdf`);
 
-      const imgWidth = 210; // A4 Width in mm
-      const imgHeight = (canvas.height * imgWidth) / canvas.width;
-
-      pdf.addImage(imgData, 'PNG', 0, 0, imgWidth, imgHeight, undefined, 'FAST');
-      
-      const filename = `${invoice.details.invoiceNumber || 'invoice'}.pdf`;
-      pdf.save(filename);
-
-      // Trigger celebrate confetti
       const confetti = (await import('canvas-confetti')).default;
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 }
-      });
+      confetti({ particleCount: 120, spread: 80, origin: { y: 0.6 } });
 
       setExportSuccess(true);
       setTimeout(() => setExportSuccess(false), 4000);
-    } catch (error) {
-      console.warn("PDF generation failed with logo, retrying without logo due to CORS...", error);
-      
+    } catch (primaryError) {
+      console.warn('Primary PDF capture failed, retrying without logo:', primaryError);
+      // Fallback: hide the logo and retry — covers any remaining edge-case
       try {
         const html2canvas = (await import('html2canvas')).default;
         const { jsPDF } = await import('jspdf');
 
-        // Dynamically find and temporarily strip logo image resource inside target capture element
-        const logoImg = captureElement.querySelector('img[alt="Company Logo"]') as HTMLImageElement;
-        const originalSrc = logoImg ? logoImg.getAttribute('src') : null;
-        const originalDisplay = logoImg ? logoImg.style.display : null;
-        
-        if (logoImg) {
-          logoImg.removeAttribute('src');
-          logoImg.style.display = 'none';
-        }
+        const logoImg = captureElement.querySelector('img[alt="Company Logo"]') as HTMLImageElement | null;
+        const savedSrc = logoImg?.getAttribute('src') ?? null;
+        if (logoImg) { logoImg.style.visibility = 'hidden'; logoImg.removeAttribute('src'); }
 
-        // Retry render without the offending image resource loading
         const canvas = await html2canvas(captureElement, {
-          scale: 3,
-          useCORS: true,
-          logging: false,
-          backgroundColor: '#ffffff',
+          scale: 3, useCORS: true, logging: false, backgroundColor: '#ffffff',
         });
 
-        // Restore original src and display style
         if (logoImg) {
-          if (originalSrc) logoImg.setAttribute('src', originalSrc);
-          logoImg.style.display = originalDisplay || '';
+          logoImg.style.visibility = '';
+          if (savedSrc) logoImg.setAttribute('src', savedSrc);
         }
 
-        if (!canvas || canvas.width === 0) {
-          throw new Error("Invalid canvas width on retry.");
-        }
+        if (!canvas || canvas.width === 0) throw new Error('Blank canvas on fallback.');
 
         const imgData = canvas.toDataURL('image/png');
-        
-        const pdf = new jsPDF({
-          orientation: 'portrait',
-          unit: 'mm',
-          format: 'a4',
-        });
-
-        const imgWidth = 210;
-        const imgHeight = (canvas.height * imgWidth) / canvas.width;
-
-        pdf.addImage(imgData, 'PNG', 0, 0, imgWidth, imgHeight, undefined, 'FAST');
-        
-        const filename = `${invoice.details.invoiceNumber || 'invoice'}.pdf`;
-        pdf.save(filename);
+        const pdf = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
+        const pageW = 210;
+        pdf.addImage(imgData, 'PNG', 0, 0, pageW, (canvas.height * pageW) / canvas.width, undefined, 'FAST');
+        pdf.save(`${invoice.details.invoiceNumber || 'invoice'}.pdf`);
 
         setExportSuccess(true);
         setTimeout(() => setExportSuccess(false), 4000);
-      } catch (retryError) {
-        console.error("PDF generation retry failed:", retryError);
-        alert("Failed to export PDF. Please check your network connection or try using another logo image.");
+      } catch (fallbackError) {
+        console.error('PDF fallback also failed:', fallbackError);
+        alert('PDF generation failed. Try removing the company logo and download again.');
       }
     } finally {
       setIsExporting(false);
