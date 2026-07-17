@@ -4,6 +4,7 @@ export interface BlogSection {
 }
 
 export interface BlogArticle {
+  key: string; // The core English key identifier, e.g. 'create-invoice'
   slug: string; // The URL slug used (localized per language index)
   title: string;
   metaTitle: string;

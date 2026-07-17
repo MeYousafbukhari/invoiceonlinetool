@@ -3,7 +3,7 @@ import path from 'path';
 import { BlogArticle, articleSlugsMap } from './blogArticles';
 
 // Custom Markdown parser that reads frontmatter and sections split by "### "
-function parseMarkdownArticle(fileContent: string, slug: string): BlogArticle {
+function parseMarkdownArticle(fileContent: string, key: string, slug: string): BlogArticle {
   const parts = fileContent.split('---');
   const frontmatterRaw = parts[1] || '';
   const bodyRaw = parts.slice(2).join('---') || '';
@@ -35,6 +35,7 @@ function parseMarkdownArticle(fileContent: string, slug: string): BlogArticle {
   });
 
   return {
+    key,
     slug: metadata.slug || slug,
     title: metadata.title || '',
     metaTitle: metadata.metaTitle || '',
@@ -78,7 +79,7 @@ export function getArticleBySlug(lang: string, slug: string): BlogArticle | null
     const fileContent = fs.readFileSync(filePath, 'utf8');
     // Important: we pass the localized slug to ensure the article object carries the localized path segment
     const localizedSlug = (articleSlugsMap[lang] || articleSlugsMap.en)[key] || key;
-    return parseMarkdownArticle(fileContent, localizedSlug);
+    return parseMarkdownArticle(fileContent, key, localizedSlug);
   } catch (error) {
     console.error(`Error reading article file at ${filePath}:`, error);
     return null;

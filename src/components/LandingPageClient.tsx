@@ -421,14 +421,15 @@ export default function LandingPageClient({ lang, dict, topArticles }: LandingPa
               const articleUrl = `${prefix}/${parentSlug}/${article.slug}`;
 
               return (
-                <div 
+                <Link 
+                  href={articleUrl}
                   key={article.slug} 
-                  className="bg-white dark:bg-zinc-900/40 border border-zinc-200/60 dark:border-zinc-900 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between"
+                  className="bg-white dark:bg-zinc-900/40 border border-zinc-200/60 dark:border-zinc-900 rounded-xl overflow-hidden shadow-sm hover:shadow-md hover:border-zinc-350 dark:hover:border-zinc-800 transition-all duration-200 flex flex-col justify-between group"
                 >
                   <div>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img 
-                      src={`/images/blog/${article.slug}.webp`} 
+                      src={`/images/blog/${article.key}.webp`} 
                       alt={article.title}
                       className="w-full aspect-[16/10] object-cover bg-zinc-100 dark:bg-zinc-900 border-b border-zinc-100 dark:border-zinc-900"
                     />
@@ -447,15 +448,14 @@ export default function LandingPageClient({ lang, dict, topArticles }: LandingPa
                     </div>
                   </div>
                   <div className="p-5 pt-0">
-                    <Link
-                      href={articleUrl}
-                      className="inline-flex items-center gap-1 text-[11px] font-bold text-zinc-900 hover:text-zinc-950 dark:text-white dark:hover:text-zinc-200 transition-colors group"
+                    <span
+                      className="inline-flex items-center gap-1 text-[11px] font-bold text-zinc-900 group-hover:text-zinc-950 dark:text-white dark:group-hover:text-zinc-200 transition-colors"
                     >
                       <span>Read Guide</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
-                    </Link>
+                    </span>
                   </div>
-                </div>
+                </Link>
               );
             })}
           </div>
