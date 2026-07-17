@@ -1,0 +1,65 @@
+import { NextResponse } from 'next/server';
+import type { NextRequest } from 'next/server';
+import { languagesList, localizedSlugs } from './lib/slugs';
+
+export function middleware(request: NextRequest) {
+  const { pathname } = request.nextUrl;
+
+  // 1. Skip assets, API, and static files
+  if (
+    pathname.startsWith('/_next') ||
+    pathname.startsWith('/api') ||
+    pathname.includes('.')
+  ) {
+    return NextResponse.next();
+  }
+
+  // 2. Detect language from cookie or Accept-Language header
+  const cookieLang = request.cookies.get('pref-lang')?.value;
+  let detectedLang = 'en';
+
+  if (cookieLang && languagesList.some((l) => l.code === cookieLang)) {
+    detectedLang = cookieLang;
+  } else {
+    const acceptLang = request.headers.get('accept-language');
+    if (acceptLang) {
+      const match = languagesList.find((l) => acceptLang.toLowerCase().startsWith(l.code));
+      if (match) {
+        detectedLang = match.code;
+      }
+    }
+  }
+
+  // 3. Handle root path redirection (English resides directly on root '/' for speed)
+  if (pathname === '/') {
+    if (detectedLang !== 'en') {
+      // Set preference cookie and redirect
+      const response = NextResponse.redirect(new URL(`/${detectedLang}`, request.url));
+      response.cookies.set('pref-lang', detectedLang, { path: '/', maxAge: 60 * 60 * 24 * 365 });
+      return response;
+    }
+    return NextResponse.next();
+  }
+
+  // 4. Handle redirection for legacy clean paths to their localized counterparts
+  if (pathname === '/generator') {
+    const slug = localizedSlugs[detectedLang]?.generator || 'free-invoice-generator';
+    const prefix = detectedLang === 'en' ? '' : `/${detectedLang}`;
+    return NextResponse.redirect(new URL(`${prefix}/${slug}`, request.url));
+  }
+
+  if (pathname === '/dashboard') {
+    const slug = localizedSlugs[detectedLang]?.dashboard || 'dashboard';
+    const prefix = detectedLang === 'en' ? '' : `/${detectedLang}`;
+    return NextResponse.redirect(new URL(`${prefix}/${slug}`, request.url));
+  }
+
+  return NextResponse.next();
+}
+
+export const config = {
+  matcher: [
+    // Match all page paths except API, static resources, etc.
+    '/((?!api|_next|static|.*\\..*|sitemap.xml|robots.txt|llm.txt).*)',
+  ],
+};
