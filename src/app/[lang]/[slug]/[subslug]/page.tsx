@@ -2,27 +2,26 @@ import React, { Suspense } from 'react';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { localizedSlugs } from '../../../../lib/slugs';
-import { articleSlugsMap } from '../../../../lib/blogArticles';
-import { getArticleBySlug } from '../../../../lib/blogReader';
+import { getArticleBySlug, getAllArticles } from '../../../../lib/blogReader';
 import ArticlePageClient from '../../../../components/ArticlePageClient';
 
 interface RouteParams {
   params: Promise<{ lang: string; slug: string; subslug: string }>;
 }
 
-// Generate static routes for all 21 languages and their 5 localized articles (105 paths)
+// Generate static routes dynamically for all 21 languages and their found articles
 export async function generateStaticParams() {
   const paramsList: { lang: string; slug: string; subslug: string }[] = [];
 
   for (const locale of Object.keys(localizedSlugs)) {
     const parentSlug = localizedSlugs[locale]?.guides;
     if (parentSlug) {
-      const slugsMap = articleSlugsMap[locale] || articleSlugsMap.en;
-      for (const subslug of Object.values(slugsMap)) {
+      const articles = getAllArticles(locale);
+      for (const article of articles) {
         paramsList.push({
           lang: locale,
           slug: parentSlug,
-          subslug: subslug,
+          subslug: article.slug,
         });
       }
     }

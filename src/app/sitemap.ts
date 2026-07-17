@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
 import { localizedSlugs } from '../lib/slugs';
-import { articleSlugsMap } from '../lib/blogArticles';
+import { getAllArticles } from '../lib/blogReader';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://invoiceonlinetool.com';
@@ -29,11 +29,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   });
 
-  // 2. Add English default blog article pages
-  const englishArticleSlugs = articleSlugsMap.en;
-  for (const articleSlug of Object.values(englishArticleSlugs)) {
+  // 2. Add English default blog article pages dynamically
+  const englishArticles = getAllArticles('en');
+  for (const article of englishArticles) {
     entries.push({
-      url: `${baseUrl}/guides/${articleSlug}`,
+      url: `${baseUrl}/guides/${article.slug}`,
       lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.6,
@@ -74,11 +74,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
         });
       });
 
-      // Localized blog articles for this language (e.g., /es/guias-de-facturacion/crear-factura)
-      const slugsMap = articleSlugsMap[locale] || articleSlugsMap.en;
-      for (const articleSlug of Object.values(slugsMap)) {
+      // Localized blog articles for this language dynamically
+      const localeArticles = getAllArticles(locale);
+      for (const article of localeArticles) {
         entries.push({
-          url: `${baseUrl}/${locale}/${slugs.guides}/${articleSlug}`,
+          url: `${baseUrl}/${locale}/${slugs.guides}/${article.slug}`,
           lastModified: currentDate,
           changeFrequency: 'weekly',
           priority: 0.5,
