@@ -1,6 +1,11 @@
 export interface LocalizedSlug {
   generator: string;
   dashboard: string;
+  history: string;
+  guides: string;
+  help: string;
+  terms: string;
+  privacy: string;
 }
 
 export const languagesList = [
@@ -24,48 +29,221 @@ export const languagesList = [
   { code: 'vi', name: 'Tiếng Việt (Vietnamese)' },
   { code: 'sv', name: 'Svenska (Swedish)' },
   { code: 'bn', name: 'বাংলা (Bengali)' },
+  { code: 'uk', name: 'Українська (Ukrainian)' },
 ];
 
 export const localizedSlugs: Record<string, LocalizedSlug> = {
-  en: { generator: 'free-invoice-generator', dashboard: 'dashboard' },
-  es: { generator: 'generador-de-facturas-gratis', dashboard: 'panel-de-control' },
-  fr: { generator: 'generateur-de-factures-gratuit', dashboard: 'tableau-de-bord' },
-  de: { generator: 'kostenloser-rechnungsgenerator', dashboard: 'dashboard' },
-  ur: { generator: 'muft-invoice-generator', dashboard: 'dashboard' },
-  ar: { generator: 'muwalid-fawateer-majani', dashboard: 'dashboard' },
-  zh: { generator: 'mianfei-fapiao-shengchengqi', dashboard: 'dashboard' },
-  hi: { generator: 'muft-invoice-generator', dashboard: 'dashboard' },
-  pt: { generator: 'gerador-de-faturas-gratuito', dashboard: 'painel' },
-  ru: { generator: 'besplatnyy-generator-schetov', dashboard: 'dashboard' },
-  ja: { generator: 'muryo-seikyusho-sakusei', dashboard: 'dashboard' },
-  it: { generator: 'generatore-di-fatture-gratuito', dashboard: 'cruscotto' },
-  nl: { generator: 'gratis-factuur-generator', dashboard: 'dashboard' },
-  pl: { generator: 'darmowy-generator-faktur', dashboard: 'panel' },
-  tr: { generator: 'ucretsiz-fatura-olusturucu', dashboard: 'panel' },
-  id: { generator: 'pembuat-faktur-gratis', dashboard: 'dashboard' },
-  ko: { generator: 'muryo-segyungseo-saengseonggi', dashboard: 'dashboard' },
-  vi: { generator: 'trinh-tao-hoa-don-mien-phi', dashboard: 'dashboard' },
-  sv: { generator: 'gratis-fakturamall-generator', dashboard: 'panel' },
-  bn: { generator: 'muft-invoice-generator', dashboard: 'dashboard' },
+  en: {
+    generator: 'free-invoice-generator',
+    dashboard: 'dashboard',
+    history: 'invoice-history',
+    guides: 'invoicing-guides',
+    help: 'invoicing-support',
+    terms: 'terms-of-service',
+    privacy: 'privacy-policy',
+  },
+  es: {
+    generator: 'generador-de-facturas-gratis',
+    dashboard: 'panel-de-control',
+    history: 'historial-de-facturas',
+    guides: 'guias-de-facturacion',
+    help: 'soporte-y-ayuda',
+    terms: 'condiciones-de-servicio',
+    privacy: 'politica-de-privacidad',
+  },
+  fr: {
+    generator: 'generateur-de-factures-gratuit',
+    dashboard: 'tableau-de-bord',
+    history: 'historique-des-factures',
+    guides: 'guides-de-facturation',
+    help: 'aide-facturation',
+    terms: 'conditions-d-utilisation',
+    privacy: 'politique-de-confidentialite',
+  },
+  de: {
+    generator: 'kostenloser-rechnungsgenerator',
+    dashboard: 'dashboard',
+    history: 'rechnungsverlauf',
+    guides: 'rechnungsleitfaeden',
+    help: 'hilfe-center',
+    terms: 'nutzungsbedingungen',
+    privacy: 'datenschutzerklaerung',
+  },
+  ur: {
+    generator: 'muft-invoice-generator',
+    dashboard: 'dashboard',
+    history: 'invoices-ki-taareekh',
+    guides: 'invoices-rahnuma',
+    help: 'invoices-madad',
+    terms: 'shara-it-e-khidmat',
+    privacy: 'raazdari-ki-policy',
+  },
+  ar: {
+    generator: 'muwalid-fawateer-majani',
+    dashboard: 'dashboard',
+    history: 'sijil-al-fawatire',
+    guides: 'dalil-al-fawatire',
+    help: 'musaa-adat-al-fawatire',
+    terms: 'shurut-al-khidmah',
+    privacy: 'siyasat-al-khususiyah',
+  },
+  zh: {
+    generator: 'mianfei-fapiao-shengchengqi',
+    dashboard: 'dashboard',
+    history: 'fapiao-lishi',
+    guides: 'kaipiao-zhinan',
+    help: 'bangzhu-zhongxin',
+    terms: 'fuwu-tiaokuan',
+    privacy: 'yinsi-zhengce',
+  },
+  hi: {
+    generator: 'muft-invoice-generator',
+    dashboard: 'dashboard',
+    history: 'invoice-itihaas',
+    guides: 'invoice-maargdarshika',
+    help: 'invoice-sahaayata',
+    terms: 'seva-ki-shartein',
+    privacy: 'gopaneeyata-niti',
+  },
+  pt: {
+    generator: 'gerador-de-faturas-gratuito',
+    dashboard: 'painel',
+    history: 'historico-de-faturas',
+    guides: 'guias-de-faturacao',
+    help: 'ajuda-faturacao',
+    terms: 'termos-de-servico',
+    privacy: 'politica-de-privacidade',
+  },
+  ru: {
+    generator: 'besplatnyy-generator-schetov',
+    dashboard: 'dashboard',
+    history: 'istoriya-schetov',
+    guides: 'rukovodstva-po-schetam',
+    help: 'pomoshch-po-schetam',
+    terms: 'usloviya-ispolzovaniya',
+    privacy: 'politica-konfidencialnosti',
+  },
+  ja: {
+    generator: 'muryo-seikyusho-sakusei',
+    dashboard: 'dashboard',
+    history: 'seikyusho-rireki',
+    guides: 'seikyusho-gaido',
+    help: 'seikyusho-herupu',
+    terms: 'riyo-kiyaku',
+    privacy: 'puraibashi-porishi',
+  },
+  it: {
+    generator: 'generatore-di-fatture-gratuito',
+    dashboard: 'cruscotto',
+    history: 'cronologia-fatture',
+    guides: 'guide-fatturazione',
+    help: 'assistenza-fatturazione',
+    terms: 'termini-di-servizio',
+    privacy: 'politica-sulla-privacy',
+  },
+  nl: {
+    generator: 'gratis-factuur-generator',
+    dashboard: 'dashboard',
+    history: 'factuurhistorie',
+    guides: 'factuurgidsen',
+    help: 'factuurhulp',
+    terms: 'gebruiksvoorwaarden',
+    privacy: 'privacybeleid',
+  },
+  pl: {
+    generator: 'darmowy-generator-faktur',
+    dashboard: 'panel',
+    history: 'historia-faktur',
+    guides: 'poradniki-fakturowania',
+    help: 'pomoc-faktury',
+    terms: 'warunki-uslug',
+    privacy: 'polityka-prywatnosci',
+  },
+  tr: {
+    generator: 'ucretsiz-fatura-olusturucu',
+    dashboard: 'panel',
+    history: 'fatura-gecmisi',
+    guides: 'fatura-rehberleri',
+    help: 'fatura-yardim',
+    terms: 'hizmet-kosullari',
+    privacy: 'gizlilik-politikasi',
+  },
+  id: {
+    generator: 'pembuat-faktur-gratis',
+    dashboard: 'dashboard',
+    history: 'riwayat-faktur',
+    guides: 'panduan-faktur',
+    help: 'bantuan-faktur',
+    terms: 'ketentuan-layanan',
+    privacy: 'kebijakan-privasi',
+  },
+  ko: {
+    generator: 'muryo-segyungseo-saengseonggi',
+    dashboard: 'dashboard',
+    history: 'inboiseu-nyeoksa',
+    guides: 'inboiseu-gaideu',
+    help: 'inboiseu-doma-mal',
+    terms: 'iyong-yakgwan',
+    privacy: 'gaein-jeongbo-bangchim',
+  },
+  vi: {
+    generator: 'trinh-tao-hoa-don-mien-phi',
+    dashboard: 'dashboard',
+    history: 'lich-su-hoa-don',
+    guides: 'huong-dan-hoa-don',
+    help: 'ho-tro-hoa-don',
+    terms: 'dieu-khoan-dich-vu',
+    privacy: 'chinh-sach-bao-mat',
+  },
+  sv: {
+    generator: 'gratis-fakturamall-generator',
+    dashboard: 'panel',
+    history: 'fakturahi-storik',
+    guides: 'faktureringsguider',
+    help: 'faktureringshjalp',
+    terms: 'anvandarvillkor',
+    privacy: 'integritetspolicy',
+  },
+  bn: {
+    generator: 'muft-invoice-generator',
+    dashboard: 'dashboard',
+    history: 'invoice-itihas',
+    guides: 'invoice-guide',
+    help: 'invoice-sahajjo',
+    terms: 'sheba-shorto',
+    privacy: 'goponiyota-niti',
+  },
+  uk: {
+    generator: 'vystavyty-rakhunok-onlayn',
+    dashboard: 'panely-keruvannya',
+    history: 'istoriya-rakhunkiv',
+    guides: 'instruktsiyi-z-oplaty',
+    help: 'dopomoha',
+    terms: 'umovy-vykorystannya',
+    privacy: 'polityka-konfidentsiynosti',
+  },
 };
 
 export const defaultLocale = 'en';
 
+type PageType = 'landing' | 'generator' | 'dashboard' | 'history' | 'guides' | 'help' | 'terms' | 'privacy';
+
 // Helper to find locale by slug
-export function getLocaleAndPageFromSlug(slug: string): { locale: string; pageType: 'generator' | 'dashboard' | null } {
+export function getLocaleAndPageFromSlug(slug: string): { locale: string; pageType: PageType | null } {
   for (const [locale, slugs] of Object.entries(localizedSlugs)) {
-    if (slug === slugs.generator) {
-      return { locale, pageType: 'generator' };
-    }
-    if (slug === slugs.dashboard) {
-      return { locale, pageType: 'dashboard' };
-    }
+    if (slug === slugs.generator) return { locale, pageType: 'generator' };
+    if (slug === slugs.dashboard) return { locale, pageType: 'dashboard' };
+    if (slug === slugs.history) return { locale, pageType: 'history' };
+    if (slug === slugs.guides) return { locale, pageType: 'guides' };
+    if (slug === slugs.help) return { locale, pageType: 'help' };
+    if (slug === slugs.terms) return { locale, pageType: 'terms' };
+    if (slug === slugs.privacy) return { locale, pageType: 'privacy' };
   }
   return { locale: defaultLocale, pageType: null };
 }
 
 // Helper to get localized url
-export function getLocalizedUrl(locale: string, pageType: 'landing' | 'generator' | 'dashboard'): string {
+export function getLocalizedUrl(locale: string, pageType: PageType): string {
   const isDefault = locale === defaultLocale;
   const prefix = isDefault ? '' : `/${locale}`;
 

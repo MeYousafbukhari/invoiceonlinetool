@@ -1,15 +1,22 @@
 import React, { Suspense } from 'react';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import dynamic from 'next/dynamic';
-import { localizedSlugs, getLocaleAndPageFromSlug, languagesList } from '../../../lib/slugs';
+import { localizedSlugs, getLocaleAndPageFromSlug } from '../../../lib/slugs';
 import { pageTranslations } from '../../../lib/translations';
+import { 
+  getHistoryTranslation, 
+  getGuidesTranslation, 
+  getHelpTranslation, 
+  getTermsTranslation, 
+  getPrivacyTranslation 
+} from '../../../lib/pageContentTranslations';
+import WorkspaceSlugClient from '../../../components/WorkspaceSlugClient';
 
 interface RouteParams {
   params: Promise<{ lang: string; slug: string }>;
 }
 
-// Generate static routes for all 20 languages and their localized slugs
+// Generate static routes for all 21 languages and their localized slugs
 export async function generateStaticParams() {
   const paramsList: { lang: string; slug: string }[] = [];
   
@@ -18,6 +25,11 @@ export async function generateStaticParams() {
     if (slugMap) {
       paramsList.push({ lang: locale, slug: slugMap.generator });
       paramsList.push({ lang: locale, slug: slugMap.dashboard });
+      paramsList.push({ lang: locale, slug: slugMap.history });
+      paramsList.push({ lang: locale, slug: slugMap.guides });
+      paramsList.push({ lang: locale, slug: slugMap.help });
+      paramsList.push({ lang: locale, slug: slugMap.terms });
+      paramsList.push({ lang: locale, slug: slugMap.privacy });
     }
   }
   
@@ -31,33 +43,60 @@ export async function generateMetadata({ params }: RouteParams): Promise<Metadat
   // Resolve localized page type
   const { locale: parsedLocale, pageType } = getLocaleAndPageFromSlug(slug);
   
-  // If slug doesn't match the current language path, fallback to 404/notFound metadata
-  if (parsedLocale !== lang || !pageType) {
+  if (parsedLocale !== lang || !pageType || pageType === 'landing') {
     return { title: '404 - Page Not Found' };
   }
 
   const dict = pageTranslations[lang] || pageTranslations.en;
-  
-  if (pageType === 'generator') {
-    return {
-      title: `${dict.navGenerator} – ${dict.metaTitle}`,
-      description: dict.metaDescription,
-      alternates: {
-        canonical: `https://invoiceonlinetool.com${lang === 'en' ? '' : `/${lang}`}/${localizedSlugs[lang]?.generator}`,
-      },
-    };
-  } else {
-    return {
-      title: `${dict.navDashboard} – InvoiceOnlineTool.com`,
-      description: dict.metaDescription,
-      alternates: {
-        canonical: `https://invoiceonlinetool.com${lang === 'en' ? '' : `/${lang}`}/${localizedSlugs[lang]?.dashboard}`,
-      },
-    };
+  const canonicalUrl = `https://invoiceonlinetool.com${lang === 'en' ? '' : `/${lang}`}/${slug}`;
+
+  switch (pageType) {
+    case 'generator':
+      return {
+        title: `${dict.navGenerator} – ${dict.metaTitle}`,
+        description: dict.metaDescription,
+        alternates: { canonical: canonicalUrl },
+      };
+    case 'dashboard':
+      return {
+        title: `${dict.navDashboard} – InvoiceOnlineTool.com`,
+        description: dict.metaDescription,
+        alternates: { canonical: canonicalUrl },
+      };
+    case 'history':
+      return {
+        title: `${getHistoryTranslation(lang).title} – InvoiceOnlineTool.com`,
+        description: getHistoryTranslation(lang).desc,
+        alternates: { canonical: canonicalUrl },
+      };
+    case 'guides':
+      return {
+        title: `${getGuidesTranslation(lang).title} – InvoiceOnlineTool.com`,
+        description: getGuidesTranslation(lang).desc,
+        alternates: { canonical: canonicalUrl },
+      };
+    case 'help':
+      return {
+        title: `${getHelpTranslation(lang).title} – InvoiceOnlineTool.com`,
+        description: getHelpTranslation(lang).desc,
+        alternates: { canonical: canonicalUrl },
+      };
+    case 'terms':
+      return {
+        title: `${getTermsTranslation(lang).title} – InvoiceOnlineTool.com`,
+        description: getTermsTranslation(lang).desc,
+        alternates: { canonical: canonicalUrl },
+      };
+    case 'privacy':
+      return {
+        title: `${getPrivacyTranslation(lang).title} – InvoiceOnlineTool.com`,
+        description: getPrivacyTranslation(lang).desc,
+        alternates: { canonical: canonicalUrl },
+      };
+    default:
+      return { title: '404 - Page Not Found' };
   }
 }
-
-import WorkspaceSlugClient from '../../../components/WorkspaceSlugClient';
 
 export default async function DynamicSlugPage({ params }: RouteParams) {
   const { lang, slug } = await params;
@@ -65,7 +104,7 @@ export default async function DynamicSlugPage({ params }: RouteParams) {
   // Verify slug and locale match
   const { locale: parsedLocale, pageType } = getLocaleAndPageFromSlug(slug);
 
-  if (parsedLocale !== lang || !pageType) {
+  if (parsedLocale !== lang || !pageType || pageType === 'landing') {
     notFound();
   }
 

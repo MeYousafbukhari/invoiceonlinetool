@@ -7,27 +7,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const entries: MetadataRoute.Sitemap = [];
 
-  // 1. Add root English (default) pages
-  entries.push({
-    url: baseUrl,
-    lastModified: currentDate,
-    changeFrequency: 'weekly',
-    priority: 1.0,
-  });
-  entries.push({
-    url: `${baseUrl}/free-invoice-generator`,
-    lastModified: currentDate,
-    changeFrequency: 'weekly',
-    priority: 0.9,
-  });
-  entries.push({
-    url: `${baseUrl}/dashboard`,
-    lastModified: currentDate,
-    changeFrequency: 'weekly',
-    priority: 0.7,
+  // 1. Add English default root-level page paths
+  const englishKeys: { url: string; priority: number }[] = [
+    { url: baseUrl, priority: 1.0 },
+    { url: `${baseUrl}/free-invoice-generator`, priority: 0.9 },
+    { url: `${baseUrl}/dashboard`, priority: 0.7 },
+    { url: `${baseUrl}/invoice-history`, priority: 0.7 },
+    { url: `${baseUrl}/invoicing-guides`, priority: 0.7 },
+    { url: `${baseUrl}/invoicing-support`, priority: 0.7 },
+    { url: `${baseUrl}/terms-of-service`, priority: 0.5 },
+    { url: `${baseUrl}/privacy-policy`, priority: 0.5 },
+  ];
+
+  englishKeys.forEach(({ url, priority }) => {
+    entries.push({
+      url,
+      lastModified: currentDate,
+      changeFrequency: 'weekly',
+      priority,
+    });
   });
 
-  // 2. Add localized pages for remaining 19 languages using their localized focus keywords
+  // 2. Add localized pages for all remaining 20 languages using their focus keywords
   for (const locale of Object.keys(localizedSlugs)) {
     if (locale === 'en') continue;
 
@@ -41,20 +42,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.9,
       });
 
-      // Localized Generator Workspace Page (e.g., /es/generador-de-facturas-gratis)
-      entries.push({
-        url: `${baseUrl}/${locale}/${slugs.generator}`,
-        lastModified: currentDate,
-        changeFrequency: 'weekly',
-        priority: 0.8,
-      });
+      // Localized subpages
+      const pageKeys: { key: keyof typeof slugs; priority: number }[] = [
+        { key: 'generator', priority: 0.8 },
+        { key: 'dashboard', priority: 0.6 },
+        { key: 'history', priority: 0.6 },
+        { key: 'guides', priority: 0.6 },
+        { key: 'help', priority: 0.6 },
+        { key: 'terms', priority: 0.4 },
+        { key: 'privacy', priority: 0.4 },
+      ];
 
-      // Localized Dashboard Page (e.g., /es/panel-de-control)
-      entries.push({
-        url: `${baseUrl}/${locale}/${slugs.dashboard}`,
-        lastModified: currentDate,
-        changeFrequency: 'weekly',
-        priority: 0.6,
+      pageKeys.forEach(({ key, priority }) => {
+        entries.push({
+          url: `${baseUrl}/${locale}/${slugs[key]}`,
+          lastModified: currentDate,
+          changeFrequency: 'weekly',
+          priority,
+        });
       });
     }
   }

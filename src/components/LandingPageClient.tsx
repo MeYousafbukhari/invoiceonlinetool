@@ -460,14 +460,20 @@ export default function LandingPageClient({ lang, dict }: LandingPageClientProps
             {dict.footerDesc}
           </p>
 
-          <nav aria-label="Footer navigation" className="flex flex-wrap justify-center gap-4 text-[10px] text-zinc-400 dark:text-zinc-500">
-            <Link href={getLocalizedUrl(lang, 'generator')} className="hover:text-zinc-900 dark:hover:text-zinc-300 font-medium transition-colors">{dict.navGenerator}</Link>
+          <nav aria-label="Footer navigation" className="flex flex-wrap justify-center gap-4 text-[10px] text-zinc-450 dark:text-zinc-500 font-medium">
+            <Link href={getLocalizedUrl(lang, 'generator')} className="hover:text-zinc-950 dark:hover:text-zinc-200 transition-colors">{dict.navGenerator}</Link>
             <span aria-hidden="true">•</span>
-            <Link href={getLocalizedUrl(lang, 'dashboard')} className="hover:text-zinc-900 dark:hover:text-zinc-300 font-medium transition-colors">{dict.navDashboard}</Link>
+            <Link href={getLocalizedUrl(lang, 'dashboard')} className="hover:text-zinc-950 dark:hover:text-zinc-200 transition-colors">{dict.navDashboard}</Link>
             <span aria-hidden="true">•</span>
-            <Link href={getLocalizedUrl(lang, 'generator')} className="hover:text-zinc-900 dark:hover:text-zinc-300 font-medium transition-colors">{dict.navTemplates}</Link>
+            <Link href={getLocalizedUrl(lang, 'history')} className="hover:text-zinc-950 dark:hover:text-zinc-200 transition-colors">History</Link>
             <span aria-hidden="true">•</span>
-            <Link href={getLocalizedUrl(lang, 'generator')} className="hover:text-zinc-900 dark:hover:text-zinc-300 font-medium transition-colors">{dict.navMaker}</Link>
+            <Link href={getLocalizedUrl(lang, 'guides')} className="hover:text-zinc-950 dark:hover:text-zinc-200 transition-colors">Guides</Link>
+            <span aria-hidden="true">•</span>
+            <Link href={getLocalizedUrl(lang, 'help')} className="hover:text-zinc-950 dark:hover:text-zinc-200 transition-colors">Support & Help</Link>
+            <span aria-hidden="true">•</span>
+            <Link href={getLocalizedUrl(lang, 'terms')} className="hover:text-zinc-950 dark:hover:text-zinc-200 transition-colors">Terms</Link>
+            <span aria-hidden="true">•</span>
+            <Link href={getLocalizedUrl(lang, 'privacy')} className="hover:text-zinc-950 dark:hover:text-zinc-200 transition-colors">Privacy</Link>
           </nav>
         </div>
       </footer>

@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
-import { languagesList, localizedSlugs } from './lib/slugs';
+import { languagesList, localizedSlugs, defaultLocale } from './lib/slugs';
 
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
@@ -41,15 +41,20 @@ export function middleware(request: NextRequest) {
     return NextResponse.next();
   }
 
-  // 4. Handle redirection for legacy clean paths to their localized counterparts
-  if (pathname === '/generator') {
-    const slug = localizedSlugs[detectedLang]?.generator || 'free-invoice-generator';
-    const prefix = detectedLang === 'en' ? '' : `/${detectedLang}`;
-    return NextResponse.redirect(new URL(`${prefix}/${slug}`, request.url));
-  }
+  // 4. Handle redirection for legacy or generic clean paths to their localized counterparts
+  const pathRedirects: Record<string, 'generator' | 'dashboard' | 'history' | 'guides' | 'help' | 'terms' | 'privacy'> = {
+    '/generator': 'generator',
+    '/dashboard': 'dashboard',
+    '/history': 'history',
+    '/guides': 'guides',
+    '/help': 'help',
+    '/terms': 'terms',
+    '/privacy': 'privacy',
+  };
 
-  if (pathname === '/dashboard') {
-    const slug = localizedSlugs[detectedLang]?.dashboard || 'dashboard';
+  if (pathname in pathRedirects) {
+    const key = pathRedirects[pathname];
+    const slug = localizedSlugs[detectedLang]?.[key] || localizedSlugs[defaultLocale][key];
     const prefix = detectedLang === 'en' ? '' : `/${detectedLang}`;
     return NextResponse.redirect(new URL(`${prefix}/${slug}`, request.url));
   }

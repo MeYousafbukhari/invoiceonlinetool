@@ -14,15 +14,53 @@ const DashboardClient = dynamic(
   { ssr: false }
 );
 
+const HistoryPageClient = dynamic(
+  () => import('./HistoryPageClient'),
+  { ssr: false }
+);
+
+const GuidesPageClient = dynamic(
+  () => import('./GuidesPageClient'),
+  { ssr: false }
+);
+
+const HelpPageClient = dynamic(
+  () => import('./HelpPageClient'),
+  { ssr: false }
+);
+
+const TermsPageClient = dynamic(
+  () => import('./TermsPageClient'),
+  { ssr: false }
+);
+
+const PrivacyPageClient = dynamic(
+  () => import('./PrivacyPageClient'),
+  { ssr: false }
+);
+
 interface WorkspaceSlugClientProps {
-  pageType: 'generator' | 'dashboard';
+  pageType: 'generator' | 'dashboard' | 'history' | 'guides' | 'help' | 'terms' | 'privacy';
   lang: string;
 }
 
 export default function WorkspaceSlugClient({ pageType, lang }: WorkspaceSlugClientProps) {
-  if (pageType === 'generator') {
-    return <GeneratorWorkspace />;
+  switch (pageType) {
+    case 'generator':
+      return <GeneratorWorkspace />;
+    case 'dashboard':
+      return <DashboardClient lang={lang} />;
+    case 'history':
+      return <HistoryPageClient lang={lang} />;
+    case 'guides':
+      return <GuidesPageClient lang={lang} />;
+    case 'help':
+      return <HelpPageClient lang={lang} />;
+    case 'terms':
+      return <TermsPageClient lang={lang} />;
+    case 'privacy':
+      return <PrivacyPageClient lang={lang} />;
+    default:
+      return <GeneratorWorkspace />;
   }
-  
-  return <DashboardClient lang={lang} />;
 }
