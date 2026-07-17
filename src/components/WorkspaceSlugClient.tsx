@@ -2,6 +2,7 @@
 
 import React from 'react';
 import dynamic from 'next/dynamic';
+import { BlogArticle } from '../lib/blogArticles';
 
 // Dynamic load workspaces with ssr: false to guarantee client-only execution (prevent window/localStorage errors)
 const GeneratorWorkspace = dynamic(
@@ -42,9 +43,10 @@ const PrivacyPageClient = dynamic(
 interface WorkspaceSlugClientProps {
   pageType: 'generator' | 'dashboard' | 'history' | 'guides' | 'help' | 'terms' | 'privacy';
   lang: string;
+  articles?: BlogArticle[];
 }
 
-export default function WorkspaceSlugClient({ pageType, lang }: WorkspaceSlugClientProps) {
+export default function WorkspaceSlugClient({ pageType, lang, articles }: WorkspaceSlugClientProps) {
   switch (pageType) {
     case 'generator':
       return <GeneratorWorkspace />;
@@ -53,7 +55,7 @@ export default function WorkspaceSlugClient({ pageType, lang }: WorkspaceSlugCli
     case 'history':
       return <HistoryPageClient lang={lang} />;
     case 'guides':
-      return <GuidesPageClient lang={lang} />;
+      return <GuidesPageClient lang={lang} articles={articles || []} />;
     case 'help':
       return <HelpPageClient lang={lang} />;
     case 'terms':

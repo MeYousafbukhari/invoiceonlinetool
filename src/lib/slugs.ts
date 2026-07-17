@@ -228,18 +228,18 @@ export const defaultLocale = 'en';
 
 type PageType = 'landing' | 'generator' | 'dashboard' | 'history' | 'guides' | 'help' | 'terms' | 'privacy';
 
-// Helper to find locale by slug
-export function getLocaleAndPageFromSlug(slug: string): { locale: string; pageType: PageType | null } {
-  for (const [locale, slugs] of Object.entries(localizedSlugs)) {
-    if (slug === slugs.generator) return { locale, pageType: 'generator' };
-    if (slug === slugs.dashboard) return { locale, pageType: 'dashboard' };
-    if (slug === slugs.history) return { locale, pageType: 'history' };
-    if (slug === slugs.guides) return { locale, pageType: 'guides' };
-    if (slug === slugs.help) return { locale, pageType: 'help' };
-    if (slug === slugs.terms) return { locale, pageType: 'terms' };
-    if (slug === slugs.privacy) return { locale, pageType: 'privacy' };
-  }
-  return { locale: defaultLocale, pageType: null };
+// Helper to find page type by slug under a specific locale context
+export function getPageTypeFromSlug(locale: string, slug: string): PageType | null {
+  const slugs = localizedSlugs[locale];
+  if (!slugs) return null;
+  if (slug === slugs.generator) return 'generator';
+  if (slug === slugs.dashboard) return 'dashboard';
+  if (slug === slugs.history) return 'history';
+  if (slug === slugs.guides) return 'guides';
+  if (slug === slugs.help) return 'help';
+  if (slug === slugs.terms) return 'terms';
+  if (slug === slugs.privacy) return 'privacy';
+  return null;
 }
 
 // Helper to get localized url

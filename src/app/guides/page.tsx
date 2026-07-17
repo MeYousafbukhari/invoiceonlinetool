@@ -1,6 +1,7 @@
 import React, { Suspense } from 'react';
 import { Metadata } from 'next';
 import { getGuidesTranslation } from '../../lib/pageContentTranslations';
+import { getAllArticles } from '../../lib/blogReader';
 import WorkspaceSlugClient from '../../components/WorkspaceSlugClient';
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -15,6 +16,8 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default function RootGuidesPage() {
+  const articles = getAllArticles('en');
+
   return (
     <Suspense
       fallback={
@@ -26,7 +29,7 @@ export default function RootGuidesPage() {
         </div>
       }
     >
-      <WorkspaceSlugClient pageType="guides" lang="en" />
+      <WorkspaceSlugClient pageType="guides" lang="en" articles={articles} />
     </Suspense>
   );
 }

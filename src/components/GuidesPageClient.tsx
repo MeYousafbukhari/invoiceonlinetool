@@ -5,18 +5,19 @@ import Link from 'next/link';
 import { getGuidesTranslation } from '../lib/pageContentTranslations';
 import { getLocalizedUrl, languagesList, localizedGuideNav, localizedSlugs } from '../lib/slugs';
 import { pageTranslations } from '../lib/translations';
-import { blogArticles } from '../lib/blogArticles';
+import { BlogArticle } from '../lib/blogArticles';
 import ThemeToggle from './ThemeToggle';
 import { BookOpen, Calendar, ChevronDown, Check, Globe, ArrowRight } from 'lucide-react';
 
 interface GuidesPageClientProps {
   lang: string;
+  articles?: BlogArticle[];
 }
 
-export default function GuidesPageClient({ lang }: GuidesPageClientProps) {
+export default function GuidesPageClient({ lang, articles }: GuidesPageClientProps) {
   const trans = getGuidesTranslation(lang);
   const dict = pageTranslations[lang] || pageTranslations.en;
-  const articlesList = blogArticles[lang] || blogArticles.en;
+  const articlesList = articles || [];
 
   return (
     <div className="min-h-screen bg-zinc-50/50 dark:bg-zinc-950 font-sans text-zinc-900 dark:text-zinc-100 selection:bg-zinc-200 dark:selection:bg-zinc-800 transition-colors duration-250 flex flex-col justify-between">
@@ -95,15 +96,14 @@ export default function GuidesPageClient({ lang }: GuidesPageClientProps) {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {Object.keys(articlesList).map((key) => {
-            const article = articlesList[key];
+          {articlesList.map((article) => {
             const parentSlug = localizedSlugs[lang]?.guides || 'guides';
             const prefix = lang === 'en' ? '' : `/${lang}`;
             const articleUrl = `${prefix}/${parentSlug}/${article.slug}`;
 
             return (
               <article 
-                key={key} 
+                key={article.slug} 
                 className="bg-white dark:bg-zinc-900/40 border border-zinc-200/60 dark:border-zinc-900 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between"
               >
                 <div>

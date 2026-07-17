@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { pageTranslations } from '../../lib/translations';
 import { languagesList } from '../../lib/slugs';
+import { getAllArticles } from '../../lib/blogReader';
 import LandingPageClient from '../../components/LandingPageClient';
 
 interface PageProps {
@@ -42,6 +43,10 @@ export default async function Page({ params }: PageProps) {
   }
 
   const dict = pageTranslations[lang] || pageTranslations.en;
+  
+  // Read top 3 articles for the landing page grid dynamically
+  const articles = getAllArticles(lang);
+  const topArticles = articles.slice(0, 3);
 
-  return <LandingPageClient lang={lang} dict={dict} />;
+  return <LandingPageClient lang={lang} dict={dict} topArticles={topArticles} />;
 }

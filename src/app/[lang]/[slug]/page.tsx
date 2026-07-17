@@ -1,7 +1,7 @@
 import React, { Suspense } from 'react';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { localizedSlugs, getLocaleAndPageFromSlug } from '../../../lib/slugs';
+import { localizedSlugs, getPageTypeFromSlug } from '../../../lib/slugs';
 import { pageTranslations } from '../../../lib/translations';
 import { 
   getHistoryTranslation, 
@@ -10,6 +10,7 @@ import {
   getTermsTranslation, 
   getPrivacyTranslation 
 } from '../../../lib/pageContentTranslations';
+import { getAllArticles } from '../../../lib/blogReader';
 import WorkspaceSlugClient from '../../../components/WorkspaceSlugClient';
 
 interface RouteParams {
@@ -41,9 +42,8 @@ export async function generateMetadata({ params }: RouteParams): Promise<Metadat
   const { lang, slug } = await params;
   
   // Resolve localized page type
-  const { locale: parsedLocale, pageType } = getLocaleAndPageFromSlug(slug);
-  
-  if (parsedLocale !== lang || !pageType || pageType === 'landing') {
+  const pageType = getPageTypeFromSlug(lang, slug);
+  if (!pageType || pageType === 'landing') {
     return { title: '404 - Page Not Found' };
   }
 
@@ -102,11 +102,13 @@ export default async function DynamicSlugPage({ params }: RouteParams) {
   const { lang, slug } = await params;
 
   // Verify slug and locale match
-  const { locale: parsedLocale, pageType } = getLocaleAndPageFromSlug(slug);
-
-  if (parsedLocale !== lang || !pageType || pageType === 'landing') {
+  const pageType = getPageTypeFromSlug(lang, slug);
+  if (!pageType || pageType === 'landing') {
     notFound();
   }
+
+  // Fetch articles from markdown database if we are loading the guides page
+  const articles = pageType === 'guides' ? getAllArticles(lang) : [];
 
   return (
     <Suspense
@@ -119,7 +121,7 @@ export default async function DynamicSlugPage({ params }: RouteParams) {
         </div>
       }
     >
-      <WorkspaceSlugClient pageType={pageType} lang={lang} />
+      <WorkspaceSlugClient pageType={pageType} lang={lang} articles={articles} />
     </Suspense>
   );
 }

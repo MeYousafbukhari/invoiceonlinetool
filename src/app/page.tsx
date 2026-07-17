@@ -2,6 +2,7 @@ import React from 'react';
 import { Metadata } from 'next';
 import { pageTranslations } from '../lib/translations';
 import { languagesList } from '../lib/slugs';
+import { getAllArticles } from '../lib/blogReader';
 import LandingPageClient from '../components/LandingPageClient';
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -22,5 +23,10 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default function RootPage() {
   const dict = pageTranslations.en;
-  return <LandingPageClient lang="en" dict={dict} />;
+  
+  // Read top 3 articles for English landing page dynamically
+  const articles = getAllArticles('en');
+  const topArticles = articles.slice(0, 3);
+
+  return <LandingPageClient lang="en" dict={dict} topArticles={topArticles} />;
 }

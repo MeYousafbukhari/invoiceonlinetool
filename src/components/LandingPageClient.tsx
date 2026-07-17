@@ -26,14 +26,15 @@ import { motion, AnimatePresence } from 'framer-motion';
 import ThemeToggle from './ThemeToggle';
 import { PageTranslation } from '../lib/translations';
 import { getLocalizedUrl, languagesList, localizedSlugs, localizedGuideNav } from '../lib/slugs';
-import { blogArticles, articleSlugsMap } from '../lib/blogArticles';
+import { BlogArticle } from '../lib/blogArticles';
 
 interface LandingPageClientProps {
   lang: string;
   dict: PageTranslation;
+  topArticles?: BlogArticle[];
 }
 
-export default function LandingPageClient({ lang, dict }: LandingPageClientProps) {
+export default function LandingPageClient({ lang, dict, topArticles }: LandingPageClientProps) {
   const [activeFaq, setActiveFaq] = useState<number | null>(null);
 
   const toggleFaq = (index: number) => {
@@ -414,15 +415,14 @@ export default function LandingPageClient({ lang, dict }: LandingPageClientProps
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {Object.keys(blogArticles[lang] || blogArticles.en).slice(0, 3).map((key) => {
-              const article = (blogArticles[lang] || blogArticles.en)[key];
+            {(topArticles || []).map((article) => {
               const parentSlug = localizedSlugs[lang]?.guides || 'guides';
               const prefix = lang === 'en' ? '' : `/${lang}`;
               const articleUrl = `${prefix}/${parentSlug}/${article.slug}`;
 
               return (
                 <div 
-                  key={key} 
+                  key={article.slug} 
                   className="bg-white dark:bg-zinc-900/40 border border-zinc-200/60 dark:border-zinc-900 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between"
                 >
                   <div>
@@ -441,7 +441,7 @@ export default function LandingPageClient({ lang, dict }: LandingPageClientProps
                       <h3 className="text-sm font-bold text-zinc-900 dark:text-white leading-snug line-clamp-2">
                         {article.title}
                       </h3>
-                      <p className="text-[11px] text-zinc-500 dark:text-zinc-400 leading-relaxed line-clamp-3">
+                      <p className="text-[11px] text-zinc-550 dark:text-zinc-400 leading-relaxed line-clamp-3">
                         {article.sections[0]?.body || ""}
                       </p>
                     </div>

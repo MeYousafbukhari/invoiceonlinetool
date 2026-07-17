@@ -1,7 +1,8 @@
 import React, { Suspense } from 'react';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { blogArticles, articleSlugsMap } from '../../../lib/blogArticles';
+import { articleSlugsMap } from '../../../lib/blogArticles';
+import { getArticleBySlug } from '../../../lib/blogReader';
 import ArticlePageClient from '../../../components/ArticlePageClient';
 
 interface RouteParams {
@@ -18,7 +19,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: RouteParams): Promise<Metadata> {
   const { articleSlug } = await params;
 
-  const article = blogArticles.en[articleSlug];
+  const article = getArticleBySlug('en', articleSlug);
   if (!article) {
     return { title: '404 - Article Not Found' };
   }
@@ -35,7 +36,7 @@ export async function generateMetadata({ params }: RouteParams): Promise<Metadat
 export default async function EnglishFallbackArticlePage({ params }: RouteParams) {
   const { articleSlug } = await params;
 
-  const article = blogArticles.en[articleSlug];
+  const article = getArticleBySlug('en', articleSlug);
   if (!article) {
     notFound();
   }

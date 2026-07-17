@@ -2,22 +2,12 @@ import React, { Suspense } from 'react';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { localizedSlugs } from '../../../../lib/slugs';
-import { blogArticles, articleSlugsMap } from '../../../../lib/blogArticles';
+import { articleSlugsMap } from '../../../../lib/blogArticles';
+import { getArticleBySlug } from '../../../../lib/blogReader';
 import ArticlePageClient from '../../../../components/ArticlePageClient';
 
 interface RouteParams {
   params: Promise<{ lang: string; slug: string; subslug: string }>;
-}
-
-// Helper to match localized subslug to core English article keys
-function getArticleKeyFromSubslug(locale: string, subslug: string): string | null {
-  const slugsMap = articleSlugsMap[locale] || articleSlugsMap.en;
-  for (const [key, val] of Object.entries(slugsMap)) {
-    if (val === subslug) {
-      return key;
-    }
-  }
-  return null;
 }
 
 // Generate static routes for all 21 languages and their 5 localized articles (105 paths)
@@ -48,15 +38,10 @@ export async function generateMetadata({ params }: RouteParams): Promise<Metadat
   // Validate directory slug matches language configuration
   const validParentSlug = localizedSlugs[lang]?.guides;
   if (!validParentSlug || validParentSlug !== slug) {
-    return { title: '450 - Page Not Found' };
+    return { title: '404 - Page Not Found' };
   }
 
-  const articleKey = getArticleKeyFromSubslug(lang, subslug);
-  if (!articleKey) {
-    return { title: '404 - Article Not Found' };
-  }
-
-  const article = blogArticles[lang]?.[articleKey] || blogArticles.en[articleKey];
+  const article = getArticleBySlug(lang, subslug);
   if (!article) {
     return { title: '404 - Article Not Found' };
   }
@@ -80,12 +65,7 @@ export default async function LocalizedArticlePage({ params }: RouteParams) {
     notFound();
   }
 
-  const articleKey = getArticleKeyFromSubslug(lang, subslug);
-  if (!articleKey) {
-    notFound();
-  }
-
-  const article = blogArticles[lang]?.[articleKey] || blogArticles.en[articleKey];
+  const article = getArticleBySlug(lang, subslug);
   if (!article) {
     notFound();
   }
