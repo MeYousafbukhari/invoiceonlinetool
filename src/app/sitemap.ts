@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/free-invoice-generator`, priority: 0.9 },
     { url: `${baseUrl}/dashboard`, priority: 0.7 },
     { url: `${baseUrl}/invoice-history`, priority: 0.7 },
-    { url: `${baseUrl}/invoicing-guides`, priority: 0.7 },
+    { url: `${baseUrl}/guides`, priority: 0.7 },
     { url: `${baseUrl}/invoicing-support`, priority: 0.7 },
     { url: `${baseUrl}/terms-of-service`, priority: 0.5 },
     { url: `${baseUrl}/privacy-policy`, priority: 0.5 },
@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const englishArticleSlugs = articleSlugsMap.en;
   for (const articleSlug of Object.values(englishArticleSlugs)) {
     entries.push({
-      url: `${baseUrl}/invoicing-guides/${articleSlug}`,
+      url: `${baseUrl}/guides/${articleSlug}`,
       lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.6,

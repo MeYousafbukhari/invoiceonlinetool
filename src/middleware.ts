@@ -56,7 +56,11 @@ export function middleware(request: NextRequest) {
     const key = pathRedirects[pathname];
     const slug = localizedSlugs[detectedLang]?.[key] || localizedSlugs[defaultLocale][key];
     const prefix = detectedLang === 'en' ? '' : `/${detectedLang}`;
-    return NextResponse.redirect(new URL(`${prefix}/${slug}`, request.url));
+    const targetPath = `${prefix}/${slug}`;
+    if (pathname === targetPath) {
+      return NextResponse.next();
+    }
+    return NextResponse.redirect(new URL(targetPath, request.url));
   }
 
   return NextResponse.next();

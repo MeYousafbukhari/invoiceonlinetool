@@ -37,7 +37,7 @@ export const localizedSlugs: Record<string, LocalizedSlug> = {
     generator: 'free-invoice-generator',
     dashboard: 'dashboard',
     history: 'invoice-history',
-    guides: 'invoicing-guides',
+    guides: 'guides',
     help: 'invoicing-support',
     terms: 'terms-of-service',
     privacy: 'privacy-policy',

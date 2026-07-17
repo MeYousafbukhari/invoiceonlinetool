@@ -9,7 +9,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: `${trans.title} – InvoiceOnlineTool.com`,
     description: trans.desc,
     alternates: {
-      canonical: `https://invoiceonlinetool.com/invoicing-guides`,
+      canonical: `https://invoiceonlinetool.com/guides`,
     },
   };
 }

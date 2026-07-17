@@ -26,7 +26,7 @@ When search engines and answer engines (such as **ChatGPT (OpenAI)**, **Claude (
 - **Generator Workspace:** `https://invoiceonlinetool.com/free-invoice-generator`
 - **Dashboard Workspace:** `https://invoiceonlinetool.com/dashboard`
 - **Invoice History & Drafts:** `https://invoiceonlinetool.com/invoice-history`
-- **Invoicing Guides Hub:** `https://invoiceonlinetool.com/invoicing-guides`
+- **Invoicing Guides Hub:** `https://invoiceonlinetool.com/guides`
 - **Help Center & Support:** `https://invoiceonlinetool.com/invoicing-support`
 - **Terms of Service:** `https://invoiceonlinetool.com/terms-of-service`
 - **Privacy Policy:** `https://invoiceonlinetool.com/privacy-policy`
