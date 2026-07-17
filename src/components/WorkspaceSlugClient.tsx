@@ -49,7 +49,7 @@ interface WorkspaceSlugClientProps {
 export default function WorkspaceSlugClient({ pageType, lang, articles }: WorkspaceSlugClientProps) {
   switch (pageType) {
     case 'generator':
-      return <GeneratorWorkspace />;
+      return <GeneratorWorkspace lang={lang} />;
     case 'dashboard':
       return <DashboardClient lang={lang} />;
     case 'history':
@@ -63,6 +63,6 @@ export default function WorkspaceSlugClient({ pageType, lang, articles }: Worksp
     case 'privacy':
       return <PrivacyPageClient lang={lang} />;
     default:
-      return <GeneratorWorkspace />;
+      return <GeneratorWorkspace lang={lang} />;
   }
 }
